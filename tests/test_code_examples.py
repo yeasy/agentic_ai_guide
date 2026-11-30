@@ -1,8 +1,11 @@
 from __future__ import annotations
 
+import re
 import tempfile
 import unittest
 from pathlib import Path
+from types import SimpleNamespace
+from unittest.mock import MagicMock, patch
 
 import check_project_rules as rules
 
@@ -19,6 +22,30 @@ def check_python(testcase: unittest.TestCase, root: Path) -> list[str]:
 
 
 class PythonFenceTests(unittest.TestCase):
+    def test_e2b_chart_round_trip_and_execution_error(self):
+        chapter = (ROOT / "04_tools/4.2_tool_use.md").read_text(encoding="utf-8")
+        blocks = re.findall(r"^```python\n(.*?)^```$", chapter, re.MULTILINE | re.DOTALL)
+        snippet = next(block for block in blocks if "from e2b_code_interpreter import" in block)
+        sdk = MagicMock(spec_set=["create"])
+        sandbox = sdk.create.return_value.__enter__.return_value
+        namespace = {"__name__": "chapter"}
+        with patch.dict("sys.modules", {"e2b_code_interpreter": SimpleNamespace(Sandbox=sdk)}):
+            exec(snippet, namespace)
+
+        with tempfile.TemporaryDirectory() as directory:
+            data = Path(directory) / "values.csv"
+            data.write_bytes(b"value\n2\n5\n3\n")
+            sandbox.run_code.return_value.error = None
+            sandbox.files.read.return_value = bytearray(b"\x89PNG")
+            self.assertEqual(namespace["plot_values"](data), b"\x89PNG")
+            sandbox.files.write.assert_called_once_with("/tmp/values.csv", data.read_bytes())
+            sandbox.files.read.assert_called_once_with("/tmp/chart.png", format="bytes")
+            sandbox.run_code.return_value.error = SimpleNamespace(name="ValueError", value="bad CSV")
+            with self.assertRaisesRegex(RuntimeError, "ValueError: bad CSV"):
+                namespace["plot_values"](data)
+            self.assertEqual(sandbox.files.read.call_count, 1)
+            self.assertEqual(sdk.create.return_value.__exit__.call_count, 2)
+
     def write_markdown(self, directory: str, text: str) -> Path:
         path = Path(directory) / "example.md"
         path.write_text(text, encoding="utf-8")
