@@ -17,7 +17,7 @@
 ## 从哪里开始
 
 - **初次接触智能体** · 从[第一章 智能体范式](https://yeasy.gitbook.io/agentic_ai_guide/di-yi-bu-fen-dan-ti-zhi-neng-jia-gou/01_paradigm)开始，了解一个智能体怎样规划任务、调用工具并根据结果继续行动。
-- **动手开发智能体** · 先读 [ReAct](https://yeasy.gitbook.io/agentic_ai_guide/di-yi-bu-fen-dan-ti-zhi-neng-jia-gou/02_reasoning/2.3_react)和[工具使用机制](https://yeasy.gitbook.io/agentic_ai_guide/di-yi-bu-fen-dan-ti-zhi-neng-jia-gou/04_tools/4.2_tool_use)，用熟悉的大模型 API 为一个查询任务接入工具，检查每轮调用和返回结果。
+- **动手开发智能体** · 先读 [ReAct](https://yeasy.gitbook.io/agentic_ai_guide/di-yi-bu-fen-dan-ti-zhi-neng-jia-gou/02_reasoning/2.3_react)和[工具使用机制](https://yeasy.gitbook.io/agentic_ai_guide/di-yi-bu-fen-dan-ti-zhi-neng-jia-gou/04_tools/4.2_tool_use)，用熟悉的大模型 API 为一个查询任务接入工具，检查每轮调用和返回结果。如需先离线练习，从仓库根目录运行 `python3 -m unittest discover -s tests -p test_offline_smoke.py -v`；[工具循环用例](https://github.com/yeasy/agentic_ai_guide/blob/main/tests/test_offline_smoke.py)展示了一次加法调用如何记录结果，以及缺少结束动作时的报错。
 - **做技术选型与上线评审** · 用[框架选型指南](https://yeasy.gitbook.io/agentic_ai_guide/di-san-bu-fen-gong-cheng-shi-jian-yu-luo-di/08_frameworks/8.1_ecosystem)比较候选架构，再用[生产化检查清单](https://yeasy.gitbook.io/agentic_ai_guide/di-san-bu-fen-gong-cheng-shi-jian-yu-luo-di/09_agentops/9.8_experiment_to_production)检查试点是否达到上线条件。
 - **评估试点投资与治理** · 先读[自主度与监控](https://yeasy.gitbook.io/agentic_ai_guide/di-san-bu-fen-gong-cheng-shi-jian-yu-luo-di/09_agentops/9.9_autonomy_metrics)，确定授权范围和人工接管条件。随后建立成本与收益基线，落实治理责任，检查用户能否撤销操作，再评估扩大试点的风险。
 
