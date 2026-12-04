@@ -109,7 +109,7 @@ class VolatileFactsTests(unittest.TestCase):
             "GPT-5.6",
             "GPT-5.3-Codex",
             "Fable 5 已于 2026-07-01 恢复全球访问",
-            "Mythos 5 非普遍可用，仅限 Project Glasswing 获批客户",
+            "Mythos 5 非普遍可用，仅向通过 Anthropic 验证计划",
             "2026-07-01 的恢复公告记录当时先恢复给一组美国机构",
             "Claude Sonnet 5",
             "`claude-sonnet-5`",
