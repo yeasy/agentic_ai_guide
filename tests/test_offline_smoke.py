@@ -30,7 +30,7 @@ class OfflineSmokeTests(unittest.TestCase):
         for chapter in chapters:
             with self.subTest(chapter=chapter):
                 self.assertIn(
-                    "../examples/offline_smoke.py",
+                    "](https://github.com/yeasy/agentic_ai_guide/blob/main/examples/offline_smoke.py)",
                     chapter.read_text(encoding="utf-8"),
                 )
 

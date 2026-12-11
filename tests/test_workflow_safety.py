@@ -13,6 +13,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 WORKFLOW_DIR = ROOT / ".github" / "workflows"
 FULL_ACTION_SHA = re.compile(r"^[^@\s]+@[0-9a-f]{40}$")
+# The shared first-party step is pinned to a commit without a release tag.
+SHARED_AUTOMERGE_ACTION = "yeasy/AgentGo/.github/actions/dependency-automerge"
 EXPECTED_WORKFLOWS = (
     "ci.yaml",
     "preview-pdf.yml",
@@ -241,10 +243,13 @@ class WorkflowSafetyTests(unittest.TestCase):
                 match = re.search(r"\buses:\s*([^\s#]+)(?:\s+#\s*(\S+))?", line)
                 if match:
                     action, version = match.groups()
+                    shared_automerge = (
+                        name == "dependabot-automerge.yml"
+                        and action.partition("@")[0] == SHARED_AUTOMERGE_ACTION
+                    )
                     if (
                         not FULL_ACTION_SHA.fullmatch(action)
-                        or not version
-                        or not version.startswith("v")
+                        or (not shared_automerge and not (version or "").startswith("v"))
                     ):
                         failures.append(f"{name}:{number}: {line.strip()}")
                 if "uses: actions/checkout@" in line:
