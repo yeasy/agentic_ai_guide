@@ -2,7 +2,7 @@
 
 从单体设计到多智能体协作，掌握智能体的开发、评估与治理。
 
-**[在 GitBook 阅读第一章 · 智能体范式](https://yeasy.gitbook.io/agentic_ai_guide/di-yi-bu-fen-dan-ti-zhi-neng-jia-gou/01_paradigm)**
+**[在线阅读](https://baohua.ai/books/agentic_ai_guide/)** · [GitBook 阅读](https://yeasy.gitbook.io/agentic_ai_guide/di-yi-bu-fen-dan-ti-zhi-neng-jia-gou/01_paradigm)
 
 [全书目录（GitHub）](https://github.com/yeasy/agentic_ai_guide/blob/main/SUMMARY.md) · [正式 PDF（发布页）](https://github.com/yeasy/agentic_ai_guide/releases/latest)
 
