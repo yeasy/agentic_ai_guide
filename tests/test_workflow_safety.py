@@ -320,6 +320,12 @@ class WorkflowSafetyTests(unittest.TestCase):
     def test_publication_workflows_build_and_verify_pdf_html_and_checksums(self):
         for name in ("ci.yaml", "preview-pdf.yml", "auto-release.yml"):
             text = self.workflow_text(name)
+            self.assertIn("python3-pikepdf", text, name)
+            self.assertRegex(
+                text,
+                r'--output ("?dist/\S+\.pdf"?)\s+/usr/bin/python3 tools/apply_cover\.py \1\s',
+                f"{name}: apply the linked cover to the built PDF before verification",
+            )
             self.assertIn("npm ci --prefix tools/mermaid --ignore-scripts", text, name)
             self.assertIn("tools/mermaid/node_modules/.bin", text, name)
             self.assertIn("tools/render_mermaid.py", text, name)

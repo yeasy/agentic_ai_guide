@@ -6,7 +6,7 @@
 
 [全书目录（GitHub）](https://github.com/yeasy/agentic_ai_guide/blob/main/SUMMARY.md) · [正式 PDF（发布页）](https://github.com/yeasy/agentic_ai_guide/releases/latest)
 
-<img src="_images/cover.jpg" width="210" alt="智能体 AI 权威指南封面">
+<a href="https://baohua.ai/"><img src="_images/cover.jpg" width="210" alt="智能体 AI 权威指南封面"></a>
 
 ## 关于本书
 

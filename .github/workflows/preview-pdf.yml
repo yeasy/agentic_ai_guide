@@ -32,7 +32,7 @@ jobs:
       - name: Install CJK fonts and PDF inspection tools
         run: |
           sudo apt-get update
-          sudo apt-get install -y fonts-noto-cjk fonts-noto-cjk-extra poppler-utils
+          sudo apt-get install -y fonts-noto-cjk fonts-noto-cjk-extra poppler-utils python3-pikepdf
 
       - name: Resolve latest mdPress release
         run: |
@@ -95,6 +95,7 @@ jobs:
           mkdir -p dist
           title=$(python3 -c 'import json; print(json.load(open("book.json"))["title"])')
           mdpress build --format pdf --output dist/agentic_ai_guide.pdf
+          /usr/bin/python3 tools/apply_cover.py dist/agentic_ai_guide.pdf
           python3 tools/render_mermaid.py \
             --book-dir . \
             --svg-out "$RUNNER_TEMP/mermaid-svg" \
