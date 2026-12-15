@@ -80,6 +80,7 @@ UPLOAD_RELEASE_COMMAND = [
     "upload",
     "preview-pdf",
     "dist/agentic_ai_guide.pdf",
+    "dist/agentic_ai_guide-en.pdf",
     "dist/agentic_ai_guide.html",
     "dist/SHA256SUMS",
     "--clobber",
@@ -137,7 +138,7 @@ create_release = [
     "--latest=false", "--verify-tag",
 ]
 upload_release = [
-    "release", "upload", "preview-pdf", "dist/agentic_ai_guide.pdf",
+    "release", "upload", "preview-pdf", "dist/agentic_ai_guide.pdf", "dist/agentic_ai_guide-en.pdf",
     "dist/agentic_ai_guide.html", "dist/SHA256SUMS", "--clobber",
 ]
 
