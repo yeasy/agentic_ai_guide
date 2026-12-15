@@ -4,7 +4,7 @@ Learn to develop, evaluate, and govern agents, from single-agent design to multi
 
 **[Read online](https://baohua.ai/books/agentic_ai_guide/en/)** · [Chinese edition](https://baohua.ai/books/agentic_ai_guide/) · [GitBook (Chinese)](https://yeasy.gitbook.io/agentic_ai_guide/di-yi-bu-fen-dan-ti-zhi-neng-jia-gou/01_paradigm)
 
-[Contents on GitHub](https://github.com/yeasy/agentic_ai_guide/blob/main/en/SUMMARY.md) · [PDF releases (Chinese)](https://github.com/yeasy/agentic_ai_guide/releases/latest)
+[Contents on GitHub](https://github.com/yeasy/agentic_ai_guide/blob/main/en/SUMMARY.md) · [Download PDF](https://github.com/yeasy/agentic_ai_guide/releases/download/preview-pdf/agentic_ai_guide-en.pdf)
 
 <a href="https://baohua.ai/"><img src="cover.png" width="210" alt="Agentic AI Guide cover"></a>
 
@@ -86,7 +86,7 @@ brew install --cask yeasy/tap/mdpress-cli
 mdpress-cli serve
 ```
 
-The [PDF preview of the default branch](https://github.com/yeasy/agentic_ai_guide/releases/download/preview-pdf/agentic_ai_guide.pdf) updates as changes land on the main branch. Official editions are available on the releases page.
+The [PDF preview of the default branch](https://github.com/yeasy/agentic_ai_guide/releases/download/preview-pdf/agentic_ai_guide-en.pdf) updates as changes land on the main branch. Official editions are available on the releases page.
 
 </details>
 
