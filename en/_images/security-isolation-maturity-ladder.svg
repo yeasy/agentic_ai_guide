@@ -1,0 +1,62 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>Levels of agent isolation</title>
+  <defs>
+    <linearGradient id="bg" x1="40" y1="40" x2="1160" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAFC"/>
+      <stop offset="1" stop-color="#FFF7ED"/>
+    </linearGradient>
+    <linearGradient id="arrow" x1="168" y1="650" x2="1038" y2="112" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F97316"/>
+      <stop offset="1" stop-color="#16A34A"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="1200" height="760" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="10" stdDeviation="18" flood-color="#C7B59C" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <rect x="24" y="24" width="1152" height="712" rx="32" fill="url(#bg)"/>
+  <text x="74" y="88" fill="#0F172A" font-size="30" font-weight="700" font-family="Arial, sans-serif">Levels of agent isolation</text>
+  <text x="74" y="124" fill="#334155" font-size="18" font-family="Arial, sans-serif">Stronger isolation limits damage from injection but complicates operations.</text>
+
+  <g filter="url(#shadow)">
+    <path d="M150 620H360V530H530V440H700V350H870V260H1040V620H150Z" fill="#FFFFFF"/>
+  </g>
+
+  <rect x="150" y="530" width="210" height="90" fill="#FEE2E2"/>
+  <text x="170" y="558" fill="#991B1B" font-size="18" font-weight="700" font-family="Arial, sans-serif">1. No isolation</text>
+  <text x="170" y="583" fill="#7F1D1D" font-size="15" font-family="Arial, sans-serif">Agents and code share</text>
+  <text x="170" y="604" fill="#7F1D1D" font-size="15" font-family="Arial, sans-serif">files and credentials.</text>
+
+  <rect x="360" y="440" width="170" height="180" fill="#FED7AA"/>
+  <text x="372" y="478" fill="#9A3412" font-size="18" font-weight="700" font-family="Arial, sans-serif">2. Key proxy</text>
+  <text x="372" y="506" fill="#9A3412" font-size="15" font-family="Arial, sans-serif">Keys stay private.</text>
+  <text x="372" y="528" fill="#9A3412" font-size="15" font-family="Arial, sans-serif">Shared execution.</text>
+
+  <rect x="530" y="350" width="170" height="270" fill="#FDE68A"/>
+  <text x="544" y="532" fill="#92400E" font-size="18" font-weight="700" font-family="Arial, sans-serif">3. One sandbox</text>
+  <text x="544" y="560" fill="#92400E" font-size="15" font-family="Arial, sans-serif">Host isolated.</text>
+  <text x="544" y="582" fill="#92400E" font-size="15" font-family="Arial, sans-serif">Agents and code</text>
+  <text x="544" y="604" fill="#92400E" font-size="15" font-family="Arial, sans-serif">share permissions.</text>
+
+  <rect x="700" y="260" width="170" height="360" fill="#DCFCE7"/>
+  <text x="714" y="414" fill="#166534" font-size="18" font-weight="700" font-family="Arial, sans-serif">4. Split runtime</text>
+  <text x="714" y="442" fill="#166534" font-size="15" font-family="Arial, sans-serif">Separate containers</text>
+  <text x="714" y="464" fill="#166534" font-size="15" font-family="Arial, sans-serif"><tspan x="714">or VMs for code</tspan><tspan x="714" dy="20">and harness.</tspan></text>
+
+  <rect x="870" y="170" width="170" height="450" fill="#BFDBFE"/>
+  <text x="880" y="296" fill="#1D4ED8" font-size="18" font-weight="700" font-family="Arial, sans-serif">5. Key injection</text>
+  <text x="880" y="324" fill="#1E3A8A" font-size="15" font-family="Arial, sans-serif">Separate runtimes.</text>
+  <text x="880" y="346" fill="#1E3A8A" font-size="15" font-family="Arial, sans-serif">A proxy keeps keys</text>
+  <text x="880" y="368" fill="#1E3A8A" font-size="15" font-family="Arial, sans-serif">away from code.</text>
+
+  <path d="M180 652C338 624 490 548 634 438C760 342 888 232 1038 112" stroke="url(#arrow)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M1006 112H1038V144" stroke="#16A34A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text x="140" y="694" fill="#C2410C" font-size="18" font-family="Arial, sans-serif">High risk, low cost</text>
+  <text x="974" y="80" fill="#166534" font-size="18" font-family="Arial, sans-serif">Stronger controls</text>
+
+  <rect x="74" y="170" width="260" height="96" rx="24" fill="#0F172A"/>
+  <text x="92" y="202" fill="#F8FAFC" font-size="20" font-weight="700" font-family="Arial, sans-serif">Choosing a level</text>
+  <text x="92" y="229" fill="#CBD5E1" font-size="15" font-family="Arial, sans-serif">Prototypes can use levels 2–3.</text>
+  <text x="92" y="251" fill="#CBD5E1" font-size="15" font-family="Arial, sans-serif">Aim for level 5 in production.</text>
+</svg>
