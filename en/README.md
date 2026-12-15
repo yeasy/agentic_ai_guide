@@ -6,7 +6,7 @@ Learn to develop, evaluate, and govern agents, from single-agent design to multi
 
 [Contents on GitHub](https://github.com/yeasy/agentic_ai_guide/blob/main/en/SUMMARY.md) · [PDF releases (Chinese)](https://github.com/yeasy/agentic_ai_guide/releases/latest)
 
-<a href="https://baohua.ai/"><img src="../_images/cover.jpg" width="210" alt="Agentic AI Guide cover"></a>
+<a href="https://baohua.ai/"><img src="cover.png" width="210" alt="Agentic AI Guide cover"></a>
 
 ## About This Book
 
