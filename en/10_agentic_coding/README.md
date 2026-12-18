@@ -21,6 +21,8 @@ The five sections follow the work from task selection to engineering practice.
 - `10.4` explains the P-D-E-R development cycle and how to combine it with specification-driven and test-driven development
 - `10.5` covers engineering practices, including human oversight models, checkpoint mechanisms, and compound engineering
 
+> 💡 For how coding agents fit into the full software life cycle, from requirements through verification, evaluation, and release, see [*Software Engineering in the Age of AI*](https://baohua.ai/books/ai_software_engineering_guide/en/).
+
 ---
 
 **Next section**: [10.1 The Programming Paradigm Shift](10.1_paradigm.md)

@@ -21,7 +21,7 @@ This book explains how agents work, how to design their architecture, and how to
 - **Selecting technologies and reviewing production readiness** · Use the [Framework Selection Guide](08_frameworks/8.1_ecosystem.md) to compare candidate architectures, then use the [Production Readiness Checklist](09_agentops/9.8_experiment_to_production.md) to determine whether a pilot is ready for deployment.
 - **Evaluating pilot investments and governance** · Read [Autonomy and Monitoring](09_agentops/9.9_autonomy_metrics.md) first to define the scope of authorization and the conditions for human intervention. Then establish cost and benefit baselines, assign governance responsibilities, and check whether users can undo actions before assessing the risks of expanding the pilot.
 
-This book assumes a basic understanding of AI and large language models. For a grounding in the fundamentals, read [*AI for Beginners*](https://yeasy.gitbook.io/ai_beginner_guide). To practice designing prompts, see the [*Prompt Engineering Guide*](https://yeasy.gitbook.io/prompt_engineering_guide).
+This book assumes a basic understanding of AI and large language models. For a grounding in the fundamentals, read [*AI for Beginners*](https://baohua.ai/books/ai_beginner_guide/en/). To practice designing prompts, see the [*Prompt Engineering Guide*](https://baohua.ai/books/prompt_engineering_guide/en/).
 
 <details>
 
@@ -62,12 +62,13 @@ For information that changes frequently, such as model availability, APIs, proto
 
 <summary>Related Books in the Series</summary>
 
-- [*Context Engineering Guide*](https://yeasy.gitbook.io/context_engineering_guide) · Explore context management and memory architectures for agents in depth.
-- [*Claude Technical Guide*](https://yeasy.gitbook.io/claude_guide) · Practice tool calling, MCP, and agent programming with Claude.
-- [*AI Security Guide*](https://yeasy.gitbook.io/ai_security_guide) · Learn about secure agent system design and offensive and defensive security practices.
-- [*OpenClaw Guide*](https://yeasy.gitbook.io/openclaw_guide) · Use OpenClaw as a case study to understand how to implement and use open-source agents.
-- [*LLM Internals*](https://yeasy.gitbook.io/llm_internals) · Explore the principles and architectures of the large language models behind agents.
-- [*Harness Engineering Guide*](https://yeasy.gitbook.io/harness_engineering_guide) · Study the infrastructure that supports agent execution, observability, and governance in depth.
+- [*Context Engineering Guide*](https://baohua.ai/books/context_engineering_guide/en/) · Explore context management and memory architectures for agents in depth.
+- [*Claude Technical Guide*](https://baohua.ai/books/claude_guide/en/) · Practice tool calling, MCP, and agent programming with Claude.
+- [*AI Security Guide*](https://baohua.ai/books/ai_security_guide/en/) · Learn about secure agent system design and offensive and defensive security practices.
+- [*OpenClaw Guide*](https://baohua.ai/books/openclaw_guide/en/) · Use OpenClaw as a case study to understand how to implement and use open-source agents.
+- [*LLM Internals*](https://baohua.ai/books/llm_internals/en/) · Explore the principles and architectures of the large language models behind agents.
+- [*Harness Engineering Guide*](https://baohua.ai/books/harness_engineering_guide/en/) · Study the infrastructure that supports agent execution, observability, and governance in depth.
+- [*Software Engineering in the Age of AI*](https://baohua.ai/books/ai_software_engineering_guide/en/) · Deliver reliable software with coding agents.
 
 </details>
 

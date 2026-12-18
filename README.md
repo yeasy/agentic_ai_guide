@@ -21,7 +21,7 @@
 - **做技术选型与上线评审** · 用[框架选型指南](https://yeasy.gitbook.io/agentic_ai_guide/di-san-bu-fen-gong-cheng-shi-jian-yu-luo-di/08_frameworks/8.1_ecosystem)比较候选架构，再用[生产化检查清单](https://yeasy.gitbook.io/agentic_ai_guide/di-san-bu-fen-gong-cheng-shi-jian-yu-luo-di/09_agentops/9.8_experiment_to_production)检查试点是否达到上线条件。
 - **评估试点投资与治理** · 先读[自主度与监控](https://yeasy.gitbook.io/agentic_ai_guide/di-san-bu-fen-gong-cheng-shi-jian-yu-luo-di/09_agentops/9.9_autonomy_metrics)，确定授权范围和人工接管条件。随后建立成本与收益基线，落实治理责任，检查用户能否撤销操作，再评估扩大试点的风险。
 
-本书假设读者对 AI 和大语言模型有基本了解。可先读[《零基础学 AI》](https://yeasy.gitbook.io/ai_beginner_guide)补足基础概念，或读[《大模型提示词工程指南》](https://yeasy.gitbook.io/prompt_engineering_guide)练习提示词设计。
+本书假设读者对 AI 和大语言模型有基本了解。可先读[《零基础学 AI》](https://baohua.ai/books/ai_beginner_guide/)补足基础概念，或读[《大模型提示词工程指南》](https://baohua.ai/books/prompt_engineering_guide/)练习提示词设计。
 
 <details>
 
@@ -62,12 +62,13 @@
 
 <summary>相关系列图书</summary>
 
-- [《大模型上下文工程权威指南》](https://yeasy.gitbook.io/context_engineering_guide) · 深入理解智能体的上下文管理与记忆架构。
-- [《Claude 技术指南》](https://yeasy.gitbook.io/claude_guide) · 练习 Claude 工具调用、MCP 与智能体编程。
-- [《大模型安全权威指南》](https://yeasy.gitbook.io/ai_security_guide) · 学习智能体系统的安全设计与攻防实践。
-- [《OpenClaw 入门到精通》](https://yeasy.gitbook.io/openclaw_guide) · 以 OpenClaw 为例理解开源智能体的实现与应用。
-- [《大模型原理与架构》](https://yeasy.gitbook.io/llm_internals) · 了解智能体背后大语言模型的原理与架构。
-- [《智能体 Harness 工程指南》](https://yeasy.gitbook.io/harness_engineering_guide) · 深入学习支撑智能体执行、观测与治理的基础设施。
+- [《大模型上下文工程权威指南》](https://baohua.ai/books/context_engineering_guide/) · 深入理解智能体的上下文管理与记忆架构。
+- [《Claude 技术指南》](https://baohua.ai/books/claude_guide/) · 练习 Claude 工具调用、MCP 与智能体编程。
+- [《大模型安全权威指南》](https://baohua.ai/books/ai_security_guide/) · 学习智能体系统的安全设计与攻防实践。
+- [《OpenClaw 入门到精通》](https://baohua.ai/books/openclaw_guide/) · 以 OpenClaw 为例理解开源智能体的实现与应用。
+- [《大模型原理与架构》](https://baohua.ai/books/llm_internals/) · 了解智能体背后大语言模型的原理与架构。
+- [《智能体 Harness 工程指南》](https://baohua.ai/books/harness_engineering_guide/) · 深入学习支撑智能体执行、观测与治理的基础设施。
+- [《AI 时代的软件工程》](https://baohua.ai/books/ai_software_engineering_guide/) · 用编码智能体交付可靠的软件。
 
 </details>
 
