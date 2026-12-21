@@ -58,6 +58,19 @@ class OfflineSmokeTests(unittest.TestCase):
         with self.assertRaises(RuntimeError):
             smoke.run_tool_loop((calls[0],), {"add": lambda left, right: left + right})
 
+    def test_prompt_cache_discounts_only_the_cached_input_tokens(self):
+        smoke = load_smoke_module(self)
+        prices = dict(input_usd_per_million=Decimal("2"), output_usd_per_million=Decimal("10"))
+        event = {"input_tokens": 1000, "cached_input_tokens": 600,
+                 "output_tokens": 500, "tool_cost_usd": "0.02"}
+        cost = smoke.sample_cost([event], cached_input_usd_per_million=Decimal("1"), **prices)
+        self.assertEqual(cost, Decimal("0.0264"))
+        with self.assertRaises(ValueError):
+            smoke.sample_cost([event], **prices)
+        with self.assertRaises(ValueError):
+            smoke.sample_cost([{**event, "cached_input_tokens": 1001}],
+                              cached_input_usd_per_million=Decimal("1"), **prices)
+
     def test_cost_sampling_uses_decimal_arithmetic(self):
         smoke = load_smoke_module(self)
         sample = smoke.sample_cost(

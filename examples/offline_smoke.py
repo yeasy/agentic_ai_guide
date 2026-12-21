@@ -67,13 +67,22 @@ def sample_cost(
     *,
     input_usd_per_million: Decimal,
     output_usd_per_million: Decimal,
+    cached_input_usd_per_million: Decimal | None = None,
 ) -> Decimal:
-    """Calculate sampled model and tool cost without binary floating-point drift."""
+    """Input totals include cached reads. Add separate write fees outside this estimate."""
 
     million = Decimal(1_000_000)
     total = Decimal("0")
     for event in events:
-        total += Decimal(str(event.get("input_tokens", 0))) * input_usd_per_million / million
+        inputs = Decimal(str(event.get("input_tokens", 0)))
+        cached = Decimal(str(event.get("cached_input_tokens", 0)))
+        if not 0 <= cached <= inputs:
+            raise ValueError("cached_input_tokens must be between zero and input_tokens")
+        if cached:
+            if cached_input_usd_per_million is None:
+                raise ValueError("cached input requires a cache read price")
+            total += cached * cached_input_usd_per_million / million
+        total += (inputs - cached) * input_usd_per_million / million
         total += Decimal(str(event.get("output_tokens", 0))) * output_usd_per_million / million
         total += Decimal(str(event.get("tool_cost_usd", "0")))
     return total
