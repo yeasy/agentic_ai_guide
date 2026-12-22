@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 304" width="720" height="304" role="img" aria-labelledby="ch09-sidecar-proxy-t ch09-sidecar-proxy-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#000000">
+<title id="ch09-sidecar-proxy-t">侧车代理的出站请求拦截与密钥注入</title>
+<desc id="ch09-sidecar-proxy-d">智能体容器发出的请求只带占位符。侧车代理检查域名是否在白名单中：在则注入真实密钥，再发往外部 API；不在则拒绝并记录。外部 API 的响应经代理返回智能体。</desc>
+<defs><marker id="ch09-sidecar-proxy-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.8L10 5L0 9.2z" fill="#8c8c8c"/></marker></defs>
+<rect width="720" height="304" fill="#ffffff"/>
+<rect x="10" y="50" width="130" height="186" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="75" y="129" font-weight="600" text-anchor="middle">智能体容器</text>
+<text x="75" y="148" font-size="12.5" text-anchor="middle" fill="#434343">只有占位符</text>
+<text x="75" y="167" font-size="12.5" text-anchor="middle" fill="#434343">接触不到真实密钥</text>
+<rect x="236" y="10" width="330" height="240" rx="8" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/>
+<text x="252" y="34" font-weight="600">侧车代理</text>
+<path d="M268 50H372L388 82L372 114H268L252 82Z" fill="#f0f0f0" stroke="#d9d9d9" stroke-width="1.5"/>
+<text x="320" y="77.5" text-anchor="middle">域名在</text>
+<text x="320" y="96.5" text-anchor="middle">白名单中？</text>
+<rect x="440" y="54" width="112" height="56" rx="6" fill="#f0f0f0" stroke="#d9d9d9" stroke-width="1.5"/>
+<text x="496" y="77.5" font-weight="600" text-anchor="middle">注入</text>
+<text x="496" y="96.5" font-weight="600" text-anchor="middle">真实密钥</text>
+<rect x="252" y="150" width="136" height="40" rx="6" fill="#f0f0f0" stroke="#d9d9d9" stroke-width="1.5"/>
+<text x="320" y="175" text-anchor="middle">拒绝并记录</text>
+<rect x="622" y="50" width="88" height="186" rx="6" fill="#f6ffed" stroke="#52c41a" stroke-width="1.2"/>
+<text x="666" y="148" font-weight="600" text-anchor="middle">外部 API</text>
+<path d="M140 82L251 82" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch09-sidecar-proxy-a)"/>
+<text x="188" y="72.5" font-size="12.5" text-anchor="middle">请求</text>
+<text x="188" y="102" font-size="12" font-family="SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" fill="#434343">$API_KEY</text>
+<path d="M388 82L439 82" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch09-sidecar-proxy-a)"/>
+<text x="410" y="72.5" font-size="12.5" text-anchor="middle">是</text>
+<path d="M320 114L320 149" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch09-sidecar-proxy-a)"/>
+<text x="332" y="136.5" font-size="12.5">否</text>
+<path d="M552 82L621 82" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch09-sidecar-proxy-a)"/>
+<text x="593" y="72.5" font-size="12" text-anchor="middle">放行</text>
+<path d="M622 220L141 220" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch09-sidecar-proxy-a)"/>
+<rect x="351.25" y="210.5" width="99.5" height="19" fill="#fafafa"/>
+<text x="401" y="224.5" font-size="12.5" text-anchor="middle">响应经代理返回</text>
+<path d="M75 236L75 272Q75 280 83 280L232 280" fill="none" stroke="#8c8c8c" stroke-width="1.3" stroke-dasharray="5 4"/>
+<path d="M233 273L247 287M247 273L233 287" stroke="#434343" stroke-width="2.2" fill="none"/>
+<text x="258" y="284.5" font-size="13">网络层禁止绕过代理、直接出站</text>
+</svg>

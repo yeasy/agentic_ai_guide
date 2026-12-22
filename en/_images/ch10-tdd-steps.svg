@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 246" width="720" height="246" role="img" aria-labelledby="ch10-tdd-steps-t ch10-tdd-steps-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#000000">
+<title id="ch10-tdd-steps-t">A TDD-based agent workflow</title>
+<desc id="ch10-tdd-steps-d">Write and commit the tests first, then write the implementation. Step 1: the agent writes tests from the expected inputs and outputs, with no implementation. Step 2: the agent runs the tests and confirms they fail, still with no implementation. Step 3: the developer commits the tests once satisfied. Step 4: the agent writes the implementation, revising it while tests fail, and must not change the tests. Step 5: the developer commits the implementation once satisfied.</desc>
+<defs><marker id="ch10-tdd-steps-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="246" fill="#FFFFFF"/>
+<rect x="10" y="10" width="422" height="200" rx="8" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1"/>
+<rect x="450" y="10" width="260" height="200" rx="8" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1"/>
+<text x="24" y="34" font-weight="600">Commit the tests first</text>
+<text x="464" y="34" font-weight="600">Then write the implementation</text>
+<rect x="22" y="82" width="122" height="76" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="83" y="107" font-size="13.5" font-weight="600" text-anchor="middle">1. Define</text>
+<text x="83" y="128" font-size="12.5" text-anchor="middle" fill="#434343">Write tests from</text>
+<text x="83" y="145" font-size="12.5" text-anchor="middle" fill="#434343">expected I/O</text>
+<rect x="26" y="168" width="114" height="26" rx="4" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="83" y="185.5" font-size="12" text-anchor="middle">No implementation</text>
+<rect x="160" y="82" width="122" height="76" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="221" y="107" font-size="13.5" font-weight="600" text-anchor="middle">2. Verify failure</text>
+<text x="221" y="128" font-size="12.5" text-anchor="middle" fill="#434343">Run the tests,</text>
+<text x="221" y="145" font-size="12.5" text-anchor="middle" fill="#434343">confirm they fail</text>
+<rect x="164" y="168" width="114" height="26" rx="4" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="221" y="185.5" font-size="12" text-anchor="middle">No implementation</text>
+<rect x="298" y="82" width="122" height="76" rx="6" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="359" y="107" font-size="13.5" font-weight="600" text-anchor="middle">3. Commit tests</text>
+<text x="359" y="128" font-size="12.5" text-anchor="middle" fill="#434343">By the developer</text>
+<text x="359" y="145" font-size="12.5" text-anchor="middle" fill="#434343">once satisfied</text>
+<rect x="462" y="82" width="110" height="76" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="517" y="107" font-size="13.5" font-weight="600" text-anchor="middle">4. Implement</text>
+<text x="517" y="128" font-size="12.5" text-anchor="middle" fill="#434343">Write code until</text>
+<text x="517" y="145" font-size="12.5" text-anchor="middle" fill="#434343">the tests pass</text>
+<rect x="466" y="168" width="102" height="26" rx="4" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="517" y="185.5" font-size="12" text-anchor="middle">No test changes</text>
+<rect x="588" y="82" width="110" height="76" rx="6" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="643" y="107" font-size="13.5" font-weight="600" text-anchor="middle">5. Commit code</text>
+<text x="643" y="128" font-size="12.5" text-anchor="middle" fill="#434343">By the developer</text>
+<text x="643" y="145" font-size="12.5" text-anchor="middle" fill="#434343">once satisfied</text>
+<path d="M144 120L159 120" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-tdd-steps-a)"/>
+<path d="M282 120L297 120" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-tdd-steps-a)"/>
+<path d="M420 120L461 120" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-tdd-steps-a)"/>
+<path d="M572 120L587 120" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-tdd-steps-a)"/>
+<path d="M552 82L552 71Q552 63 544 63L490 63Q482 63 482 71L482 81" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-tdd-steps-a)"/>
+<text x="517" y="57" font-size="12.5" text-anchor="middle" fill="#262626">Fails: keep revising</text>
+<rect x="78" y="222" width="22" height="13" rx="3" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="107" y="233" font-size="12.5" fill="#434343">Done by the agent</text>
+<rect x="235" y="222" width="22" height="13" rx="3" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="264" y="233" font-size="12.5" fill="#434343">Committed by the developer</text>
+<rect x="446" y="222" width="22" height="13" rx="3" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="475" y="233" font-size="12.5" fill="#434343">Not allowed in this step</text>
+</svg>

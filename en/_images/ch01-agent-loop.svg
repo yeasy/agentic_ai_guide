@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" role="img" aria-labelledby="ch01-agent-loop-t ch01-agent-loop-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch01-agent-loop-t">Core components of a standard agent loop</title>
+<desc id="ch01-agent-loop-d">The reasoner works from the goal and state, the action selector picks the next step, the tool runtime runs the call, and the observation parser processes the result. The loop then decides whether to continue, finish, or ask for help. Continuing updates state and memory and returns to the reasoner. Asking for help brings in human feedback, which also updates the state. Finishing produces the final output. Policy and permission guardrails check before action selection, tool execution, and final output.</desc>
+<defs><marker id="ch01-agent-loop-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="340" fill="#FFFFFF"/>
+<rect x="10" y="20" width="104" height="56" rx="28" fill="#FFF7E6" stroke="#FA8C16" stroke-width="1.2"/>
+<text x="62" y="44" font-weight="600" text-anchor="middle">Goal and</text>
+<text x="62" y="62" font-weight="600" text-anchor="middle">constraints</text>
+<rect x="148" y="20" width="112" height="56" rx="6" fill="#E6F7FF" stroke="#1890FF" stroke-width="1.2"/>
+<text x="204" y="44" font-weight="600" text-anchor="middle">Reasoner</text>
+<text x="204" y="62" font-size="12.5" text-anchor="middle" fill="#434343">Uses goal, state</text>
+<rect x="306" y="20" width="104" height="56" rx="6" fill="#E6F7FF" stroke="#1890FF" stroke-width="1.2"/>
+<text x="358" y="44" font-weight="600" text-anchor="middle">Action</text>
+<text x="358" y="62" font-weight="600" text-anchor="middle">selector</text>
+<rect x="456" y="20" width="108" height="56" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="510" y="44" font-weight="600" text-anchor="middle">Tool</text>
+<text x="510" y="62" font-weight="600" text-anchor="middle">runtime</text>
+<rect x="602" y="20" width="108" height="56" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="656" y="44" font-weight="600" text-anchor="middle">Observation</text>
+<text x="656" y="62" font-weight="600" text-anchor="middle">parser</text>
+<path d="M114 48L148 48" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-agent-loop-a)"/>
+<path d="M260 48L306 48" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-agent-loop-a)"/>
+<path d="M410 48L456 48" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-agent-loop-a)"/>
+<path d="M564 48L602 48" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-agent-loop-a)"/>
+<path d="M278 37C282 40 285 40.5 287 40.5V47C287 53 283 57 278 59C273 57 269 53 269 47V40.5C271 40.5 274 40 278 37Z" fill="#FFFFFF" stroke="#434343" stroke-width="1.4" stroke-linejoin="round"/><path d="M274.2 48L277 51L282 45" fill="none" stroke="#434343" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M430 37C434 40 437 40.5 439 40.5V47C439 53 435 57 430 59C425 57 421 53 421 47V40.5C423 40.5 426 40 430 37Z" fill="#FFFFFF" stroke="#434343" stroke-width="1.4" stroke-linejoin="round"/><path d="M426.2 48L429 51L434 45" fill="none" stroke="#434343" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M588 130H694L710 162L694 194H588L572 162Z" fill="#E6F7FF" stroke="#1890FF" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="641" y="158" font-size="13.5" font-weight="600" text-anchor="middle">Continue, finish,</text>
+<text x="641" y="176" font-size="13.5" font-weight="600" text-anchor="middle">or ask for help?</text>
+<path d="M656 76L656 130" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-agent-loop-a)"/>
+<rect x="136" y="136" width="136" height="52" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="204" y="167" font-weight="600" text-anchor="middle">State and memory</text>
+<path d="M204 136L204 76" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-agent-loop-a)"/>
+<path d="M572 162L272 162" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-agent-loop-a)"/>
+<rect x="388.987" y="152.5" width="62.026" height="19" fill="#FFFFFF"/>
+<text x="420" y="166.5" font-size="12.5" text-anchor="middle" fill="#434343">Continue</text>
+<rect x="340" y="222" width="150" height="44" rx="22" fill="#FFF7E6" stroke="#FA8C16" stroke-width="1.2"/>
+<text x="415" y="249" font-weight="600" text-anchor="middle">Human feedback</text>
+<path d="M612 194L612 236Q612 244 604 244L490 244" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-agent-loop-a)"/>
+<rect x="512.68" y="234.5" width="78.64" height="19" fill="#FFFFFF"/>
+<text x="552" y="248.5" font-size="12.5" text-anchor="middle" fill="#434343">Ask for help</text>
+<path d="M340 244L212 244Q204 244 204 236L204 188" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-agent-loop-a)"/>
+<rect x="594" y="284" width="116" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="652" y="311" font-weight="600" text-anchor="middle">Final output</text>
+<path d="M672 194L672 284" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-agent-loop-a)"/>
+<path d="M672 221C676 224 679 224.5 681 224.5V231C681 237 677 241 672 243C667 241 663 237 663 231V224.5C665 224.5 668 224 672 221Z" fill="#FFFFFF" stroke="#434343" stroke-width="1.4" stroke-linejoin="round"/><path d="M668.2 232L671 235L676 229" fill="none" stroke="#434343" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="649.664" y="250.5" width="44.671" height="19" fill="#FFFFFF"/>
+<text x="672" y="264.5" font-size="12.5" text-anchor="middle" fill="#434343">Finish</text>
+<path d="M24 297C28 300 31 300.5 33 300.5V307C33 313 29 317 24 319C19 317 15 313 15 307V300.5C17 300.5 20 300 24 297Z" fill="#FFFFFF" stroke="#434343" stroke-width="1.4" stroke-linejoin="round"/><path d="M20.2 308L23 311L28 305" fill="none" stroke="#434343" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="42" y="312.5" font-size="12.5" fill="#434343">Checked by policy and permission guardrails</text>
+</svg>

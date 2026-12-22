@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 372" width="720" height="372" role="img" aria-labelledby="ch03-vector-limits-t ch03-vector-limits-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch03-vector-limits-t">Limits of vector search and what graph memory adds</title>
+<desc id="ch03-vector-limits-d">The user asks: How is that project I mentioned last week coming along? Answering requires a time range, the project being referred to, and the link between the project and its progress. Vector search cannot interpret last week, cannot resolve that project, and cannot connect the project to its progress, so it returns semantically similar but contextually irrelevant documents. Graph memory records validity periods on relationships, stores entities as nodes, and can follow relationships from the project to its progress.</desc>
+<defs><marker id="ch03-vector-limits-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="372" fill="#FFFFFF"/>
+<rect x="180" y="10" width="452" height="44" rx="22" fill="#FFF7E6" stroke="#FA8C16" stroke-width="1.2"/>
+<text x="406" y="37" font-weight="600" text-anchor="middle">How is that project I mentioned last week coming along?</text>
+<path d="M406 54L406 64Q406 72 398 72L214 72Q206 72 206 80L206 94" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-vector-limits-a)"/>
+<text x="206" y="112" font-weight="600" text-anchor="middle">“last week”</text>
+<path d="M406 54L406 94" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-vector-limits-a)"/>
+<text x="406" y="112" font-weight="600" text-anchor="middle">“that project”</text>
+<path d="M406 54L406 64Q406 72 414 72L598 72Q606 72 606 80L606 94" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-vector-limits-a)"/>
+<text x="606" y="112" font-weight="600" text-anchor="middle">“coming along”</text>
+<rect x="10" y="126" width="700" height="134" rx="8" fill="#FAFAFA" stroke="#E3E3E3" stroke-width="1"/>
+<text x="58" y="166" font-weight="600" text-anchor="middle">Vector</text>
+<text x="58" y="184" font-weight="600" text-anchor="middle">search</text>
+<rect x="10" y="274" width="700" height="88" rx="8" fill="#FAFAFA" stroke="#E3E3E3" stroke-width="1"/>
+<text x="58" y="314" font-weight="600" text-anchor="middle">Graph</text>
+<text x="58" y="332" font-weight="600" text-anchor="middle">memory</text>
+<rect x="112" y="142" width="188" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="214" y="165" font-size="13" text-anchor="middle">Cannot interpret</text>
+<text x="214" y="183" font-size="13" text-anchor="middle">the time reference</text>
+<circle cx="126" cy="156" r="8" fill="#FFFFFF" stroke="#595959" stroke-width="1.2"/><path d="M122.8 152.8L129.2 159.2M129.2 152.8L122.8 159.2" stroke="#595959" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="112" y="290" width="188" height="56" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="214" y="314" font-size="13" text-anchor="middle">Validity periods allow</text>
+<text x="214" y="332" font-size="13" text-anchor="middle">filtering by time</text>
+<circle cx="126" cy="304" r="8" fill="#FFFFFF" stroke="#595959" stroke-width="1.2"/><path d="M122.4 304.2L125.2 307L129.8 301.2" fill="none" stroke="#595959" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="312" y="142" width="188" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="414" y="165" font-size="13" text-anchor="middle">Cannot resolve</text>
+<text x="414" y="183" font-size="13" text-anchor="middle">the reference</text>
+<circle cx="326" cy="156" r="8" fill="#FFFFFF" stroke="#595959" stroke-width="1.2"/><path d="M322.8 152.8L329.2 159.2M329.2 152.8L322.8 159.2" stroke="#595959" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="312" y="290" width="188" height="56" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="414" y="314" font-size="13" text-anchor="middle">Entities are nodes, so</text>
+<text x="414" y="332" font-size="13" text-anchor="middle">the project is found</text>
+<circle cx="326" cy="304" r="8" fill="#FFFFFF" stroke="#595959" stroke-width="1.2"/><path d="M322.4 304.2L325.2 307L329.8 301.2" fill="none" stroke="#595959" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="512" y="142" width="188" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="614" y="165" font-size="13" text-anchor="middle">Cannot connect the</text>
+<text x="614" y="183" font-size="13" text-anchor="middle">project to its progress</text>
+<circle cx="526" cy="156" r="8" fill="#FFFFFF" stroke="#595959" stroke-width="1.2"/><path d="M522.8 152.8L529.2 159.2M529.2 152.8L522.8 159.2" stroke="#595959" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="512" y="290" width="188" height="56" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="614" y="314" font-size="13" text-anchor="middle">Following relationships</text>
+<text x="614" y="332" font-size="13" text-anchor="middle">leads to the progress</text>
+<circle cx="526" cy="304" r="8" fill="#FFFFFF" stroke="#595959" stroke-width="1.2"/><path d="M522.4 304.2L525.2 307L529.8 301.2" fill="none" stroke="#595959" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M406 196L406 218" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-vector-limits-a)"/>
+<path d="M206 196V207H606V196" fill="none" stroke="#8C8C8C" stroke-width="1.3"/>
+<text x="406" y="240" font-size="13.5" font-weight="600" text-anchor="middle">Returns semantically similar but contextually irrelevant documents</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260" role="img" aria-labelledby="ch04-multimodal-architecture-t ch04-multimodal-architecture-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch04-multimodal-architecture-t">Architecture of a multimodal agent</title>
+<desc id="ch04-multimodal-architecture-d">Images, audio, and text go through vision, audio, and text encoders, merge in the fusion layer, and enter the reasoning core built on an LLM backbone, which produces text responses, image generation, speech synthesis, and action execution.</desc>
+<defs><marker id="ch04-multimodal-architecture-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="260" fill="#FFFFFF"/>
+<text x="52" y="26" font-size="13" font-weight="600" text-anchor="middle">Input</text>
+<text x="188" y="26" font-size="13" font-weight="600" text-anchor="middle">Encoding</text>
+<text x="334" y="26" font-size="13" font-weight="600" text-anchor="middle">Fusion</text>
+<text x="470" y="26" font-size="13" font-weight="600" text-anchor="middle">Reasoning core</text>
+<text x="640" y="26" font-size="13" font-weight="600" text-anchor="middle">Output</text>
+<rect x="10" y="57" width="84" height="46" rx="6" fill="#FFF7E6" stroke="#FA8C16" stroke-width="1.2"/>
+<text x="52" y="85" text-anchor="middle">Image</text>
+<rect x="126" y="57" width="124" height="46" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="188" y="85" text-anchor="middle">Vision encoder</text>
+<path d="M94 80L126 80" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-multimodal-architecture-a)"/>
+<path d="M250 80L286 80" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-multimodal-architecture-a)"/>
+<rect x="10" y="123" width="84" height="46" rx="6" fill="#FFF7E6" stroke="#FA8C16" stroke-width="1.2"/>
+<text x="52" y="151" text-anchor="middle">Audio</text>
+<rect x="126" y="123" width="124" height="46" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="188" y="151" text-anchor="middle">Audio encoder</text>
+<path d="M94 146L126 146" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-multimodal-architecture-a)"/>
+<path d="M250 146L286 146" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-multimodal-architecture-a)"/>
+<rect x="10" y="189" width="84" height="46" rx="6" fill="#FFF7E6" stroke="#FA8C16" stroke-width="1.2"/>
+<text x="52" y="217" text-anchor="middle">Text</text>
+<rect x="126" y="189" width="124" height="46" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="188" y="217" text-anchor="middle">Text encoder</text>
+<path d="M94 212L126 212" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-multimodal-architecture-a)"/>
+<path d="M250 212L286 212" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-multimodal-architecture-a)"/>
+<rect x="286" y="46" width="96" height="204" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="334" y="144" font-size="13.5" font-weight="600" text-anchor="middle">Multimodal</text>
+<text x="334" y="162" font-size="13.5" font-weight="600" text-anchor="middle">fusion</text>
+<rect x="418" y="46" width="104" height="204" rx="6" fill="#E6F7FF" stroke="#1890FF" stroke-width="1.2"/>
+<text x="470" y="144" font-weight="600" text-anchor="middle">LLM</text>
+<text x="470" y="162" font-weight="600" text-anchor="middle">backbone</text>
+<path d="M382 146L418 146" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-multimodal-architecture-a)"/>
+<rect x="570" y="46" width="140" height="42" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="640" y="72" text-anchor="middle">Text response</text>
+<path d="M522 67L570 67" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-multimodal-architecture-a)"/>
+<rect x="570" y="100" width="140" height="42" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="640" y="126" text-anchor="middle">Image generation</text>
+<path d="M522 121L570 121" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-multimodal-architecture-a)"/>
+<rect x="570" y="154" width="140" height="42" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="640" y="180" text-anchor="middle">Speech synthesis</text>
+<path d="M522 175L570 175" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-multimodal-architecture-a)"/>
+<rect x="570" y="208" width="140" height="42" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="640" y="234" text-anchor="middle">Action execution</text>
+<path d="M522 229L570 229" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-multimodal-architecture-a)"/>
+</svg>

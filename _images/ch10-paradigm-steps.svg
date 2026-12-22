@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" width="720" height="280" role="img" aria-labelledby="ch10-paradigm-steps-t ch10-paradigm-steps-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#000000">
+<title id="ch10-paradigm-steps-t">编程范式的演进</title>
+<desc id="ch10-paradigm-steps-d">六级台阶，越往上，开发者写的内容离意图越近。1950 年代：机器码与汇编，手动管理地址。1970 年代：结构化编程，C、Pascal，控制流抽象和模块化。1990 年代：面向对象编程，Java、C++，数据封装和继承多态。2000 年代：敏捷与 IDE，自动化测试和重构工具。2021 年起：AI 辅助编程，代码补全和片段生成。2025 年起：Agentic Coding，规划、执行、验证闭环。</desc>
+<defs><marker id="ch10-paradigm-steps-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="280" fill="#FFFFFF"/>
+<path d="M20 250L20 22" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-paradigm-steps-a)"/>
+<text x="32" y="30" font-size="12.5" fill="#262626">离意图更近</text>
+<text x="12" y="270" font-size="12.5" fill="#262626">离机器更近</text>
+<rect x="40" y="136" width="109" height="114" rx="4" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="94.5" y="156" font-size="12.5" text-anchor="middle" fill="#434343">1950 年代</text>
+<text x="94.5" y="177" font-size="13.5" font-weight="600" text-anchor="middle">机器码与汇编</text>
+<text x="94.5" y="198" font-size="12.5" text-anchor="middle" fill="#434343">手动管理地址</text>
+<rect x="152" y="112" width="109" height="138" rx="4" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="206.5" y="132" font-size="12.5" text-anchor="middle" fill="#434343">1970 年代</text>
+<text x="206.5" y="153" font-size="13.5" font-weight="600" text-anchor="middle">结构化编程</text>
+<text x="206.5" y="174" font-size="12.5" text-anchor="middle" fill="#434343">C、Pascal</text>
+<text x="206.5" y="191" font-size="12.5" text-anchor="middle" fill="#434343">控制流抽象</text>
+<text x="206.5" y="208" font-size="12.5" text-anchor="middle" fill="#434343">模块化</text>
+<rect x="264" y="88" width="109" height="162" rx="4" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="318.5" y="108" font-size="12.5" text-anchor="middle" fill="#434343">1990 年代</text>
+<text x="318.5" y="129" font-size="13.5" font-weight="600" text-anchor="middle">面向对象编程</text>
+<text x="318.5" y="150" font-size="12.5" text-anchor="middle" fill="#434343">Java、C++</text>
+<text x="318.5" y="167" font-size="12.5" text-anchor="middle" fill="#434343">数据封装</text>
+<text x="318.5" y="184" font-size="12.5" text-anchor="middle" fill="#434343">继承与多态</text>
+<rect x="376" y="64" width="109" height="186" rx="4" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="430.5" y="84" font-size="12.5" text-anchor="middle" fill="#434343">2000 年代</text>
+<text x="430.5" y="105" font-size="13.5" font-weight="600" text-anchor="middle">敏捷与 IDE</text>
+<text x="430.5" y="126" font-size="12.5" text-anchor="middle" fill="#434343">自动化测试</text>
+<text x="430.5" y="143" font-size="12.5" text-anchor="middle" fill="#434343">重构工具</text>
+<rect x="488" y="40" width="109" height="210" rx="4" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="542.5" y="60" font-size="12.5" text-anchor="middle" fill="#434343">2021 年起</text>
+<text x="542.5" y="81" font-size="13.5" font-weight="600" text-anchor="middle">AI 辅助编程</text>
+<text x="542.5" y="102" font-size="12.5" text-anchor="middle" fill="#434343">代码补全</text>
+<text x="542.5" y="119" font-size="12.5" text-anchor="middle" fill="#434343">片段生成</text>
+<rect x="600" y="16" width="109" height="234" rx="4" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="654.5" y="36" font-size="12.5" text-anchor="middle" fill="#434343">2025 年起</text>
+<text x="654.5" y="57" font-size="13.5" font-weight="600" text-anchor="middle">Agentic Coding</text>
+<text x="654.5" y="78" font-size="12.5" text-anchor="middle" fill="#434343">规划、执行、</text>
+<text x="654.5" y="95" font-size="12.5" text-anchor="middle" fill="#434343">验证闭环</text>
+</svg>

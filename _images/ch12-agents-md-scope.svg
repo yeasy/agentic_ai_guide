@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 316" width="720" height="316" role="img" aria-labelledby="ch12-agents-md-scope-t ch12-agents-md-scope-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#000000">
+<title id="ch12-agents-md-scope-t">AGENTS.md 的位置与作用范围</title>
+<desc id="ch12-agents-md-scope-d">项目根目录有 README.md 和 AGENTS.md。README.md 向人介绍项目，根目录的 AGENTS.md 适用于整个项目。src 和 tests 子目录可以各有一份 AGENTS.md，补充或覆盖上级指令。以编辑 src 下的文件为例，指令冲突时的优先次序是：用户在对话中的明确要求，src 下的 AGENTS.md，根目录的 AGENTS.md。</desc>
+<defs><marker id="ch12-agents-md-scope-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="316" fill="#FFFFFF"/>
+<rect x="10" y="10" width="460" height="296" rx="8" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1"/>
+<text x="26" y="34" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="600">project-root/</text>
+<rect x="26" y="48" width="206" height="52" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="129" y="69" font-family="Menlo, Consolas, monospace" font-size="13" text-anchor="middle">README.md</text>
+<text x="129" y="88" font-size="12.5" text-anchor="middle" fill="#434343">向人介绍项目</text>
+<rect x="248" y="48" width="206" height="52" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="351" y="69" font-family="Menlo, Consolas, monospace" font-size="13" text-anchor="middle">AGENTS.md</text>
+<text x="351" y="88" font-size="12.5" text-anchor="middle" fill="#434343">适用于整个项目</text>
+<rect x="26" y="116" width="206" height="176" rx="8" fill="#FFFFFF" stroke="#BFBFBF"/>
+<text x="40" y="138" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="600">src/</text>
+<rect x="40" y="150" width="178" height="68" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="129" y="171" font-family="Menlo, Consolas, monospace" font-size="13" text-anchor="middle">AGENTS.md</text>
+<text x="129" y="190" font-size="12.5" text-anchor="middle" fill="#434343">可选：补充或</text>
+<text x="129" y="207" font-size="12.5" text-anchor="middle" fill="#434343">覆盖上级指令</text>
+<rect x="248" y="116" width="206" height="176" rx="8" fill="#FFFFFF" stroke="#BFBFBF"/>
+<text x="262" y="138" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="600">tests/</text>
+<rect x="262" y="150" width="178" height="68" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="351" y="171" font-family="Menlo, Consolas, monospace" font-size="13" text-anchor="middle">AGENTS.md</text>
+<text x="351" y="190" font-size="12.5" text-anchor="middle" fill="#434343">可选：补充或</text>
+<text x="351" y="207" font-size="12.5" text-anchor="middle" fill="#434343">覆盖上级指令</text>
+<rect x="40" y="232" width="178" height="44" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="129" y="259" font-size="13" text-anchor="middle">被编辑的文件</text>
+<text x="600" y="28" font-size="13.5" font-weight="600" text-anchor="middle">编辑 src/ 下的文件时</text>
+<text x="600" y="46" font-size="13.5" font-weight="600" text-anchor="middle">指令冲突谁优先</text>
+<rect x="490" y="62" width="220" height="56" rx="6" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="600" y="86" font-weight="600" text-anchor="middle">用户的明确要求</text>
+<text x="600" y="105" font-size="12.5" text-anchor="middle" fill="#434343">在对话中提出</text>
+<path d="M600 118L600 155" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch12-agents-md-scope-a)"/>
+<text x="609" y="140" font-size="12.5" fill="#262626">优先于</text>
+<rect x="490" y="156" width="220" height="56" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="600" y="180" font-family="Menlo, Consolas, monospace" font-size="13" text-anchor="middle">src/AGENTS.md</text>
+<text x="600" y="199" font-size="12.5" text-anchor="middle" fill="#434343">离被编辑文件最近</text>
+<path d="M600 212L600 249" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch12-agents-md-scope-a)"/>
+<text x="609" y="234" font-size="12.5" fill="#262626">优先于</text>
+<rect x="490" y="250" width="220" height="56" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="600" y="274" font-weight="600" text-anchor="middle">根目录 AGENTS.md</text>
+<text x="600" y="293" font-size="12.5" text-anchor="middle" fill="#434343">适用于整个项目</text>
+</svg>

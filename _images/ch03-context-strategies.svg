@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 232" width="720" height="232" role="img" aria-labelledby="ch03-context-strategies-t ch03-context-strategies-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch03-context-strategies-t">四大上下文策略的统一管线</title>
+<desc id="ch03-context-strategies-d">用户请求到来后依次执行四步：持久化加载偏好、快照和长期记忆，筛选做检索、重排序和预算裁剪，压缩摘要历史并提取结构化字段，隔离过滤工具域并路由子智能体。结果组成 ContextPack，交给当前推理步的模型，产生的结果、日志和用户反馈写回外部存储。</desc>
+<defs><marker id="ch03-context-strategies-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="232" fill="#FFFFFF"/>
+<rect x="6" y="33" width="96" height="56" rx="28" fill="#FFF7E6" stroke="#FA8C16" stroke-width="1.2"/>
+<text x="54" y="57" font-size="13.5" font-weight="600" text-anchor="middle">任务或</text>
+<text x="54" y="75" font-size="13.5" font-weight="600" text-anchor="middle">用户请求</text>
+<path d="M102 61L132 61" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-context-strategies-a)"/>
+<rect x="132" y="20" width="128" height="82" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="196" y="48" font-weight="600" text-anchor="middle">持久化</text>
+<text x="196" y="66" font-size="12.5" text-anchor="middle" fill="#434343">加载偏好、快照</text>
+<text x="196" y="84" font-size="12.5" text-anchor="middle" fill="#434343">和长期记忆</text>
+<circle cx="134" cy="20" r="9.5" fill="#FFFFFF" stroke="#8C8C8C"/>
+<text x="134" y="24.3" font-size="12" font-weight="600" text-anchor="middle">1</text>
+<path d="M260 61L282 61" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-context-strategies-a)"/>
+<rect x="282" y="20" width="128" height="82" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="346" y="48" font-weight="600" text-anchor="middle">筛选</text>
+<text x="346" y="66" font-size="12.5" text-anchor="middle" fill="#434343">检索、重排序</text>
+<text x="346" y="84" font-size="12.5" text-anchor="middle" fill="#434343">按预算裁剪</text>
+<circle cx="284" cy="20" r="9.5" fill="#FFFFFF" stroke="#8C8C8C"/>
+<text x="284" y="24.3" font-size="12" font-weight="600" text-anchor="middle">2</text>
+<path d="M410 61L432 61" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-context-strategies-a)"/>
+<rect x="432" y="20" width="128" height="82" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="496" y="48" font-weight="600" text-anchor="middle">压缩</text>
+<text x="496" y="66" font-size="12.5" text-anchor="middle" fill="#434343">摘要历史</text>
+<text x="496" y="84" font-size="12.5" text-anchor="middle" fill="#434343">提取结构化字段</text>
+<circle cx="434" cy="20" r="9.5" fill="#FFFFFF" stroke="#8C8C8C"/>
+<text x="434" y="24.3" font-size="12" font-weight="600" text-anchor="middle">3</text>
+<path d="M560 61L582 61" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-context-strategies-a)"/>
+<rect x="582" y="20" width="128" height="82" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="646" y="48" font-weight="600" text-anchor="middle">隔离</text>
+<text x="646" y="66" font-size="12.5" text-anchor="middle" fill="#434343">过滤工具域</text>
+<text x="646" y="84" font-size="12.5" text-anchor="middle" fill="#434343">路由子智能体</text>
+<circle cx="584" cy="20" r="9.5" fill="#FFFFFF" stroke="#8C8C8C"/>
+<text x="584" y="24.3" font-size="12" font-weight="600" text-anchor="middle">4</text>
+<rect x="582" y="146" width="128" height="72" rx="6" fill="#FFFFFF" stroke="#434343" stroke-width="1.8"/>
+<text x="646" y="169" font-weight="600" text-anchor="middle">ContextPack</text>
+<text x="646" y="187" font-size="12.5" text-anchor="middle" fill="#434343">统一的上下文</text>
+<text x="646" y="205" font-size="12.5" text-anchor="middle" fill="#434343">数据包</text>
+<rect x="432" y="146" width="128" height="72" rx="6" fill="#E6F7FF" stroke="#1890FF" stroke-width="1.2"/>
+<text x="496" y="178" font-weight="600" text-anchor="middle">模型</text>
+<text x="496" y="196" font-size="12.5" text-anchor="middle" fill="#434343">当前推理步</text>
+<rect x="282" y="146" width="128" height="72" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="346" y="178" font-weight="600" text-anchor="middle">结果、日志</text>
+<text x="346" y="196" font-weight="600" text-anchor="middle">用户反馈</text>
+<path d="M646 102L646 146" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-context-strategies-a)"/>
+<path d="M582 182L560 182" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-context-strategies-a)"/>
+<path d="M432 182L410 182" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-context-strategies-a)"/>
+<path d="M282 182L204 182Q196 182 196 174L196 102" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-context-strategies-a)"/>
+<rect x="178.5" y="132.5" width="35" height="19" fill="#FFFFFF"/>
+<text x="196" y="146.5" font-size="12.5" text-anchor="middle" fill="#434343">写回</text>
+</svg>

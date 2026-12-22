@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 214" width="720" height="214" role="img" aria-labelledby="ch09-pge-roles-t ch09-pge-roles-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#000000">
+<title id="ch09-pge-roles-t">PGE 三角色分离流程</title>
+<desc id="ch09-pge-roles-d">任务交给规划者，规划者把需求扩展为规格。生成者动手前与评估者商定本轮的完成标准，再按规格实现。评估者独立检查生成物，未达标时把具体问题返回生成者，达标则完成。</desc>
+<defs><marker id="ch09-pge-roles-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.8L10 5L0 9.2z" fill="#8c8c8c"/></marker></defs>
+<rect width="720" height="214" fill="#ffffff"/>
+<rect x="10" y="68" width="66" height="40" rx="20" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="43" y="93" text-anchor="middle">任务</text>
+<path d="M76 88L103 88" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch09-pge-roles-a)"/>
+<rect x="104" y="48" width="126" height="80" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="167" y="83.5" font-weight="600" text-anchor="middle">规划者</text>
+<text x="167" y="102.5" font-size="12" text-anchor="middle" fill="#434343">把需求扩展为规格</text>
+<path d="M230 88L289 88" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch09-pge-roles-a)"/>
+<text x="259" y="78.5" font-size="12.5" text-anchor="middle">规格</text>
+<rect x="290" y="48" width="126" height="80" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="353" y="83.5" font-weight="600" text-anchor="middle">生成者</text>
+<text x="353" y="102.5" font-size="12.5" text-anchor="middle" fill="#434343">按规格实现</text>
+<rect x="584" y="48" width="126" height="80" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="647" y="83.5" font-weight="600" text-anchor="middle">评估者</text>
+<text x="647" y="102.5" font-size="12" text-anchor="middle" fill="#434343">用独立上下文检查</text>
+<path d="M416 60L583 60" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch09-pge-roles-a)" marker-start="url(#ch09-pge-roles-a)"/>
+<rect x="450.25" y="50.5" width="99.5" height="19" fill="#ffffff"/>
+<text x="500" y="64.5" font-size="12.5" text-anchor="middle">先商定完成标准</text>
+<path d="M416 88L583 88" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch09-pge-roles-a)"/>
+<rect x="475.25" y="78.5" width="49.5" height="19" fill="#ffffff"/>
+<text x="500" y="92.5" font-size="12.5" text-anchor="middle">生成物</text>
+<path d="M584 116L417 116" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch09-pge-roles-a)"/>
+<rect x="444" y="106.5" width="112" height="19" fill="#ffffff"/>
+<text x="500" y="120.5" font-size="12.5" text-anchor="middle">未达标：具体问题</text>
+<path d="M647 128L647 165" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch09-pge-roles-a)"/>
+<rect x="628.5" y="137.5" width="37" height="19" fill="#ffffff"/>
+<text x="647" y="151.5" font-size="12.5" text-anchor="middle">达标</text>
+<rect x="592" y="166" width="110" height="38" rx="19" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="647" y="190" text-anchor="middle">完成</text>
+</svg>

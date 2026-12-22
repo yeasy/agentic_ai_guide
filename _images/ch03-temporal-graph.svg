@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380" role="img" aria-labelledby="ch03-temporal-graph-t ch03-temporal-graph-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch03-temporal-graph-t">时序知识图谱示例：每条关系都带有时间</title>
+<desc id="ch03-temporal-graph-d">上半部分是图：张三负责项目 Alpha 和项目 Beta，项目 Alpha 产出一次版本发布。下半部分是三条关系在时间轴上的位置：负责 Alpha 持续过去一段时间，产出版本发布发生在某一日期，负责 Beta 从最近一段时间开始，仍然成立。</desc>
+<defs><marker id="ch03-temporal-graph-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="380" fill="#FFFFFF"/>
+<rect x="20" y="76" width="118" height="52" rx="26" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="79" y="98" font-weight="600" text-anchor="middle">张三</text>
+<text x="79" y="116" font-size="12.5" text-anchor="middle" fill="#434343">人员</text>
+<rect x="330" y="20" width="130" height="52" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="395" y="42" font-weight="600" text-anchor="middle">项目 Alpha</text>
+<text x="395" y="60" font-size="12.5" text-anchor="middle" fill="#434343">项目</text>
+<rect x="330" y="132" width="130" height="52" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="395" y="154" font-weight="600" text-anchor="middle">项目 Beta</text>
+<text x="395" y="172" font-size="12.5" text-anchor="middle" fill="#434343">项目</text>
+<rect x="574" y="20" width="126" height="52" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="637" y="42" font-weight="600" text-anchor="middle">版本发布</text>
+<text x="637" y="60" font-size="12.5" text-anchor="middle" fill="#434343">事件</text>
+<path d="M79 76L79 54Q79 46 87 46L330 46" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-temporal-graph-a)"/>
+<path d="M79 128L79 150Q79 158 87 158L330 158" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-temporal-graph-a)"/>
+<path d="M460 46L574 46" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-temporal-graph-a)"/>
+<text x="229" y="38.5" font-size="12.5" text-anchor="middle" fill="#434343">负责</text>
+<text x="229" y="150.5" font-size="12.5" text-anchor="middle" fill="#434343">负责</text>
+<text x="532" y="38.5" font-size="12.5" text-anchor="middle" fill="#434343">产出</text>
+<circle cx="162" cy="46" r="9.5" fill="#FFFFFF" stroke="#8C8C8C"/>
+<text x="162" y="50.3" font-size="12" font-weight="600" text-anchor="middle">1</text>
+<circle cx="162" cy="158" r="9.5" fill="#FFFFFF" stroke="#8C8C8C"/>
+<text x="162" y="162.3" font-size="12" font-weight="600" text-anchor="middle">3</text>
+<circle cx="482" cy="46" r="9.5" fill="#FFFFFF" stroke="#8C8C8C"/>
+<text x="482" y="50.3" font-size="12" font-weight="600" text-anchor="middle">2</text>
+<rect x="10" y="206" width="700" height="164" rx="8" fill="#FAFAFA" stroke="#E3E3E3" stroke-width="1"/>
+<text x="26" y="230" font-size="13" font-weight="600">关系成立的时间</text>
+<circle cx="36" cy="256" r="9.5" fill="#FFFFFF" stroke="#8C8C8C"/>
+<text x="36" y="260.3" font-size="12" font-weight="600" text-anchor="middle">1</text>
+<text x="54" y="260.5" font-size="13">张三负责项目 Alpha</text>
+<path d="M262 256H680" stroke="#E3E3E3"/>
+<path d="M294 247H516Q520 247 520 251V261Q520 265 516 265H294Q290 265 290 261V251Q290 247 294 247" fill="#FFFFFF" stroke="#8C8C8C" stroke-width="1.2"/>
+<text x="405" y="260.5" font-size="12.5" text-anchor="middle" fill="#434343">过去一段时间</text>
+<circle cx="36" cy="286" r="9.5" fill="#FFFFFF" stroke="#8C8C8C"/>
+<text x="36" y="290.3" font-size="12" font-weight="600" text-anchor="middle">2</text>
+<text x="54" y="290.5" font-size="13">项目 Alpha 产出版本发布</text>
+<path d="M262 286H680" stroke="#E3E3E3"/>
+<circle cx="470" cy="286" r="6" fill="#FFFFFF" stroke="#434343" stroke-width="1.8"/>
+<rect x="479" y="276.5" width="47.5" height="19" fill="#FAFAFA"/>
+<text x="484" y="290.5" font-size="12.5" fill="#434343">某日期</text>
+<circle cx="36" cy="316" r="9.5" fill="#FFFFFF" stroke="#8C8C8C"/>
+<text x="36" y="320.3" font-size="12" font-weight="600" text-anchor="middle">3</text>
+<text x="54" y="320.5" font-size="13">张三负责项目 Beta</text>
+<path d="M262 316H680" stroke="#E3E3E3"/>
+<path d="M504 307H680M680 325H504Q500 325 500 321V311Q500 307 504 307" fill="#FFFFFF" stroke="#8C8C8C" stroke-width="1.2"/>
+<text x="590" y="320.5" font-size="12.5" text-anchor="middle" fill="#434343">最近一段时间</text>
+<path d="M262 346L694 346" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-temporal-graph-a)"/>
+<text x="262" y="363" font-size="12.5" fill="#434343">过去</text>
+<text x="680" y="363" font-size="12.5" text-anchor="middle" fill="#434343">现在</text>
+</svg>

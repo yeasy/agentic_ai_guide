@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 356" width="720" height="356" role="img" aria-labelledby="ch02-tree-of-thoughts-t ch02-tree-of-thoughts-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch02-tree-of-thoughts-t">Tree of Thoughts generates, scores, and prunes one level at a time</title>
+<desc id="ch02-tree-of-thoughts-d">Three thoughts are generated from the initial state and scored: A gets 0.6, B 0.9, and C 0.2. Only B is kept, and A and C are pruned. B expands into B.1 with 0.5 and B.2 with 0.95. B.2 is kept and expanded further.</desc>
+<defs><marker id="ch02-tree-of-thoughts-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="356" fill="#FFFFFF"/>
+<rect x="10" y="88" width="700" height="80" rx="8" fill="#FAFAFA" stroke="#E3E3E3" stroke-width="1"/>
+<text x="26" y="133" font-weight="600">Level 1</text>
+<rect x="10" y="202" width="700" height="80" rx="8" fill="#FAFAFA" stroke="#E3E3E3" stroke-width="1"/>
+<text x="26" y="247" font-weight="600">Level 2</text>
+<rect x="325" y="12" width="130" height="42" rx="21" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="390" y="38" font-weight="600" text-anchor="middle">Initial state</text>
+<path d="M390 54L390 63Q390 71 382 71L218 71Q210 71 210 79L210 102" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch02-tree-of-thoughts-a)"/>
+<rect x="145" y="102" width="130" height="52" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="210" y="124" font-weight="600" text-anchor="middle">Thought A</text>
+<text x="210" y="142" font-size="12.5" text-anchor="middle" fill="#434343">Score 0.6</text>
+<circle cx="275" cy="102" r="8" fill="#FFFFFF" stroke="#595959" stroke-width="1.2"/><path d="M271.8 98.8L278.2 105.2M278.2 98.8L271.8 105.2" stroke="#595959" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M390 54L390 102" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch02-tree-of-thoughts-a)"/>
+<rect x="325" y="102" width="130" height="52" rx="6" fill="#FFFFFF" stroke="#434343" stroke-width="1.8"/>
+<text x="390" y="124" font-weight="600" text-anchor="middle">Thought B</text>
+<text x="390" y="142" font-size="12.5" text-anchor="middle" fill="#434343">Score 0.9</text>
+<path d="M390 54L390 63Q390 71 398 71L562 71Q570 71 570 79L570 102" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch02-tree-of-thoughts-a)"/>
+<rect x="505" y="102" width="130" height="52" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="570" y="124" font-weight="600" text-anchor="middle">Thought C</text>
+<text x="570" y="142" font-size="12.5" text-anchor="middle" fill="#434343">Score 0.2</text>
+<circle cx="635" cy="102" r="8" fill="#FFFFFF" stroke="#595959" stroke-width="1.2"/><path d="M631.8 98.8L638.2 105.2M638.2 98.8L631.8 105.2" stroke="#595959" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M390 154L390 177Q390 185 382 185L308 185Q300 185 300 193L300 216" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch02-tree-of-thoughts-a)"/>
+<rect x="235" y="216" width="130" height="52" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="300" y="238" font-weight="600" text-anchor="middle">B.1</text>
+<text x="300" y="256" font-size="12.5" text-anchor="middle" fill="#434343">Score 0.5</text>
+<path d="M390 154L390 177Q390 185 398 185L472 185Q480 185 480 193L480 216" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch02-tree-of-thoughts-a)"/>
+<rect x="415" y="216" width="130" height="52" rx="6" fill="#FFFFFF" stroke="#434343" stroke-width="1.8"/>
+<text x="480" y="238" font-weight="600" text-anchor="middle">B.2</text>
+<text x="480" y="256" font-size="12.5" text-anchor="middle" fill="#434343">Score 0.95</text>
+<circle cx="365" cy="216" r="8" fill="#FFFFFF" stroke="#595959" stroke-width="1.2"/><path d="M361.8 212.8L368.2 219.2M368.2 212.8L361.8 219.2" stroke="#595959" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M480 268L480 304" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch02-tree-of-thoughts-a)"/>
+<rect x="26" y="320" width="22" height="16" rx="3" fill="#FFFFFF" stroke="#434343" stroke-width="1.8"/>
+<text x="56" y="332.5" font-size="12.5" fill="#434343">Kept and expanded</text>
+<rect x="186" y="320" width="22" height="16" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="4 3"/>
+<circle cx="208" cy="320" r="6" fill="#FFFFFF" stroke="#595959" stroke-width="1.2"/><path d="M204.8 316.8L211.2 323.2M211.2 316.8L204.8 323.2" stroke="#595959" stroke-width="1.5" stroke-linecap="round"/>
+<text x="222" y="332.5" font-size="12.5" fill="#434343">Pruned</text>
+<text x="694" y="332.5" font-size="12.5" text-anchor="end" fill="#434343">Only the best state is kept at each level</text>
+</svg>

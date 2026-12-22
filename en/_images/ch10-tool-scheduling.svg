@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 444" width="720" height="444" role="img" aria-labelledby="ch10-tool-scheduling-t ch10-tool-scheduling-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#000000">
+<title id="ch10-tool-scheduling-t">How several tool calls are executed</title>
+<desc id="ch10-tool-scheduling-d">The model requests 3 tools in one response. The runtime checks whether each tool modifies state. Read-only tools do not affect one another and run concurrently: read file A, read file B, and search code start together. Tools that modify files or the environment run in order: edit file A, edit file B, and install packages each start after the previous one ends. In both cases there is one result per call, and all results are written back to the context together.</desc>
+<defs><marker id="ch10-tool-scheduling-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="444" fill="#FFFFFF"/>
+<rect x="220" y="10" width="280" height="40" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="360" y="35" text-anchor="middle">Model requests 3 tools in one response</text>
+<path d="M360 50L360 73" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-tool-scheduling-a)"/>
+<path d="M273 74H447L465 103L447 132H273L255 103Z" fill="#f0f0f0" stroke="#d9d9d9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="360" y="98.5" text-anchor="middle">Modifies state?</text>
+<text x="360" y="117.5" font-size="12.5" text-anchor="middle" fill="#434343">Checked by the runtime</text>
+<path d="M255 103L188 103Q180 103 180 111L180 161" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-tool-scheduling-a)"/>
+<rect x="166.875" y="124.5" width="26.25" height="21" fill="#FFFFFF"/>
+<text x="180" y="139.5" font-size="12.5" text-anchor="middle" fill="#262626">No</text>
+<rect x="10" y="162" width="340" height="184" rx="8" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1"/>
+<text x="180" y="187" font-size="13" font-weight="600" text-anchor="middle">Read-only, independent: run concurrently</text>
+<rect x="26" y="202" width="150" height="28" rx="4" fill="#f6ffed" stroke="#52c41a" stroke-width="1.2"/>
+<text x="101" y="221" font-size="13" text-anchor="middle">Read file A</text>
+<rect x="26" y="238" width="210" height="28" rx="4" fill="#f6ffed" stroke="#52c41a" stroke-width="1.2"/>
+<text x="131" y="257" font-size="13" text-anchor="middle">Read file B</text>
+<rect x="26" y="274" width="180" height="28" rx="4" fill="#f6ffed" stroke="#52c41a" stroke-width="1.2"/>
+<text x="116" y="293" font-size="13" text-anchor="middle">Search code</text>
+<path d="M26 322L334 322" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-tool-scheduling-a)"/>
+<rect x="160.75" y="311.5" width="38.5" height="21" fill="#FAFAFA"/>
+<text x="180" y="326.5" font-size="12.5" text-anchor="middle" fill="#262626">Time</text>
+<path d="M180 346L180 391" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-tool-scheduling-a)"/>
+<path d="M465 103L532 103Q540 103 540 111L540 161" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-tool-scheduling-a)"/>
+<rect x="523.812" y="124.5" width="32.375" height="21" fill="#FFFFFF"/>
+<text x="540" y="139.5" font-size="12.5" text-anchor="middle" fill="#262626">Yes</text>
+<rect x="370" y="162" width="340" height="184" rx="8" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1"/>
+<text x="540" y="187" font-size="13" font-weight="600" text-anchor="middle">Modifies files or environment: run in order</text>
+<rect x="386" y="202" width="96" height="28" rx="4" fill="#f6ffed" stroke="#52c41a" stroke-width="1.2"/>
+<text x="434" y="221" font-size="13" text-anchor="middle">Edit file A</text>
+<rect x="486" y="238" width="96" height="28" rx="4" fill="#f6ffed" stroke="#52c41a" stroke-width="1.2"/>
+<text x="534" y="257" font-size="13" text-anchor="middle">Edit file B</text>
+<rect x="586" y="274" width="108" height="28" rx="4" fill="#f6ffed" stroke="#52c41a" stroke-width="1.2"/>
+<text x="640" y="293" font-size="13" text-anchor="middle">Install packages</text>
+<path d="M386 322L694 322" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-tool-scheduling-a)"/>
+<rect x="520.75" y="311.5" width="38.5" height="21" fill="#FAFAFA"/>
+<text x="540" y="326.5" font-size="12.5" text-anchor="middle" fill="#262626">Time</text>
+<path d="M540 346L540 391" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-tool-scheduling-a)"/>
+<rect x="10" y="392" width="700" height="42" rx="6" fill="#f0f0f0" stroke="#d9d9d9" stroke-width="1.2"/>
+<text x="360" y="418" text-anchor="middle">One result per call, all written back to the context together</text>
+</svg>

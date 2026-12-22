@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 432" width="720" height="432" role="img" aria-labelledby="ch01-workflow-patterns-t ch01-workflow-patterns-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch01-workflow-patterns-t">四种典型的智能体工作流模式</title>
+<desc id="ch01-workflow-patterns-d">规划-执行：制定完整计划，依次执行各步骤，最后检查是否达到目标。ReAct：思考、行动、观察循环，观察结果决定下一次思考。反思-改进：执行方案、评估结果、修订方案，再重新执行。层级协作：协调者拆分任务，交给研究、写作、审核智能体，再汇总结果。</desc>
+<defs><marker id="ch01-workflow-patterns-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="432" fill="#FFFFFF"/>
+<rect x="10" y="10" width="344" height="200" rx="8" fill="#FAFAFA" stroke="#E3E3E3" stroke-width="1"/>
+<text x="26" y="37" font-weight="600">规划-执行</text>
+<text x="26" y="194" font-size="12.5" fill="#434343">适用：结构化任务、可预测的流程</text>
+<rect x="366" y="10" width="344" height="200" rx="8" fill="#FAFAFA" stroke="#E3E3E3" stroke-width="1"/>
+<text x="382" y="37" font-weight="600">ReAct</text>
+<text x="382" y="194" font-size="12.5" fill="#434343">适用：探索性任务、需要动态调整的场景</text>
+<rect x="10" y="222" width="344" height="200" rx="8" fill="#FAFAFA" stroke="#E3E3E3" stroke-width="1"/>
+<text x="26" y="249" font-weight="600">反思-改进</text>
+<text x="26" y="406" font-size="12.5" fill="#434343">适用：代码编写、内容创作等看重质量的任务</text>
+<rect x="366" y="222" width="344" height="200" rx="8" fill="#FAFAFA" stroke="#E3E3E3" stroke-width="1"/>
+<text x="382" y="249" font-weight="600">层级协作</text>
+<text x="382" y="406" font-size="12.5" fill="#434343">适用：复杂项目、需要多种专业技能的任务</text>
+<rect x="26" y="82" width="78" height="52" rx="6" fill="#E6F7FF" stroke="#1890FF" stroke-width="1.2"/>
+<text x="65" y="113" font-weight="600" text-anchor="middle">制定计划</text>
+<rect x="260" y="82" width="78" height="52" rx="6" fill="#E6F7FF" stroke="#1890FF" stroke-width="1.2"/>
+<text x="299" y="113" font-weight="600" text-anchor="middle">检查目标</text>
+<path d="M104 108L126 108" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-workflow-patterns-a)"/>
+<path d="M156 108L167 108" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-workflow-patterns-a)"/>
+<path d="M197 108L208 108" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-workflow-patterns-a)"/>
+<path d="M238 108L260 108" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-workflow-patterns-a)"/>
+<rect x="126" y="90" width="30" height="36" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="141" y="113" font-weight="600" text-anchor="middle">1</text>
+<rect x="167" y="90" width="30" height="36" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="182" y="113" font-weight="600" text-anchor="middle">2</text>
+<rect x="208" y="90" width="30" height="36" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="223" y="113" font-weight="600" text-anchor="middle">3</text>
+<text x="182" y="152.5" font-size="12.5" text-anchor="middle" fill="#434343">依次执行各步骤</text>
+<rect x="400" y="86" width="96" height="46" rx="6" fill="#E6F7FF" stroke="#1890FF" stroke-width="1.2"/>
+<text x="448" y="114" font-weight="600" text-anchor="middle">思考</text>
+<rect x="580" y="54" width="96" height="42" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="628" y="80" font-weight="600" text-anchor="middle">行动</text>
+<rect x="580" y="124" width="96" height="42" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="628" y="150" font-weight="600" text-anchor="middle">观察</text>
+<path d="M496 100L530 100Q538 100 538 92L538 83Q538 75 546 75L580 75" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-workflow-patterns-a)"/>
+<path d="M628 96L628 124" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-workflow-patterns-a)"/>
+<path d="M580 145L546 145Q538 145 538 137L538 126Q538 118 530 118L496 118" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-workflow-patterns-a)"/>
+<rect x="26" y="278" width="88" height="46" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="70" y="306" font-weight="600" text-anchor="middle">执行方案</text>
+<rect x="138" y="278" width="88" height="46" rx="6" fill="#E6F7FF" stroke="#1890FF" stroke-width="1.2"/>
+<text x="182" y="306" font-weight="600" text-anchor="middle">评估结果</text>
+<rect x="250" y="278" width="88" height="46" rx="6" fill="#E6F7FF" stroke="#1890FF" stroke-width="1.2"/>
+<text x="294" y="306" font-weight="600" text-anchor="middle">修订方案</text>
+<path d="M114 301L138 301" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-workflow-patterns-a)"/>
+<path d="M226 301L250 301" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-workflow-patterns-a)"/>
+<path d="M294 324L294 352Q294 360 286 360L78 360Q70 360 70 352L70 324" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-workflow-patterns-a)"/>
+<rect x="152" y="350.5" width="60" height="19" fill="#FAFAFA"/>
+<text x="182" y="364.5" font-size="12.5" text-anchor="middle" fill="#434343">重新执行</text>
+<rect x="438" y="264" width="200" height="50" rx="6" fill="#E6F7FF" stroke="#1890FF" stroke-width="1.2"/>
+<text x="538" y="285" font-weight="600" text-anchor="middle">协调者</text>
+<text x="538" y="303" font-size="12.5" text-anchor="middle" fill="#434343">拆分任务，汇总结果</text>
+<rect x="386" y="346" width="88" height="36" rx="6" fill="#E6F7FF" stroke="#1890FF" stroke-width="1.2"/>
+<text x="430" y="369" font-weight="600" text-anchor="middle">研究</text>
+<rect x="494" y="346" width="88" height="36" rx="6" fill="#E6F7FF" stroke="#1890FF" stroke-width="1.2"/>
+<text x="538" y="369" font-weight="600" text-anchor="middle">写作</text>
+<rect x="602" y="346" width="88" height="36" rx="6" fill="#E6F7FF" stroke="#1890FF" stroke-width="1.2"/>
+<text x="646" y="369" font-weight="600" text-anchor="middle">审核</text>
+<path d="M538 314L538 346" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-workflow-patterns-a)" marker-start="url(#ch01-workflow-patterns-a)"/>
+<path d="M438 289L420 289Q412 289 412 297L412 346" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-workflow-patterns-a)" marker-start="url(#ch01-workflow-patterns-a)"/>
+<path d="M638 289L656 289Q664 289 664 297L664 346" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-workflow-patterns-a)" marker-start="url(#ch01-workflow-patterns-a)"/>
+</svg>

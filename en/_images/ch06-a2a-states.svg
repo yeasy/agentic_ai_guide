@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430" role="img" aria-labelledby="ch06-a2a-states-t ch06-a2a-states-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#000000">
+<title id="ch06-a2a-states-t">A2A Task lifecycle state machine</title>
+<desc id="ch06-a2a-states-d">A new task is Submitted. Once accepted it moves to Working, or to Rejected if declined. Working ends in Completed when artifacts are ready, Failed on an execution error, or Canceled by the caller. It moves to InputRequired when more information is needed and returns when a reply arrives, and to AuthRequired when an action needs authorization and returns once it is obtained.</desc>
+<defs><marker id="ch06-a2a-states-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.8L10 5L0 9.2z" fill="#8c8c8c"/></marker></defs>
+<rect width="720" height="430" fill="#ffffff"/>
+<rect x="10" y="10" width="400" height="228" rx="8" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/>
+<text x="26" y="34" font-weight="600">In progress</text>
+<rect x="10" y="322" width="400" height="98" rx="8" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/>
+<rect x="560" y="10" width="150" height="296" rx="8" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/>
+<text x="635" y="34" font-weight="600" text-anchor="middle">Terminal</text>
+<text x="635" y="292" font-size="12.5" text-anchor="middle" fill="#434343">No more messages</text>
+<circle cx="34" cy="70" r="6" fill="#595959"/>
+<rect x="70" y="48" width="150" height="44" rx="6" fill="#ffffff" stroke="#a8a8a8" stroke-width="1"/>
+<text x="145" y="75" font-weight="600" text-anchor="middle">Submitted</text>
+<path d="M40 70L69 70" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch06-a2a-states-a)"/>
+<rect x="70" y="132" width="310" height="92" rx="6" fill="#ffffff" stroke="#a8a8a8" stroke-width="1"/>
+<text x="225" y="183" font-weight="600" text-anchor="middle">Working</text>
+<path d="M145 92L145 131" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch06-a2a-states-a)"/>
+<rect x="113" y="101.5" width="64" height="19" fill="#fafafa"/>
+<text x="145" y="115.5" font-size="12.5" text-anchor="middle">accepted</text>
+<rect x="574" y="48" width="122" height="44" rx="6" fill="#ffffff" stroke="#a8a8a8" stroke-width="1"/>
+<text x="635" y="75" font-weight="600" text-anchor="middle">Rejected</text>
+<rect x="574" y="108" width="122" height="44" rx="6" fill="#ffffff" stroke="#a8a8a8" stroke-width="1"/>
+<text x="635" y="135" font-weight="600" text-anchor="middle">Completed</text>
+<rect x="574" y="166" width="122" height="44" rx="6" fill="#ffffff" stroke="#a8a8a8" stroke-width="1"/>
+<text x="635" y="193" font-weight="600" text-anchor="middle">Failed</text>
+<rect x="574" y="224" width="122" height="44" rx="6" fill="#ffffff" stroke="#a8a8a8" stroke-width="1"/>
+<text x="635" y="251" font-weight="600" text-anchor="middle">Canceled</text>
+<path d="M220 70L573 70" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch06-a2a-states-a)"/>
+<rect x="464" y="60.5" width="64" height="19" fill="#ffffff"/>
+<text x="496" y="74.5" font-size="12.5" text-anchor="middle">declined</text>
+<path d="M380 150L412 150Q420 150 420 142L420 138Q420 130 428 130L573 130" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch06-a2a-states-a)"/>
+<rect x="441.25" y="120.5" width="109.5" height="19" fill="#ffffff"/>
+<text x="496" y="134.5" font-size="12.5" text-anchor="middle">artifacts ready</text>
+<path d="M380 188L573 188" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch06-a2a-states-a)"/>
+<rect x="441.25" y="178.5" width="109.5" height="19" fill="#ffffff"/>
+<text x="496" y="192.5" font-size="12.5" text-anchor="middle">execution error</text>
+<path d="M380 212L412 212Q420 212 420 220L420 238Q420 246 428 246L573 246" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch06-a2a-states-a)"/>
+<rect x="434.5" y="236.5" width="123" height="19" fill="#ffffff"/>
+<text x="496" y="250.5" font-size="12.5" text-anchor="middle">canceled by caller</text>
+<text x="26" y="411" font-size="13" font-weight="600">Interrupted, waiting for the client</text>
+<rect x="26" y="336" width="176" height="50" rx="6" fill="#ffffff" stroke="#a8a8a8" stroke-width="1"/>
+<text x="114" y="366" font-weight="600" text-anchor="middle">InputRequired</text>
+<rect x="218" y="336" width="176" height="50" rx="6" fill="#ffffff" stroke="#a8a8a8" stroke-width="1"/>
+<text x="306" y="366" font-weight="600" text-anchor="middle">AuthRequired</text>
+<path d="M84 224L84 335" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch06-a2a-states-a)"/>
+<path d="M154 336L154 225" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch06-a2a-states-a)"/>
+<rect x="51.75" y="262.5" width="64.5" height="35" fill="#ffffff"/>
+<text x="84" y="276.5" font-size="12.5" text-anchor="middle">more info</text>
+<text x="84" y="292.5" font-size="12.5" text-anchor="middle">needed</text>
+<rect x="125" y="262.5" width="58" height="35" fill="#ffffff"/>
+<text x="154" y="276.5" font-size="12.5" text-anchor="middle">reply</text>
+<text x="154" y="292.5" font-size="12.5" text-anchor="middle">received</text>
+<path d="M252 224L252 335" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch06-a2a-states-a)"/>
+<path d="M350 336L350 225" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch06-a2a-states-a)"/>
+<rect x="206.75" y="262.5" width="90.5" height="35" fill="#ffffff"/>
+<text x="252" y="276.5" font-size="12.5" text-anchor="middle">action needs</text>
+<text x="252" y="292.5" font-size="12.5" text-anchor="middle">authorization</text>
+<rect x="304.75" y="262.5" width="90.5" height="35" fill="#ffffff"/>
+<text x="350" y="276.5" font-size="12.5" text-anchor="middle">authorization</text>
+<text x="350" y="292.5" font-size="12.5" text-anchor="middle">obtained</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 316" width="720" height="316" role="img" aria-labelledby="ch12-progressive-disclosure-t ch12-progressive-disclosure-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#000000">
+<title id="ch12-progressive-disclosure-t">项目说明文件的渐进式披露</title>
+<desc id="ch12-progressive-disclosure-d">智能体先读 AGENTS.md。文件里直接写出常用指令：构建命令、代码风格、安全边界；另有索引，指向 agent_docs 目录中的详细文档：架构设计指向 architecture.md，测试指南指向 testing_guide.md，数据库模式指向 database_schema.md，修改数据模型前阅读。智能体在任务需要时才打开对应的文档。</desc>
+<defs><marker id="ch12-progressive-disclosure-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="316" fill="#FFFFFF"/>
+<rect x="10" y="136" width="80" height="48" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="50" y="165" font-weight="600" text-anchor="middle">智能体</text>
+<path d="M90 160L161 160" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch12-progressive-disclosure-a)"/>
+<text x="123" y="152" font-size="12.5" text-anchor="middle" fill="#262626">先读</text>
+<rect x="162" y="10" width="314" height="296" rx="8" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1"/>
+<text x="319" y="34" font-family="Menlo, Consolas, monospace" font-size="13.5" font-weight="600" text-anchor="middle">AGENTS.md</text>
+<text x="178" y="62" font-size="13" font-weight="600">常用指令</text>
+<rect x="178" y="72" width="90" height="36" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="223" y="95" font-size="13" text-anchor="middle">构建命令</text>
+<rect x="274" y="72" width="90" height="36" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="319" y="95" font-size="13" text-anchor="middle">代码风格</text>
+<rect x="370" y="72" width="90" height="36" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="415" y="95" font-size="13" text-anchor="middle">安全边界</text>
+<text x="178" y="136" font-size="13" font-weight="600">索引</text>
+<rect x="546" y="114" width="164" height="192" rx="8" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1"/>
+<text x="628" y="137" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="600" text-anchor="middle">agent_docs/</text>
+<rect x="178" y="146" width="282" height="44" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="319" y="173" font-size="13.5" text-anchor="middle">架构设计</text>
+<rect x="556" y="146" width="144" height="44" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="628" y="172.5" font-family="Menlo, Consolas, monospace" font-size="12.5" text-anchor="middle">architecture.md</text>
+<path d="M460 168L555 168" fill="none" stroke="#8C8C8C" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ch12-progressive-disclosure-a)"/>
+<rect x="178" y="198" width="282" height="44" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="319" y="225" font-size="13.5" text-anchor="middle">测试指南</text>
+<rect x="556" y="198" width="144" height="44" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="628" y="224.5" font-family="Menlo, Consolas, monospace" font-size="12.5" text-anchor="middle">testing_guide.md</text>
+<path d="M460 220L555 220" fill="none" stroke="#8C8C8C" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ch12-progressive-disclosure-a)"/>
+<rect x="178" y="250" width="282" height="44" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="319" y="268.5" font-size="13.5" text-anchor="middle">数据库模式</text>
+<text x="319" y="285.5" font-size="12.5" text-anchor="middle" fill="#434343">修改数据模型前阅读</text>
+<rect x="556" y="250" width="144" height="44" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="628" y="276.5" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="middle">database_schema.md</text>
+<path d="M460 272L555 272" fill="none" stroke="#8C8C8C" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ch12-progressive-disclosure-a)"/>
+<text x="628" y="98" font-size="12.5" text-anchor="middle" fill="#262626">任务需要时再打开</text>
+</svg>

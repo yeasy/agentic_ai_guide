@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 316" width="720" height="316" role="img" aria-labelledby="ch04-automation-generations-t ch04-automation-generations-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch04-automation-generations-t">三代自动化技术怎样定位同一个按钮</title>
+<desc id="ch04-automation-generations-d">第一代传统脚本把点击坐标写死，脆弱性高，通用性低。第二代 Selenium、Playwright 用 DOM 选择器 XPath 或 CSS 在页面结构中查找按钮，脆弱性中，通用性中。第三代计算机操作由模型在屏幕截图中识别按钮，脆弱性低，通用性高。</desc>
+<defs><marker id="ch04-automation-generations-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="316" fill="#FFFFFF"/>
+<rect x="10" y="10" width="224" height="296" rx="8" fill="#FAFAFA" stroke="#E3E3E3" stroke-width="1"/>
+<text x="26" y="33" font-size="12.5" fill="#434343">第一代</text>
+<text x="26" y="54" font-weight="600">传统脚本</text>
+<rect x="26" y="68" width="192" height="104" rx="6" fill="#FFFFFF" stroke="#A8A8A8"/><path d="M26 86H218" stroke="#D9D9D9"/><circle cx="37" cy="77" r="2.6" fill="#BFBFBF"/><circle cx="47" cy="77" r="2.6" fill="#BFBFBF"/><circle cx="57" cy="77" r="2.6" fill="#BFBFBF"/>
+<rect x="40" y="98" width="164" height="7" rx="3" fill="#E8E8E8"/><rect x="40" y="111" width="101.68" height="7" rx="3" fill="#E8E8E8"/>
+<rect x="40" y="136" width="94" height="24" rx="4" fill="#FFFFFF" stroke="#C6C6C6"/><rect x="142" y="136" width="62" height="24" rx="4" fill="#E8E8E8" stroke="#8C8C8C"/>
+<text x="173" y="152.5" font-size="12" text-anchor="middle">搜索</text>
+<path d="M197 90V168M32 156.5H214" stroke="#434343" stroke-width="1.1" stroke-dasharray="3 3"/><circle cx="197" cy="156.5" r="4" fill="#434343"/>
+<text x="26" y="200" font-weight="600">硬编码坐标</text>
+<text x="26" y="220" font-size="12.5" fill="#434343">点击写死的位置</text>
+<path d="M26 236H218" stroke="#E3E3E3"/>
+<text x="26" y="262.5" font-size="13">脆弱性</text>
+<rect x="110" y="253" width="16" height="10" rx="2" fill="#8C8C8C" stroke="#8C8C8C"/>
+<rect x="130" y="253" width="16" height="10" rx="2" fill="#8C8C8C" stroke="#8C8C8C"/>
+<rect x="150" y="253" width="16" height="10" rx="2" fill="#8C8C8C" stroke="#8C8C8C"/>
+<text x="178" y="262.5" font-size="13" font-weight="600">高</text>
+<text x="26" y="288.5" font-size="13">通用性</text>
+<rect x="110" y="279" width="16" height="10" rx="2" fill="#8C8C8C" stroke="#8C8C8C"/>
+<rect x="130" y="279" width="16" height="10" rx="2" fill="#FFFFFF" stroke="#8C8C8C"/>
+<rect x="150" y="279" width="16" height="10" rx="2" fill="#FFFFFF" stroke="#8C8C8C"/>
+<text x="178" y="288.5" font-size="13" font-weight="600">低</text>
+<rect x="248" y="10" width="224" height="296" rx="8" fill="#FAFAFA" stroke="#E3E3E3" stroke-width="1"/>
+<text x="264" y="33" font-size="12.5" fill="#434343">第二代</text>
+<text x="264" y="54" font-weight="600">Selenium、Playwright</text>
+<rect x="264" y="68" width="192" height="104" rx="6" fill="#FFFFFF" stroke="#A8A8A8"/><path d="M264 86H456" stroke="#D9D9D9"/><circle cx="275" cy="77" r="2.6" fill="#BFBFBF"/><circle cx="285" cy="77" r="2.6" fill="#BFBFBF"/><circle cx="295" cy="77" r="2.6" fill="#BFBFBF"/>
+<rect x="278" y="136" width="94" height="24" rx="4" fill="#FFFFFF" stroke="#C6C6C6"/><rect x="380" y="136" width="62" height="24" rx="4" fill="#E8E8E8" stroke="#8C8C8C"/>
+<text x="411" y="152.5" font-size="12" text-anchor="middle">搜索</text>
+<rect x="380" y="136" width="62" height="24" rx="4" fill="none" stroke="#434343" stroke-width="2"/>
+<text x="278" y="109" font-size="12" font-family="SFMono-Regular, Menlo, Consolas, PingFang SC, monospace">&lt;button&gt;</text>
+<path d="M342 105H411.0V133" fill="none" stroke="#434343" stroke-width="1.1"/><path d="M407.0 128L411.0 134L415.0 128" fill="none" stroke="#434343" stroke-width="1.1"/>
+<text x="264" y="200" font-weight="600">DOM 选择器</text>
+<text x="264" y="220" font-size="12.5" fill="#434343">在页面结构中查找</text>
+<path d="M264 236H456" stroke="#E3E3E3"/>
+<text x="264" y="262.5" font-size="13">脆弱性</text>
+<rect x="348" y="253" width="16" height="10" rx="2" fill="#8C8C8C" stroke="#8C8C8C"/>
+<rect x="368" y="253" width="16" height="10" rx="2" fill="#8C8C8C" stroke="#8C8C8C"/>
+<rect x="388" y="253" width="16" height="10" rx="2" fill="#FFFFFF" stroke="#8C8C8C"/>
+<text x="416" y="262.5" font-size="13" font-weight="600">中</text>
+<text x="264" y="288.5" font-size="13">通用性</text>
+<rect x="348" y="279" width="16" height="10" rx="2" fill="#8C8C8C" stroke="#8C8C8C"/>
+<rect x="368" y="279" width="16" height="10" rx="2" fill="#8C8C8C" stroke="#8C8C8C"/>
+<rect x="388" y="279" width="16" height="10" rx="2" fill="#FFFFFF" stroke="#8C8C8C"/>
+<text x="416" y="288.5" font-size="13" font-weight="600">中</text>
+<rect x="486" y="10" width="224" height="296" rx="8" fill="#FAFAFA" stroke="#E3E3E3" stroke-width="1"/>
+<text x="502" y="33" font-size="12.5" fill="#434343">第三代</text>
+<text x="502" y="54" font-weight="600">计算机操作</text>
+<rect x="502" y="68" width="192" height="104" rx="6" fill="#FFFFFF" stroke="#A8A8A8"/><path d="M502 86H694" stroke="#D9D9D9"/><circle cx="513" cy="77" r="2.6" fill="#BFBFBF"/><circle cx="523" cy="77" r="2.6" fill="#BFBFBF"/><circle cx="533" cy="77" r="2.6" fill="#BFBFBF"/>
+<rect x="516" y="98" width="164" height="7" rx="3" fill="#E8E8E8"/><rect x="516" y="111" width="101.68" height="7" rx="3" fill="#E8E8E8"/>
+<rect x="516" y="136" width="94" height="24" rx="4" fill="#FFFFFF" stroke="#C6C6C6"/><rect x="618" y="136" width="62" height="24" rx="4" fill="#E8E8E8" stroke="#8C8C8C"/>
+<text x="649" y="152.5" font-size="12" text-anchor="middle">搜索</text>
+<rect x="612" y="130" width="74" height="36" rx="3" fill="none" stroke="#434343" stroke-width="1.4" stroke-dasharray="4 3"/><path d="M506 97V90H513" fill="none" stroke="#434343" stroke-width="2"/><path d="M690 97V90H683" fill="none" stroke="#434343" stroke-width="2"/><path d="M506 161V168H513" fill="none" stroke="#434343" stroke-width="2"/><path d="M690 161V168H683" fill="none" stroke="#434343" stroke-width="2"/>
+<text x="502" y="200" font-weight="600">视觉感知</text>
+<text x="502" y="220" font-size="12.5" fill="#434343">由模型在截图中识别</text>
+<path d="M502 236H694" stroke="#E3E3E3"/>
+<text x="502" y="262.5" font-size="13">脆弱性</text>
+<rect x="586" y="253" width="16" height="10" rx="2" fill="#8C8C8C" stroke="#8C8C8C"/>
+<rect x="606" y="253" width="16" height="10" rx="2" fill="#FFFFFF" stroke="#8C8C8C"/>
+<rect x="626" y="253" width="16" height="10" rx="2" fill="#FFFFFF" stroke="#8C8C8C"/>
+<text x="654" y="262.5" font-size="13" font-weight="600">低</text>
+<text x="502" y="288.5" font-size="13">通用性</text>
+<rect x="586" y="279" width="16" height="10" rx="2" fill="#8C8C8C" stroke="#8C8C8C"/>
+<rect x="606" y="279" width="16" height="10" rx="2" fill="#8C8C8C" stroke="#8C8C8C"/>
+<rect x="626" y="279" width="16" height="10" rx="2" fill="#8C8C8C" stroke="#8C8C8C"/>
+<text x="654" y="288.5" font-size="13" font-weight="600">高</text>
+</svg>

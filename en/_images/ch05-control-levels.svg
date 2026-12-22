@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 222" width="720" height="222" role="img" aria-labelledby="ch05-control-levels-t ch05-control-levels-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#000000">
+<title id="ch05-control-levels-t">Three levels of runtime control</title>
+<desc id="ch05-control-levels-d">Task-level control contains step-level control, which contains tool-call-level control. Examples are stopping the task or switching goals, skipping a step or trying another approach, and blocking an API call or changing its arguments.</desc>
+<defs><marker id="ch05-control-levels-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.8L10 5L0 9.2z" fill="#8c8c8c"/></marker></defs>
+<rect width="720" height="222" fill="#ffffff"/>
+<rect x="10" y="10" width="700" height="202" rx="8" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/>
+<rect x="34" y="64" width="652" height="136" rx="8" fill="#ffffff" stroke="#a8a8a8" stroke-width="1"/>
+<rect x="58" y="118" width="604" height="70" rx="8" fill="#f6ffed" stroke="#52c41a" stroke-width="1.2"/>
+<text x="34" y="42" font-weight="600">Task level</text>
+<text x="236" y="42" font-size="13" fill="#434343">“Stop the current task”</text>
+<text x="430" y="42" font-size="13" fill="#434343">“Switch to another goal”</text>
+<text x="58" y="96" font-weight="600">Step level</text>
+<text x="236" y="96" font-size="13" fill="#434343">“Skip this step”</text>
+<text x="430" y="96" font-size="13" fill="#434343">“Try a different approach”</text>
+<text x="82" y="158" font-weight="600">Tool-call level</text>
+<text x="236" y="158" font-size="13" fill="#434343">“Don’t call this API”</text>
+<text x="430" y="158" font-size="13" fill="#434343">“Change the arguments”</text>
+</svg>

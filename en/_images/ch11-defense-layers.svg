@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 472" width="720" height="472" role="img" aria-labelledby="ch11-defense-layers-t ch11-defense-layers-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#000000">
+<title id="ch11-defense-layers-t">Defense-in-depth architecture for agent security</title>
+<desc id="ch11-defense-layers-d">User input, external documents, and tool results pass down through the layers. L1 input validation: rules, classifiers, structured parsing. L2 model robustness: instruction hierarchy training and adversarial training. L3 application guardrails: policy engine, output validation, approval triggers. People approve high-risk operations, and memory and knowledge bases are partitioned with writes reviewed. L4 execution isolation, the primary defense: least privilege, sandbox, secrets proxy. Sensitive credentials are reachable only through the proxy. After L4 come controlled tool execution and L5 audit feedback loop, which records trace_id, raises alerts, and supports red-team replay. Upper layers focus on detecting malicious input, lower layers on limiting real-world harm.</desc>
+<defs><marker id="ch11-defense-layers-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="472" fill="#FFFFFF"/>
+<rect x="100" y="10" width="370" height="38" rx="19" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="285" y="34" font-size="13.5" text-anchor="middle">User input, external documents, tool results</text>
+<path d="M285 48L285 69" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch11-defense-layers-a)"/>
+<rect x="100" y="70" width="370" height="54" rx="6" fill="#f0f0f0" stroke="#d9d9d9" stroke-width="1.2"/>
+<text x="285" y="92.5" font-weight="600" text-anchor="middle">L1 Input validation</text>
+<text x="285" y="111.5" font-size="12.5" text-anchor="middle" fill="#434343">Rules, classifiers, structured parsing</text>
+<path d="M285 124L285 149" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch11-defense-layers-a)"/>
+<rect x="100" y="150" width="370" height="54" rx="6" fill="#f0f0f0" stroke="#d9d9d9" stroke-width="1.2"/>
+<text x="285" y="172.5" font-weight="600" text-anchor="middle">L2 Model robustness</text>
+<text x="285" y="191.5" font-size="12.5" text-anchor="middle" fill="#434343">Instruction hierarchy, adversarial training</text>
+<path d="M285 204L285 229" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch11-defense-layers-a)"/>
+<rect x="100" y="230" width="370" height="54" rx="6" fill="#f0f0f0" stroke="#d9d9d9" stroke-width="1.2"/>
+<text x="285" y="252.5" font-weight="600" text-anchor="middle">L3 Application guardrails</text>
+<text x="285" y="271.5" font-size="12.5" text-anchor="middle" fill="#434343">Policy engine, output validation, approvals</text>
+<path d="M285 284L285 309" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch11-defense-layers-a)"/>
+<rect x="100" y="310" width="370" height="54" rx="6" fill="#f0f0f0" stroke="#434343" stroke-width="1.8"/>
+<text x="285" y="332.5" font-weight="600" text-anchor="middle">L4 Execution isolation (primary defense)</text>
+<text x="285" y="351.5" font-size="12.5" text-anchor="middle" fill="#434343">Least privilege, sandbox, secrets proxy</text>
+<path d="M188.5 364L188.5 389" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch11-defense-layers-a)"/>
+<path d="M381.5 364L381.5 389" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch11-defense-layers-a)"/>
+<rect x="100" y="390" width="177" height="72" rx="6" fill="#f6ffed" stroke="#52c41a" stroke-width="1.2"/>
+<text x="188.5" y="421.5" font-weight="600" text-anchor="middle">Tool execution</text>
+<text x="188.5" y="440.5" font-size="12.5" text-anchor="middle" fill="#434343">controlled actions</text>
+<rect x="293" y="390" width="177" height="72" rx="6" fill="#f0f0f0" stroke="#d9d9d9" stroke-width="1.2"/>
+<text x="381.5" y="413" font-weight="600" text-anchor="middle">L5 Audit loop</text>
+<text x="381.5" y="431" font-size="12.5" text-anchor="middle" fill="#434343">trace_id, alerts</text>
+<text x="381.5" y="449" font-size="12.5" text-anchor="middle" fill="#434343">red-team replay</text>
+<rect x="540" y="140" width="170" height="50" rx="6" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="625" y="160.5" text-anchor="middle">Human approval</text>
+<text x="625" y="179.5" font-size="12.5" text-anchor="middle" fill="#434343">high-risk operations</text>
+<path d="M540 242A85 9 0 0 1 710 242V286A85 9 0 0 1 540 286Z" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<path d="M540 242A85 9 0 0 0 710 242" fill="none" stroke="#BFBFBF" stroke-width="1"/>
+<text x="625" y="265.5" text-anchor="middle">Memory, knowledge</text>
+<text x="625" y="284.5" font-size="12.5" text-anchor="middle" fill="#434343">partitions, write review</text>
+<path d="M540 315A85 9 0 0 1 710 315V359A85 9 0 0 1 540 359Z" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<path d="M540 315A85 9 0 0 0 710 315" fill="none" stroke="#BFBFBF" stroke-width="1"/>
+<text x="625" y="338.5" text-anchor="middle">Credentials</text>
+<text x="625" y="357.5" font-size="12.5" text-anchor="middle" fill="#434343">through the proxy only</text>
+<path d="M540 165L516 165Q508 165 508 173L508 235Q508 243 500 243L471 243" fill="none" stroke="#8C8C8C" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ch11-defense-layers-a)"/>
+<path d="M540 267L471 267" fill="none" stroke="#8C8C8C" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ch11-defense-layers-a)"/>
+<path d="M540 337L471 337" fill="none" stroke="#8C8C8C" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ch11-defense-layers-a)"/>
+<text x="44" y="86" font-size="12.5" text-anchor="middle" fill="#262626">Detect</text>
+<text x="44" y="103" font-size="12.5" text-anchor="middle" fill="#262626">malicious</text>
+<text x="44" y="120" font-size="12.5" text-anchor="middle" fill="#262626">input</text>
+<text x="44" y="424" font-size="12.5" text-anchor="middle" fill="#262626">Limit</text>
+<text x="44" y="441" font-size="12.5" text-anchor="middle" fill="#262626">real-world</text>
+<text x="44" y="458" font-size="12.5" text-anchor="middle" fill="#262626">harm</text>
+<path d="M44 137L44 404" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch11-defense-layers-a)"/>
+</svg>

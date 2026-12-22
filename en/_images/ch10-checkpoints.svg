@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 266" width="720" height="266" role="img" aria-labelledby="ch10-checkpoints-t ch10-checkpoints-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#000000">
+<title id="ch10-checkpoints-t">Checkpoints for complex tasks</title>
+<desc id="ch10-checkpoints-d">The agent and the developer take turns. The agent researches, and the developer confirms whether its understanding is correct, sending it back if not. The agent then writes a plan, and the developer reviews it and asks for revisions if needed. After approval the agent executes, and the developer verifies the result. If it falls short, the agent reworks it. If it passes, the task continues.</desc>
+<defs><marker id="ch10-checkpoints-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="266" fill="#FFFFFF"/>
+<rect x="10" y="10" width="700" height="80" rx="8" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1"/>
+<rect x="10" y="160" width="700" height="96" rx="8" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1"/>
+<text x="20" y="55" font-weight="600">Agent</text>
+<text x="20" y="213" font-weight="600">Developer</text>
+<rect x="114" y="27" width="120" height="46" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="174" y="55" text-anchor="middle">Research</text>
+<path d="M115 172H233L249 208L233 244H115L99 208Z" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="174" y="195" font-size="13.5" text-anchor="middle">Confirm</text>
+<text x="174" y="213" font-size="13.5" text-anchor="middle">understanding</text>
+<text x="174" y="231" font-size="12" text-anchor="middle" fill="#434343">scope and constraints</text>
+<path d="M148 73L148 171" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-checkpoints-a)"/>
+<path d="M188 172L188 74" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-checkpoints-a)"/>
+<rect x="165.688" y="114.5" width="44.625" height="21" fill="#FFFFFF"/>
+<text x="188" y="129.5" font-size="12.5" text-anchor="middle" fill="#262626">Wrong</text>
+<path d="M249 208L256 208Q263 208 263 200L263 58Q263 50 271 50L297 50" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-checkpoints-a)"/>
+<rect x="234.562" y="114.5" width="56.875" height="21" fill="#FFFFFF"/>
+<text x="263" y="129.5" font-size="12.5" text-anchor="middle" fill="#262626">Correct</text>
+<rect x="298" y="27" width="120" height="46" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="358" y="55" text-anchor="middle">Create plan</text>
+<path d="M299 172H417L433 208L417 244H299L283 208Z" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="358" y="204" font-size="13.5" text-anchor="middle">Review plan</text>
+<text x="358" y="222" font-size="12" text-anchor="middle" fill="#434343">files and steps</text>
+<path d="M332 73L332 171" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-checkpoints-a)"/>
+<path d="M372 172L372 74" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-checkpoints-a)"/>
+<rect x="346.625" y="114.5" width="50.75" height="21" fill="#FFFFFF"/>
+<text x="372" y="129.5" font-size="12.5" text-anchor="middle" fill="#262626">Revise</text>
+<path d="M433 208L440 208Q447 208 447 200L447 58Q447 50 455 50L481 50" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-checkpoints-a)"/>
+<rect x="418.562" y="114.5" width="56.875" height="21" fill="#FFFFFF"/>
+<text x="447" y="129.5" font-size="12.5" text-anchor="middle" fill="#262626">Approve</text>
+<rect x="482" y="27" width="120" height="46" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="542" y="55" text-anchor="middle">Execute</text>
+<path d="M483 172H601L617 208L601 244H483L467 208Z" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="542" y="204" font-size="13.5" text-anchor="middle">Verify result</text>
+<text x="542" y="222" font-size="12" text-anchor="middle" fill="#434343">against criteria</text>
+<path d="M516 73L516 171" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-checkpoints-a)"/>
+<path d="M556 172L556 74" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-checkpoints-a)"/>
+<rect x="530.625" y="114.5" width="50.75" height="21" fill="#FFFFFF"/>
+<text x="556" y="129.5" font-size="12.5" text-anchor="middle" fill="#262626">Rework</text>
+<path d="M617 208L624 208Q631 208 631 200L631 58Q631 50 639 50L651 50" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-checkpoints-a)"/>
+<rect x="611.75" y="114.5" width="38.5" height="21" fill="#FFFFFF"/>
+<text x="631" y="129.5" font-size="12.5" text-anchor="middle" fill="#262626">Pass</text>
+<rect x="652" y="30" width="50" height="40" rx="20" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="677" y="55" font-size="13" text-anchor="middle">Next</text>
+</svg>

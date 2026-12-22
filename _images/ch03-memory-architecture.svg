@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 322" width="720" height="322" role="img" aria-labelledby="ch03-memory-architecture-t ch03-memory-architecture-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch03-memory-architecture-t">借鉴多重存储模型的智能体记忆架构</title>
+<desc id="ch03-memory-architecture-d">环境输入先进入感官记忆，经注意写入工作记忆，即上下文窗口，没有写入窗口的内容随即丢失。工作记忆产生动作或响应，并与长期记忆检索、写回。长期记忆跨会话保留，分情景、语义、程序和技能、反思四类。</desc>
+<defs><marker id="ch03-memory-architecture-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="322" fill="#FFFFFF"/>
+<rect x="10" y="20" width="90" height="58" rx="6" fill="#F0F0F0" stroke="#D9D9D9" stroke-width="1.2"/>
+<text x="55" y="54" font-weight="600" text-anchor="middle">环境输入</text>
+<rect x="134" y="20" width="176" height="58" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="222" y="45" font-weight="600" text-anchor="middle">感官记忆</text>
+<text x="222" y="63" font-size="12.5" text-anchor="middle" fill="#434343">原始输入的瞬时缓冲</text>
+<rect x="400" y="20" width="156" height="58" rx="6" fill="#FFFFFF" stroke="#434343" stroke-width="1.8"/>
+<text x="478" y="45" font-weight="600" text-anchor="middle">工作记忆</text>
+<text x="478" y="63" font-size="12.5" text-anchor="middle" fill="#434343">上下文窗口</text>
+<rect x="600" y="20" width="110" height="58" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="655" y="54" font-weight="600" text-anchor="middle">动作或响应</text>
+<path d="M100 49L134 49" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-memory-architecture-a)"/>
+<path d="M310 49L400 49" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-memory-architecture-a)"/>
+<rect x="334.5" y="39.5" width="35" height="19" fill="#FFFFFF"/>
+<text x="352" y="53.5" font-size="12.5" text-anchor="middle" fill="#434343">注意</text>
+<path d="M556 49L600 49" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-memory-architecture-a)"/>
+<path d="M222 78L222 112" fill="none" stroke="#8C8C8C" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#ch03-memory-architecture-a)"/>
+<text x="222" y="130" font-size="12.5" text-anchor="middle" fill="#434343">未写入窗口的内容随即丢失</text>
+<path d="M450 172L450 78" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-memory-architecture-a)"/>
+<rect x="432.5" y="116.5" width="35" height="19" fill="#FFFFFF"/>
+<text x="450" y="130.5" font-size="12.5" text-anchor="middle" fill="#434343">检索</text>
+<path d="M516 78L516 172" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-memory-architecture-a)"/>
+<rect x="498.5" y="116.5" width="35" height="19" fill="#FFFFFF"/>
+<text x="516" y="130.5" font-size="12.5" text-anchor="middle" fill="#434343">写回</text>
+<rect x="10" y="172" width="700" height="140" rx="8" fill="#FAFAFA" stroke="#E3E3E3" stroke-width="1"/>
+<text x="26" y="198" font-weight="600">长期记忆</text>
+<text x="92" y="198" font-size="12.5" fill="#434343">跨会话保留</text>
+<rect x="26" y="214" width="161" height="82" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="106.5" y="242" font-weight="600" text-anchor="middle">情景记忆</text>
+<text x="106.5" y="260" font-size="12.5" text-anchor="middle" fill="#434343">对话日志</text>
+<text x="106.5" y="278" font-size="12.5" text-anchor="middle" fill="#434343">交互历史</text>
+<rect x="195" y="214" width="161" height="82" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="275.5" y="242" font-weight="600" text-anchor="middle">语义记忆</text>
+<text x="275.5" y="260" font-size="12.5" text-anchor="middle" fill="#434343">领域文档</text>
+<text x="275.5" y="278" font-size="12.5" text-anchor="middle" fill="#434343">百科知识</text>
+<rect x="364" y="214" width="161" height="82" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="444.5" y="242" font-weight="600" text-anchor="middle">程序、技能记忆</text>
+<text x="444.5" y="260" font-size="12.5" text-anchor="middle" fill="#434343">工具</text>
+<text x="444.5" y="278" font-size="12.5" text-anchor="middle" fill="#434343">代码解释器</text>
+<rect x="533" y="214" width="161" height="82" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="613.5" y="242" font-weight="600" text-anchor="middle">反思记忆</text>
+<text x="613.5" y="260" font-size="12.5" text-anchor="middle" fill="#434343">优化后的提示词</text>
+<text x="613.5" y="278" font-size="12.5" text-anchor="middle" fill="#434343">SOP 改进</text>
+</svg>

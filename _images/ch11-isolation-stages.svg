@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 326" width="720" height="326" role="img" aria-labelledby="ch11-isolation-stages-t ch11-isolation-stages-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#000000">
+<title id="ch11-isolation-stages-t">架构隔离的五个阶段</title>
+<desc id="ch11-isolation-stages-d">五个阶段隔离逐步增强。第 1 阶段零边界：智能体、生成代码和密钥共享访问，密钥容易泄露。第 2 阶段密钥注入代理：智能体拿不到密钥，但仍可借代理越权操作。第 3 阶段共享沙箱：智能体和生成代码在同一沙箱，与宿主系统隔离，但沙箱内共享权限。第 4 阶段分离计算：智能体和生成代码在两个独立环境，各有权限策略。第 5 阶段沙箱加注入：生成代码接触不到凭证，需要认证的操作都经沙箱外的代理。原型可用第 2 到第 3 阶段，生产系统建议采用第 5 阶段。</desc>
+<defs><marker id="ch11-isolation-stages-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="326" fill="#FFFFFF"/>
+<rect x="10" y="108" width="134" height="178" rx="6" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1"/>
+<text x="77" y="130" font-size="13.5" font-weight="600" text-anchor="middle">1. 零边界</text>
+<rect x="18" y="149" width="52" height="26" rx="4" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="44" y="166.5" font-size="12" text-anchor="middle">智能体</text>
+<rect x="84" y="149" width="52" height="26" rx="4" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="110" y="166.5" font-size="12" text-anchor="middle">生成代码</text>
+<rect x="18" y="184" width="118" height="26" rx="4" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="77" y="201.5" font-size="12" text-anchor="middle">密钥</text>
+<text x="77" y="238" font-size="12.5" text-anchor="middle" fill="#434343">所有组件共享访问</text>
+<text x="77" y="255" font-size="12.5" text-anchor="middle" fill="#434343">密钥容易泄露</text>
+<rect x="151.5" y="84" width="134" height="202" rx="6" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1"/>
+<text x="218.5" y="106" font-size="13.5" font-weight="600" text-anchor="middle">2. 密钥注入代理</text>
+<rect x="159.5" y="125" width="52" height="26" rx="4" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="185.5" y="142.5" font-size="12" text-anchor="middle">智能体</text>
+<rect x="225.5" y="125" width="52" height="26" rx="4" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="251.5" y="142.5" font-size="12" text-anchor="middle">生成代码</text>
+<rect x="159.5" y="166" width="52" height="26" rx="4" fill="#f0f0f0" stroke="#d9d9d9" stroke-width="1.2"/>
+<text x="185.5" y="183.5" font-size="12" text-anchor="middle">代理</text>
+<rect x="225.5" y="166" width="52" height="26" rx="4" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="251.5" y="183.5" font-size="12" text-anchor="middle">密钥</text>
+<path d="M211.5 179L225.5 179" fill="none" stroke="#8C8C8C" stroke-width="1.2"/>
+<text x="218.5" y="214" font-size="12.5" text-anchor="middle" fill="#434343">拿不到密钥本身</text>
+<text x="218.5" y="231" font-size="12.5" text-anchor="middle" fill="#434343">仍可借代理越权</text>
+<rect x="293" y="60" width="134" height="226" rx="6" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1"/>
+<text x="360" y="82" font-size="13.5" font-weight="600" text-anchor="middle">3. 共享沙箱</text>
+<rect x="297" y="96" width="126" height="58" rx="6" fill="none" stroke="#434343" stroke-width="1.8"/>
+<text x="360" y="146" font-size="12" text-anchor="middle" fill="#434343">沙箱</text>
+<rect x="301" y="101" width="52" height="26" rx="4" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="327" y="118.5" font-size="12" text-anchor="middle">智能体</text>
+<rect x="367" y="101" width="52" height="26" rx="4" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="393" y="118.5" font-size="12" text-anchor="middle">生成代码</text>
+<text x="360" y="190" font-size="12.5" text-anchor="middle" fill="#434343">与宿主系统隔离</text>
+<text x="360" y="207" font-size="12.5" text-anchor="middle" fill="#434343">沙箱内共享权限</text>
+<rect x="434.5" y="36" width="134" height="250" rx="6" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1"/>
+<text x="501.5" y="58" font-size="13.5" font-weight="600" text-anchor="middle">4. 分离计算</text>
+<rect x="438.5" y="72" width="60" height="58" rx="6" fill="none" stroke="#434343" stroke-width="1.8"/>
+<text x="468.5" y="122" font-size="12" text-anchor="middle" fill="#434343">独立环境</text>
+<rect x="504.5" y="72" width="60" height="58" rx="6" fill="none" stroke="#434343" stroke-width="1.8"/>
+<text x="534.5" y="122" font-size="12" text-anchor="middle" fill="#434343">独立环境</text>
+<rect x="442.5" y="77" width="52" height="26" rx="4" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="468.5" y="94.5" font-size="12" text-anchor="middle">智能体</text>
+<rect x="508.5" y="77" width="52" height="26" rx="4" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="534.5" y="94.5" font-size="12" text-anchor="middle">生成代码</text>
+<text x="501.5" y="166" font-size="12.5" text-anchor="middle" fill="#434343">两个独立环境</text>
+<text x="501.5" y="183" font-size="12.5" text-anchor="middle" fill="#434343">各有权限策略</text>
+<rect x="576" y="12" width="134" height="274" rx="6" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1"/>
+<text x="643" y="34" font-size="13.5" font-weight="600" text-anchor="middle">5. 沙箱 + 注入</text>
+<rect x="580" y="48" width="60" height="36" rx="6" fill="none" stroke="#434343" stroke-width="1.8"/>
+<rect x="646" y="48" width="60" height="36" rx="6" fill="none" stroke="#434343" stroke-width="1.8"/>
+<rect x="584" y="53" width="52" height="26" rx="4" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="610" y="70.5" font-size="12" text-anchor="middle">智能体</text>
+<rect x="650" y="53" width="52" height="26" rx="4" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="676" y="70.5" font-size="12" text-anchor="middle">生成代码</text>
+<rect x="584" y="94" width="52" height="26" rx="4" fill="#f0f0f0" stroke="#d9d9d9" stroke-width="1.2"/>
+<text x="610" y="111.5" font-size="12" text-anchor="middle">代理</text>
+<rect x="650" y="94" width="52" height="26" rx="4" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="676" y="111.5" font-size="12" text-anchor="middle">密钥</text>
+<path d="M636 107L650 107" fill="none" stroke="#8C8C8C" stroke-width="1.2"/>
+<text x="643" y="142" font-size="12.5" text-anchor="middle" fill="#434343">代码接触不到凭证</text>
+<text x="643" y="159" font-size="12.5" text-anchor="middle" fill="#434343">认证都经外部代理</text>
+<path d="M154.5 292V299H424V292" fill="none" stroke="#8C8C8C" stroke-width="1.2"/>
+<text x="289.25" y="317" font-size="12.5" font-weight="600" text-anchor="middle">原型可用</text>
+<path d="M579 292V299H707V292" fill="none" stroke="#8C8C8C" stroke-width="1.2"/>
+<text x="643" y="317" font-size="12.5" font-weight="600" text-anchor="middle">生产系统建议采用</text>
+<rect x="14" y="20" width="26" height="14" rx="6" fill="none" stroke="#434343" stroke-width="1.8"/>
+<text x="48" y="31" font-size="12.5" fill="#434343">隔离边界</text>
+</svg>

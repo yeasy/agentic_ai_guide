@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 496" width="720" height="496" role="img" aria-labelledby="ch04-tool-selection-t ch04-tool-selection-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch04-tool-selection-t">Three decisions in tool selection, using a weather question</title>
+<desc id="ch04-tool-selection-d">The user asks what the weather is like in Beijing right now. The agent first decides whether it can answer from its own knowledge. If so, it answers directly. Here it cannot, because it needs real-time weather data. It then chooses a tool: search_web is not precise enough, calculator is irrelevant, and get_weather is the best fit. Next it determines the source of the arguments: the request names Beijing. Finally it calls the tool, processes the result, and responds.</desc>
+<defs><marker id="ch04-tool-selection-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="496" fill="#FFFFFF"/>
+<rect x="396" y="60" width="314" height="356" rx="8" fill="#FAFAFA" stroke="#E3E3E3" stroke-width="1"/>
+<text x="412" y="84" font-size="13" font-weight="600">In this example</text>
+<rect x="126" y="10" width="236" height="42" rx="21" fill="#FFF7E6" stroke="#FA8C16" stroke-width="1.2"/>
+<text x="244" y="36" font-size="13.5" font-weight="600" text-anchor="middle">“What is the weather in Beijing?”</text>
+<path d="M148 90H340L356 115L340 140H148L132 115Z" fill="#E6F7FF" stroke="#1890FF" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="244" y="111" font-weight="600" text-anchor="middle">Can it answer from</text>
+<text x="244" y="129" font-weight="600" text-anchor="middle">its own knowledge?</text>
+<rect x="132" y="192" width="224" height="48" rx="6" fill="#E6F7FF" stroke="#1890FF" stroke-width="1.2"/>
+<text x="244" y="221" font-weight="600" text-anchor="middle">Which tool?</text>
+<rect x="132" y="294" width="224" height="48" rx="6" fill="#E6F7FF" stroke="#1890FF" stroke-width="1.2"/>
+<text x="244" y="314" font-weight="600" text-anchor="middle">Where do the arguments</text>
+<text x="244" y="332" font-weight="600" text-anchor="middle">come from?</text>
+<rect x="132" y="368" width="224" height="44" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="244" y="395" font-weight="600" text-anchor="middle">Call the tool</text>
+<rect x="132" y="442" width="224" height="42" rx="21" fill="#E6F7FF" stroke="#1890FF" stroke-width="1.2"/>
+<text x="244" y="468" font-weight="600" text-anchor="middle">Process the result, respond</text>
+<path d="M244 52L244 90" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-tool-selection-a)"/>
+<path d="M244 140L244 192" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-tool-selection-a)"/>
+<rect x="230.693" y="154.5" width="26.614" height="19" fill="#FFFFFF"/>
+<text x="244" y="168.5" font-size="12.5" text-anchor="middle" fill="#434343">No</text>
+<path d="M244 240L244 294" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-tool-selection-a)"/>
+<path d="M244 342L244 368" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-tool-selection-a)"/>
+<path d="M244 412L244 442" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-tool-selection-a)"/>
+<rect x="10" y="91" width="78" height="48" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="49" y="111" font-weight="600" text-anchor="middle">Answer</text>
+<text x="49" y="129" font-weight="600" text-anchor="middle">directly</text>
+<path d="M132 115L88 115" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-tool-selection-a)"/>
+<text x="112" y="106.5" font-size="12.5" text-anchor="middle" fill="#434343">Yes</text>
+<text x="412" y="119.5" font-size="13">Needs real-time data, not in training data</text>
+<rect x="412" y="156" width="282" height="36" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="4 3"/>
+<circle cx="430" cy="174" r="8" fill="#FFFFFF" stroke="#595959" stroke-width="1.2"/><path d="M426.8 170.8L433.2 177.2M433.2 170.8L426.8 177.2" stroke="#595959" stroke-width="1.5" stroke-linecap="round"/>
+<text x="446" y="178.5" font-size="13" font-family="SFMono-Regular, Menlo, Consolas, PingFang SC, monospace">search_web</text>
+<text x="546" y="178.5" font-size="12.5" fill="#434343">General, not precise</text>
+<rect x="412" y="198" width="282" height="36" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<circle cx="430" cy="216" r="8" fill="#FFFFFF" stroke="#595959" stroke-width="1.2"/><path d="M426.4 216.2L429.2 219L433.8 213.2" fill="none" stroke="#595959" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="446" y="220.5" font-size="13" font-weight="600" font-family="SFMono-Regular, Menlo, Consolas, PingFang SC, monospace">get_weather</text>
+<text x="546" y="220.5" font-size="12.5" fill="#434343">Weather data, best fit</text>
+<rect x="412" y="240" width="282" height="36" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="4 3"/>
+<circle cx="430" cy="258" r="8" fill="#FFFFFF" stroke="#595959" stroke-width="1.2"/><path d="M426.8 254.8L433.2 261.2M433.2 254.8L426.8 261.2" stroke="#595959" stroke-width="1.5" stroke-linecap="round"/>
+<text x="446" y="262.5" font-size="13" font-family="SFMono-Regular, Menlo, Consolas, PingFang SC, monospace">calculator</text>
+<text x="546" y="262.5" font-size="12.5" fill="#434343">Irrelevant</text>
+<text x="412" y="322.5" font-size="13">The request names the place: Beijing</text>
+<text x="412" y="394.5" font-size="13" font-weight="600" font-family="SFMono-Regular, Menlo, Consolas, PingFang SC, monospace">get_weather(location="Beijing")</text>
+<path d="M356 115L404 115" fill="none" stroke="#8C8C8C" stroke-width="1.3" stroke-dasharray="4 3"/>
+<path d="M356 216L404 216" fill="none" stroke="#8C8C8C" stroke-width="1.3" stroke-dasharray="4 3"/>
+<path d="M356 318L404 318" fill="none" stroke="#8C8C8C" stroke-width="1.3" stroke-dasharray="4 3"/>
+<path d="M356 390L404 390" fill="none" stroke="#8C8C8C" stroke-width="1.3" stroke-dasharray="4 3"/>
+</svg>

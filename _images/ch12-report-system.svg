@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 628" width="720" height="628" role="img" aria-labelledby="ch12-report-system-t ch12-report-system-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#000000">
+<title id="ch12-report-system-t">智能研报生成系统架构</title>
+<desc id="ch12-report-system-d">用户给出研报题目、范围和风格。规划智能体分解子任务，信息采集智能体和数据分析智能体并行工作，前者把文档素材存入向量数据库，后者把分析结果存入结构化表格。撰写智能体通过语义检索和 SQL 查询取用，写出带引用的初稿，交审稿智能体。未通过则退回撰写智能体修改，最多 3 次。通过全部门禁则输出最终研报。高风险内容，或修改 3 次后仍未通过，转人工复核：批准则输出，退回则重写。</desc>
+<defs><marker id="ch12-report-system-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="628" fill="#FFFFFF"/>
+<rect x="10" y="14" width="170" height="50" rx="25" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="95" y="34.5" text-anchor="middle">用户需求</text>
+<text x="95" y="53.5" font-size="12.5" text-anchor="middle" fill="#434343">题目、范围、风格</text>
+<path d="M180 39L234 39" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch12-report-system-a)"/>
+<rect x="235" y="14" width="170" height="50" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="320" y="34.5" text-anchor="middle">规划智能体</text>
+<text x="320" y="53.5" font-size="12.5" text-anchor="middle" fill="#434343">Planner</text>
+<path d="M290 64L290 80Q290 88 282 88L178 88Q170 88 170 96L170 115" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch12-report-system-a)"/>
+<path d="M350 64L350 80Q350 88 358 88L462 88Q470 88 470 96L470 115" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch12-report-system-a)"/>
+<rect x="85" y="116" width="170" height="50" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="170" y="136.5" text-anchor="middle">信息采集智能体</text>
+<text x="170" y="155.5" font-size="12.5" text-anchor="middle" fill="#434343">Researcher</text>
+<rect x="385" y="116" width="170" height="50" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="470" y="136.5" text-anchor="middle">数据分析智能体</text>
+<text x="470" y="155.5" font-size="12.5" text-anchor="middle" fill="#434343">Analyst</text>
+<text x="320" y="145" font-size="12.5" text-anchor="middle" fill="#262626">并行</text>
+<text x="320" y="84" font-size="12.5" text-anchor="middle" fill="#262626">子任务</text>
+<path d="M170 166L170 225" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch12-report-system-a)"/>
+<rect x="138" y="184.5" width="64" height="21" fill="#FFFFFF"/>
+<text x="170" y="199.5" font-size="12.5" text-anchor="middle" fill="#262626">文档素材</text>
+<path d="M85 235A85 9 0 0 1 255 235V277A85 9 0 0 1 85 277Z" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<path d="M85 235A85 9 0 0 0 255 235" fill="none" stroke="#BFBFBF" stroke-width="1"/>
+<text x="170" y="257.5" text-anchor="middle">向量数据库</text>
+<text x="170" y="276.5" font-size="12.5" text-anchor="middle" fill="#434343">报告、新闻等素材</text>
+<path d="M470 166L470 225" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch12-report-system-a)"/>
+<rect x="438" y="184.5" width="64" height="21" fill="#FFFFFF"/>
+<text x="470" y="199.5" font-size="12.5" text-anchor="middle" fill="#262626">分析结果</text>
+<path d="M385 235A85 9 0 0 1 555 235V277A85 9 0 0 1 385 277Z" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<path d="M385 235A85 9 0 0 0 555 235" fill="none" stroke="#BFBFBF" stroke-width="1"/>
+<text x="470" y="257.5" text-anchor="middle">结构化表格</text>
+<text x="470" y="276.5" font-size="12.5" text-anchor="middle" fill="#434343">财务数据、分析结果</text>
+<path d="M170 286L170 314Q170 322 178 322L272 322Q280 322 280 330L280 353" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch12-report-system-a)"/>
+<path d="M470 286L470 314Q470 322 462 322L368 322Q360 322 360 330L360 353" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch12-report-system-a)"/>
+<text x="227" y="314" font-size="12.5" text-anchor="middle" fill="#262626">语义检索</text>
+<text x="413" y="314" font-size="12.5" text-anchor="middle" fill="#262626">SQL 查询</text>
+<rect x="235" y="354" width="170" height="50" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="320" y="374.5" text-anchor="middle">撰写智能体</text>
+<text x="320" y="393.5" font-size="12.5" text-anchor="middle" fill="#434343">Writer</text>
+<path d="M320 404L320 463" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch12-report-system-a)"/>
+<rect x="281.75" y="422.5" width="76.5" height="21" fill="#FFFFFF"/>
+<text x="320" y="437.5" font-size="12.5" text-anchor="middle" fill="#262626">初稿与引用</text>
+<rect x="235" y="464" width="170" height="50" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="320" y="484.5" text-anchor="middle">审稿智能体</text>
+<text x="320" y="503.5" font-size="12.5" text-anchor="middle" fill="#434343">Reviewer</text>
+<path d="M235 489L178 489Q170 489 170 481L170 387Q170 379 178 379L234 379" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch12-report-system-a)"/>
+<rect x="128.812" y="415" width="82.375" height="38" fill="#FFFFFF"/>
+<text x="170" y="430" font-size="12.5" text-anchor="middle" fill="#262626">未通过</text>
+<text x="170" y="447" font-size="12.5" text-anchor="middle" fill="#262626">最多改 3 次</text>
+<rect x="545" y="464" width="150" height="50" rx="6" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="620" y="484.5" text-anchor="middle">人工复核</text>
+<text x="620" y="503.5" font-size="12.5" text-anchor="middle" fill="#434343">HITL</text>
+<path d="M405 489L544 489" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch12-report-system-a)"/>
+<text x="471.5" y="481" font-size="12.5" text-anchor="middle" fill="#262626">高风险，或改 3 次</text>
+<text x="471.5" y="506" font-size="12.5" text-anchor="middle" fill="#262626">仍未通过</text>
+<path d="M620 464L620 387Q620 379 612 379L406 379" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch12-report-system-a)"/>
+<rect x="503" y="368.5" width="39" height="21" fill="#FFFFFF"/>
+<text x="522.5" y="383.5" font-size="12.5" text-anchor="middle" fill="#262626">退回</text>
+<path d="M320 514L320 571" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch12-report-system-a)"/>
+<rect x="235" y="572" width="170" height="46" rx="23" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="320" y="590.5" text-anchor="middle">最终研报</text>
+<text x="320" y="609.5" font-size="12.5" text-anchor="middle" fill="#434343">PDF、Markdown</text>
+<rect x="275.5" y="531.5" width="89" height="21" fill="#FFFFFF"/>
+<text x="320" y="546.5" font-size="12.5" text-anchor="middle" fill="#262626">通过全部门禁</text>
+<path d="M620 514L620 587Q620 595 612 595L406 595" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch12-report-system-a)"/>
+<rect x="503" y="584.5" width="39" height="21" fill="#FFFFFF"/>
+<text x="522.5" y="599.5" font-size="12.5" text-anchor="middle" fill="#262626">批准</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 404" width="720" height="404" role="img" aria-labelledby="ch07-rl-pipeline-t ch07-rl-pipeline-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#000000">
+<title id="ch07-rl-pipeline-t">专属智能体模型的强化学习训练流水线</title>
+<desc id="ch07-rl-pipeline-d">第一步抽取种子指令，第二步准备沙箱环境，第三步让当前策略模型多次运行，得到成功与失败或低效的轨迹。第四步用环境断言和 AI 评审计算奖励。成对的偏好数据交给 DPO，带标量奖励的轨迹交给 PPO，第五步更新策略，得到新一代智能体模型。</desc>
+<defs><marker id="ch07-rl-pipeline-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.8L10 5L0 9.2z" fill="#8c8c8c"/></marker></defs>
+<rect width="720" height="404" fill="#ffffff"/>
+<rect x="10" y="12" width="204" height="78" rx="6" fill="#ffffff" stroke="#a8a8a8" stroke-width="1"/>
+<text x="112" y="37" font-weight="600" text-anchor="middle">1  种子指令采样</text>
+<text x="112" y="56" font-size="12.5" text-anchor="middle" fill="#434343">从生产日志抽取</text>
+<text x="112" y="75" font-size="12.5" text-anchor="middle" fill="#434343">先去除个人信息</text>
+<rect x="258" y="12" width="204" height="78" rx="6" fill="#ffffff" stroke="#a8a8a8" stroke-width="1"/>
+<text x="360" y="37" font-weight="600" text-anchor="middle">2  环境与沙箱准备</text>
+<text x="360" y="56" font-size="12.5" text-anchor="middle" fill="#434343">每次采样从</text>
+<text x="360" y="75" font-size="12.5" text-anchor="middle" fill="#434343">同一状态开始</text>
+<rect x="506" y="12" width="204" height="78" rx="6" fill="#ffffff" stroke="#a8a8a8" stroke-width="1"/>
+<text x="608" y="37" font-weight="600" text-anchor="middle">3  轨迹采样</text>
+<text x="608" y="56" font-size="12.5" text-anchor="middle" fill="#434343">当前策略模型</text>
+<text x="608" y="75" font-size="12.5" text-anchor="middle" fill="#434343">在沙箱中多次运行</text>
+<path d="M214 51L257 51" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch07-rl-pipeline-a)"/>
+<path d="M462 51L505 51" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch07-rl-pipeline-a)"/>
+<path d="M608 90L608 127" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch07-rl-pipeline-a)"/>
+<rect x="506" y="128" width="204" height="104" rx="8" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/>
+<rect x="522" y="140" width="172" height="36" rx="6" fill="#ffffff" stroke="#a8a8a8" stroke-width="1"/>
+<text x="608" y="163" font-size="13" text-anchor="middle">轨迹 A：成功</text>
+<rect x="522" y="184" width="172" height="36" rx="6" fill="#ffffff" stroke="#a8a8a8" stroke-width="1"/>
+<text x="608" y="207" font-size="13" text-anchor="middle">轨迹 B：失败或低效</text>
+<path d="M506 180L463 180" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch07-rl-pipeline-a)"/>
+<rect x="10" y="128" width="452" height="104" rx="8" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/>
+<text x="26" y="152" font-weight="600">4  奖励计算与偏好打分</text>
+<rect x="26" y="164" width="202" height="56" rx="6" fill="#ffffff" stroke="#a8a8a8" stroke-width="1"/>
+<text x="127" y="187.5" text-anchor="middle">环境断言</text>
+<text x="127" y="206.5" font-size="12.5" text-anchor="middle" fill="#434343">测试、状态码、Token 消耗</text>
+<rect x="244" y="164" width="202" height="56" rx="6" fill="#ffffff" stroke="#a8a8a8" stroke-width="1"/>
+<text x="345" y="187.5" text-anchor="middle">AI 评审（RLAIF）</text>
+<text x="345" y="206.5" font-size="12.5" text-anchor="middle" fill="#434343">成对比较，或按量规打分</text>
+<path d="M236 232L236 239.5Q236 247 228 247L135 247Q127 247 127 255L127 263" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch07-rl-pipeline-a)"/>
+<path d="M236 232L236 239.5Q236 247 244 247L337 247Q345 247 345 255L345 263" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch07-rl-pipeline-a)"/>
+<rect x="26" y="264" width="202" height="50" rx="6" fill="#ffffff" stroke="#a8a8a8" stroke-width="1"/>
+<text x="127" y="284.5" font-weight="600" text-anchor="middle">偏好数据对</text>
+<text x="127" y="303.5" font-size="12.5" text-anchor="middle" fill="#434343">指令、较优轨迹、较差轨迹</text>
+<rect x="244" y="264" width="202" height="50" rx="6" fill="#ffffff" stroke="#a8a8a8" stroke-width="1"/>
+<text x="345" y="284.5" font-weight="600" text-anchor="middle">带标量奖励的轨迹</text>
+<text x="345" y="303.5" font-size="12.5" text-anchor="middle" fill="#434343">指令、轨迹、奖励</text>
+<path d="M127 314L127 351" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch07-rl-pipeline-a)"/>
+<rect x="111.25" y="321.5" width="31.5" height="19" fill="#ffffff"/>
+<text x="127" y="335.5" font-size="12.5" text-anchor="middle">DPO</text>
+<path d="M345 314L345 351" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch07-rl-pipeline-a)"/>
+<rect x="329.25" y="321.5" width="31.5" height="19" fill="#ffffff"/>
+<text x="345" y="335.5" font-size="12.5" text-anchor="middle">PPO</text>
+<rect x="26" y="352" width="420" height="42" rx="6" fill="#ffffff" stroke="#a8a8a8" stroke-width="1"/>
+<text x="236" y="378" font-weight="600" text-anchor="middle">5  策略更新</text>
+<path d="M446 373L505 373" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch07-rl-pipeline-a)"/>
+<rect x="506" y="350" width="204" height="46" rx="23" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="608" y="378" font-weight="600" text-anchor="middle">新一代智能体模型</text>
+</svg>

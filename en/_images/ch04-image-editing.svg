@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 474" width="720" height="474" role="img" aria-labelledby="ch04-image-editing-t ch04-image-editing-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch04-image-editing-t">Two rounds of image generation and editing</title>
+<desc id="ch04-image-editing-d">Round 1: the user asks for a Mid-Autumn Festival poster. The agent thinks of the moon, rabbits, and mooncakes, calls generate_image, receives an image_id and an image, and shows the poster. Round 2: the user asks for a larger moon and the text Happy Mid-Autumn Festival. The agent calls edit_image with the original image_id and an instruction, receives a new image_id and image, and shows the revised poster. The original is kept, so the user can go back to it.</desc>
+<defs><marker id="ch04-image-editing-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="474" fill="#FFFFFF"/>
+<rect x="4" y="66" width="712" height="196" rx="8" fill="#FAFAFA" stroke="#E3E3E3" stroke-width="1"/>
+<rect x="4" y="270" width="712" height="196" rx="8" fill="#FAFAFA" stroke="#E3E3E3" stroke-width="1"/>
+<path d="M70 52V466" stroke="#BFBFBF" stroke-width="1.2"/>
+<path d="M302 52V466" stroke="#BFBFBF" stroke-width="1.2"/>
+<path d="M534 52V466" stroke="#BFBFBF" stroke-width="1.2"/>
+<rect x="14" y="10" width="112" height="42" rx="6" fill="#FFF7E6" stroke="#FA8C16" stroke-width="1.2"/>
+<text x="70" y="36" font-weight="600" text-anchor="middle">User</text>
+<rect x="246" y="10" width="112" height="42" rx="6" fill="#E6F7FF" stroke="#1890FF" stroke-width="1.2"/>
+<text x="302" y="36" font-weight="600" text-anchor="middle">Agent</text>
+<rect x="478" y="10" width="112" height="42" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="534" y="36" font-weight="600" text-anchor="middle">Image tool</text>
+<path d="M70 106L302 106" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-image-editing-a)"/>
+<text x="186" y="83.5" font-size="12.5" text-anchor="middle" fill="#434343">“Design a poster for a</text>
+<text x="186" y="99.5" font-size="12.5" text-anchor="middle" fill="#434343">Mid-Autumn event”</text>
+<rect x="214" y="120" width="176" height="30" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="302" y="139.5" font-size="12.5" text-anchor="middle" fill="#434343">Ideas: moon, rabbits, cakes</text>
+<path d="M302 180L534 180" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-image-editing-a)"/>
+<text x="418" y="173.5" font-size="12.0" text-anchor="middle" fill="#434343" font-family="SFMono-Regular, Menlo, Consolas, PingFang SC, monospace">generate_image(prompt)</text>
+<path d="M534 212L302 212" fill="none" stroke="#8C8C8C" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#ch04-image-editing-a)"/>
+<text x="418" y="205.5" font-size="12.5" text-anchor="middle" fill="#434343">Return image_id and image</text>
+<path d="M302 246L70 246" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-image-editing-a)"/>
+<text x="186" y="239.5" font-size="12.5" text-anchor="middle" fill="#434343">Show the poster</text>
+<path d="M70 316L302 316" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-image-editing-a)"/>
+<text x="186" y="293.5" font-size="12.5" text-anchor="middle" fill="#434343">“Make the moon larger</text>
+<text x="186" y="309.5" font-size="12.5" text-anchor="middle" fill="#434343">and add a greeting”</text>
+<path d="M302 358L534 358" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-image-editing-a)"/>
+<text x="418" y="335.5" font-size="12.0" text-anchor="middle" fill="#434343" font-family="SFMono-Regular, Menlo, Consolas, PingFang SC, monospace">edit_image(image_id,</text>
+<text x="418" y="351.5" font-size="12.0" text-anchor="middle" fill="#434343" font-family="SFMono-Regular, Menlo, Consolas, PingFang SC, monospace">instruction)</text>
+<path d="M534 396L302 396" fill="none" stroke="#8C8C8C" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#ch04-image-editing-a)"/>
+<text x="418" y="389.5" font-size="12.5" text-anchor="middle" fill="#434343">Return a new image_id</text>
+<path d="M302 438L70 438" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-image-editing-a)"/>
+<text x="186" y="431.5" font-size="12.5" text-anchor="middle" fill="#434343">Show the revised poster</text>
+<g><rect x="612" y="122" width="84" height="84" rx="4" fill="#FFFFFF" stroke="#A8A8A8"/><circle cx="665.76" cy="152.24" r="11" fill="#D9D9D9" stroke="#8C8C8C"/><path d="M613 187.52L637.2 168.2L655.68 184.16L672.48 174.08L695 189.2V202Q695 205 692 205H616Q613 205 613 202Z" fill="#E8E8E8" stroke="#A8A8A8"/></g>
+<text x="654" y="224" font-size="12" text-anchor="middle" fill="#434343">image_id: 1</text>
+<text x="654" y="246" font-size="12" text-anchor="middle">Original kept</text>
+<g><rect x="612" y="330" width="84" height="84" rx="4" fill="#FFFFFF" stroke="#A8A8A8"/><circle cx="665.76" cy="360.24" r="18" fill="#D9D9D9" stroke="#8C8C8C"/><path d="M613 395.52L637.2 376.2L655.68 392.16L672.48 382.08L695 397.2V410Q695 413 692 413H616Q613 413 613 410Z" fill="#E8E8E8" stroke="#A8A8A8"/></g>
+<rect x="616" y="394" width="76" height="17" rx="2" fill="#FFFFFF" stroke="#A8A8A8"/>
+<text x="654" y="407" font-size="12" text-anchor="middle">Greeting</text>
+<text x="654" y="430" font-size="12" text-anchor="middle" fill="#434343">image_id: 2</text>
+<path d="M654 264L654 330" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-image-editing-a)"/>
+</svg>

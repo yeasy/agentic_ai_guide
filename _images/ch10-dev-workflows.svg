@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 356" width="720" height="356" role="img" aria-labelledby="ch10-dev-workflows-t ch10-dev-workflows-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#000000">
+<title id="ch10-dev-workflows-t">传统开发与 Agentic Coding 的分工</title>
+<desc id="ch10-dev-workflows-d">传统开发中，开发者编写代码，运行测试，发现问题就回去修改，通过后评审与合并，全部由开发者完成。在 Agentic Coding 中，开发者说明目标与验收标准，智能体依次规划、实现和验证，发现问题就回到实现，通过后由开发者审查与合并。</desc>
+<defs><marker id="ch10-dev-workflows-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="356" fill="#FFFFFF"/>
+<rect x="10" y="10" width="700" height="162" rx="8" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1"/>
+<text x="24" y="35" font-weight="600">传统开发</text>
+<path d="M24 68L24 64.5Q24 61 32 61L688 61Q696 61 696 64.5L696 68" fill="none" stroke="#8C8C8C" stroke-width="1.2"/>
+<rect x="334.25" y="50.5" width="51.5" height="21" fill="#FAFAFA"/>
+<text x="360" y="65.5" font-size="12.5" text-anchor="middle" fill="#262626">开发者</text>
+<rect x="24" y="74" width="388" height="54" rx="6" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="218" y="96.5" text-anchor="middle">编写代码</text>
+<text x="218" y="115.5" font-size="12.5" text-anchor="middle" fill="#434343">边写边细化设计</text>
+<rect x="450" y="74" width="104" height="54" rx="6" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="502" y="106" text-anchor="middle">运行测试</text>
+<rect x="592" y="74" width="104" height="54" rx="6" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="644" y="106" text-anchor="middle">评审与合并</text>
+<path d="M412 101L449 101" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-dev-workflows-a)"/>
+<path d="M554 101L591 101" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-dev-workflows-a)"/>
+<text x="572" y="92" font-size="12.5" text-anchor="middle" fill="#262626">通过</text>
+<path d="M502 128L502 146Q502 154 494 154L368 154Q360 154 360 146L360 129" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-dev-workflows-a)"/>
+<rect x="399" y="143.5" width="64" height="21" fill="#FAFAFA"/>
+<text x="431" y="158.5" font-size="12.5" text-anchor="middle" fill="#262626">发现问题</text>
+<rect x="10" y="184" width="700" height="162" rx="8" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1"/>
+<text x="24" y="209" font-weight="600">Agentic Coding</text>
+<path d="M24 242L24 238.5Q24 235 32 235L120 235Q128 235 128 238.5L128 242" fill="none" stroke="#8C8C8C" stroke-width="1.2"/>
+<rect x="50.25" y="224.5" width="51.5" height="21" fill="#FAFAFA"/>
+<text x="76" y="239.5" font-size="12.5" text-anchor="middle" fill="#262626">开发者</text>
+<path d="M166 242L166 238.5Q166 235 174 235L546 235Q554 235 554 238.5L554 242" fill="none" stroke="#8C8C8C" stroke-width="1.2"/>
+<rect x="334.25" y="224.5" width="51.5" height="21" fill="#FAFAFA"/>
+<text x="360" y="239.5" font-size="12.5" text-anchor="middle" fill="#262626">智能体</text>
+<path d="M592 242L592 238.5Q592 235 600 235L688 235Q696 235 696 238.5L696 242" fill="none" stroke="#8C8C8C" stroke-width="1.2"/>
+<rect x="618.25" y="224.5" width="51.5" height="21" fill="#FAFAFA"/>
+<text x="644" y="239.5" font-size="12.5" text-anchor="middle" fill="#262626">开发者</text>
+<rect x="24" y="248" width="104" height="54" rx="6" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="76" y="270.5" text-anchor="middle">说明目标</text>
+<text x="76" y="289.5" text-anchor="middle">与验收标准</text>
+<rect x="166" y="248" width="104" height="54" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="218" y="280" text-anchor="middle">规划</text>
+<rect x="308" y="248" width="104" height="54" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="360" y="280" text-anchor="middle">实现</text>
+<rect x="450" y="248" width="104" height="54" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="502" y="280" text-anchor="middle">验证</text>
+<rect x="592" y="248" width="104" height="54" rx="6" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="644" y="280" text-anchor="middle">审查与合并</text>
+<path d="M128 275L165 275" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-dev-workflows-a)"/>
+<path d="M270 275L307 275" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-dev-workflows-a)"/>
+<path d="M412 275L449 275" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-dev-workflows-a)"/>
+<path d="M554 275L591 275" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-dev-workflows-a)"/>
+<text x="572" y="266" font-size="12.5" text-anchor="middle" fill="#262626">通过</text>
+<path d="M502 302L502 320Q502 328 494 328L368 328Q360 328 360 320L360 303" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-dev-workflows-a)"/>
+<rect x="399" y="317.5" width="64" height="21" fill="#FAFAFA"/>
+<text x="431" y="332.5" font-size="12.5" text-anchor="middle" fill="#262626">发现问题</text>
+</svg>

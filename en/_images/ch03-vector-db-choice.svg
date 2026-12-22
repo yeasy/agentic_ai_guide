@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 432" width="720" height="432" role="img" aria-labelledby="ch03-vector-db-choice-t ch03-vector-db-choice-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch03-vector-db-choice-t">Decision tree for choosing a vector database</title>
+<desc id="ch03-vector-db-choice-d">Work through the questions in order. If keyword search with zero dependencies is enough, choose SQLite FTS5. For rapid development or prototyping, choose Chroma. For production without operations staff, choose Pinecone. For hundreds of millions of vectors, choose Milvus. For self-hosting with hybrid search, choose Weaviate. Otherwise, for high performance at small to medium scale, choose Qdrant.</desc>
+<defs><marker id="ch03-vector-db-choice-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="432" fill="#FFFFFF"/>
+<path d="M76 10H384L400 32L384 54H76L60 32Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-linejoin="round"/>
+<text x="230" y="37" font-weight="600" text-anchor="middle">Keyword search enough, zero dependencies?</text>
+<rect x="520" y="10" width="140" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="590" y="37" font-weight="600" text-anchor="middle">SQLite FTS5</text>
+<path d="M400 32L520 32" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-vector-db-choice-a)"/>
+<rect x="437.8" y="22.5" width="32.399" height="19" fill="#FFFFFF"/>
+<text x="454" y="36.5" font-size="12.5" text-anchor="middle" fill="#434343">Yes</text>
+<path d="M230 54L230 82" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-vector-db-choice-a)"/>
+<text x="244" y="71.5" font-size="12.5" fill="#434343">No</text>
+<path d="M76 82H384L400 104L384 126H76L60 104Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-linejoin="round"/>
+<text x="230" y="109" font-weight="600" text-anchor="middle">Rapid development or prototyping?</text>
+<rect x="520" y="82" width="140" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="590" y="109" font-weight="600" text-anchor="middle">Chroma</text>
+<path d="M400 104L520 104" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-vector-db-choice-a)"/>
+<rect x="437.8" y="94.5" width="32.399" height="19" fill="#FFFFFF"/>
+<text x="454" y="108.5" font-size="12.5" text-anchor="middle" fill="#434343">Yes</text>
+<path d="M230 126L230 154" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-vector-db-choice-a)"/>
+<text x="244" y="143.5" font-size="12.5" fill="#434343">No</text>
+<path d="M76 154H384L400 176L384 198H76L60 176Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-linejoin="round"/>
+<text x="230" y="181" font-weight="600" text-anchor="middle">Production without operations staff?</text>
+<rect x="520" y="154" width="140" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="590" y="181" font-weight="600" text-anchor="middle">Pinecone</text>
+<path d="M400 176L520 176" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-vector-db-choice-a)"/>
+<rect x="437.8" y="166.5" width="32.399" height="19" fill="#FFFFFF"/>
+<text x="454" y="180.5" font-size="12.5" text-anchor="middle" fill="#434343">Yes</text>
+<path d="M230 198L230 226" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-vector-db-choice-a)"/>
+<text x="244" y="215.5" font-size="12.5" fill="#434343">No</text>
+<path d="M76 226H384L400 248L384 270H76L60 248Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-linejoin="round"/>
+<text x="230" y="253" font-weight="600" text-anchor="middle">Hundreds of millions of vectors?</text>
+<rect x="520" y="226" width="140" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="590" y="253" font-weight="600" text-anchor="middle">Milvus</text>
+<path d="M400 248L520 248" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-vector-db-choice-a)"/>
+<rect x="437.8" y="238.5" width="32.399" height="19" fill="#FFFFFF"/>
+<text x="454" y="252.5" font-size="12.5" text-anchor="middle" fill="#434343">Yes</text>
+<path d="M230 270L230 298" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-vector-db-choice-a)"/>
+<text x="244" y="287.5" font-size="12.5" fill="#434343">No</text>
+<path d="M76 298H384L400 320L384 342H76L60 320Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-linejoin="round"/>
+<text x="230" y="325" font-weight="600" text-anchor="middle">Self-hosting and hybrid search?</text>
+<rect x="520" y="298" width="140" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="590" y="325" font-weight="600" text-anchor="middle">Weaviate</text>
+<path d="M400 320L520 320" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-vector-db-choice-a)"/>
+<rect x="437.8" y="310.5" width="32.399" height="19" fill="#FFFFFF"/>
+<text x="454" y="324.5" font-size="12.5" text-anchor="middle" fill="#434343">Yes</text>
+<rect x="520" y="378" width="140" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="590" y="405" font-weight="600" text-anchor="middle">Qdrant</text>
+<path d="M230 342L230 392Q230 400 238 400L520 400" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-vector-db-choice-a)"/>
+<rect x="289.481" y="382" width="153.039" height="36" fill="#FFFFFF"/>
+<text x="366" y="396" font-size="12.5" text-anchor="middle" fill="#434343">No: high performance</text>
+<text x="366" y="413" font-size="12.5" text-anchor="middle" fill="#434343">at small to medium scale</text>
+</svg>

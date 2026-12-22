@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 316" width="720" height="316" role="img" aria-labelledby="ch12-agents-md-scope-t ch12-agents-md-scope-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#000000">
+<title id="ch12-agents-md-scope-t">Where AGENTS.md files go and what they cover</title>
+<desc id="ch12-agents-md-scope-d">The project root contains README.md and AGENTS.md. README.md introduces the project to people. The root AGENTS.md applies to the entire project. The src and tests subdirectories may each have their own AGENTS.md, which supplements or overrides instructions from the parent. When editing a file in src, conflicting instructions are resolved in this order: explicit instructions from the user in the conversation, the AGENTS.md in src, then the AGENTS.md in the root.</desc>
+<defs><marker id="ch12-agents-md-scope-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="316" fill="#FFFFFF"/>
+<rect x="10" y="10" width="460" height="296" rx="8" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1"/>
+<text x="26" y="34" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="600">project-root/</text>
+<rect x="26" y="48" width="206" height="52" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="129" y="69" font-family="Menlo, Consolas, monospace" font-size="13" text-anchor="middle">README.md</text>
+<text x="129" y="88" font-size="12.5" text-anchor="middle" fill="#434343">Introduces the project</text>
+<rect x="248" y="48" width="206" height="52" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="351" y="69" font-family="Menlo, Consolas, monospace" font-size="13" text-anchor="middle">AGENTS.md</text>
+<text x="351" y="88" font-size="12.5" text-anchor="middle" fill="#434343">Applies to the entire project</text>
+<rect x="26" y="116" width="206" height="176" rx="8" fill="#FFFFFF" stroke="#BFBFBF"/>
+<text x="40" y="138" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="600">src/</text>
+<rect x="40" y="150" width="178" height="68" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="129" y="171" font-family="Menlo, Consolas, monospace" font-size="13" text-anchor="middle">AGENTS.md</text>
+<text x="129" y="190" font-size="12.5" text-anchor="middle" fill="#434343">Optional: supplements</text>
+<text x="129" y="207" font-size="12.5" text-anchor="middle" fill="#434343">or overrides the parent</text>
+<rect x="248" y="116" width="206" height="176" rx="8" fill="#FFFFFF" stroke="#BFBFBF"/>
+<text x="262" y="138" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="600">tests/</text>
+<rect x="262" y="150" width="178" height="68" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="351" y="171" font-family="Menlo, Consolas, monospace" font-size="13" text-anchor="middle">AGENTS.md</text>
+<text x="351" y="190" font-size="12.5" text-anchor="middle" fill="#434343">Optional: supplements</text>
+<text x="351" y="207" font-size="12.5" text-anchor="middle" fill="#434343">or overrides the parent</text>
+<rect x="40" y="232" width="178" height="44" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="129" y="259" font-size="13" text-anchor="middle">File being edited</text>
+<text x="600" y="28" font-size="13" font-weight="600" text-anchor="middle">When a file in src/ is edited,</text>
+<text x="600" y="46" font-size="13" font-weight="600" text-anchor="middle">which instruction wins</text>
+<rect x="490" y="62" width="220" height="56" rx="6" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="600" y="86" font-weight="600" text-anchor="middle">User instructions</text>
+<text x="600" y="105" font-size="12.5" text-anchor="middle" fill="#434343">in the conversation</text>
+<path d="M600 118L600 155" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch12-agents-md-scope-a)"/>
+<text x="609" y="140" font-size="12.5" fill="#262626">overrides</text>
+<rect x="490" y="156" width="220" height="56" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="600" y="180" font-family="Menlo, Consolas, monospace" font-size="13" text-anchor="middle">src/AGENTS.md</text>
+<text x="600" y="199" font-size="12.5" text-anchor="middle" fill="#434343">closest to the edited file</text>
+<path d="M600 212L600 249" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch12-agents-md-scope-a)"/>
+<text x="609" y="234" font-size="12.5" fill="#262626">overrides</text>
+<rect x="490" y="250" width="220" height="56" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="600" y="274" font-weight="600" text-anchor="middle">Root AGENTS.md</text>
+<text x="600" y="293" font-size="12.5" text-anchor="middle" fill="#434343">applies to the project</text>
+</svg>

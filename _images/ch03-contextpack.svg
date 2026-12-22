@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 366" width="720" height="366" role="img" aria-labelledby="ch03-contextpack-t ch03-contextpack-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch03-contextpack-t">ContextPack 的结构与来源</title>
+<desc id="ch03-contextpack-d">请求入口提供 trace_id，每次装配生成新的 span_id。系统提示词填入 system；持久化加载的用户偏好和压缩后的历史摘要填入 memory；筛选得到的检索结果填入 evidence，须含 source_id；隔离后保留的相关工具填入 tools。</desc>
+<defs><marker id="ch03-contextpack-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="366" fill="#FFFFFF"/>
+<text x="10" y="28" font-weight="600">来源</text>
+<rect x="398" y="10" width="312" height="346" rx="8" fill="#FAFAFA" stroke="#E3E3E3" stroke-width="1"/>
+<text x="414" y="34" font-weight="600">ContextPack</text>
+<rect x="10" y="46" width="330" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="48" y="73" font-weight="600">请求入口</text>
+<text x="136" y="72.5" font-size="12.5" fill="#434343">生成 trace_id，全程不变</text>
+<rect x="10" y="98" width="330" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="48" y="125" font-weight="600">系统提示词</text>
+<text x="136" y="124.5" font-size="12.5" fill="#434343">身份与规则</text>
+<rect x="10" y="150" width="330" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<circle cx="30" cy="172" r="9.5" fill="#FFFFFF" stroke="#8C8C8C"/>
+<text x="30" y="176.3" font-size="12" font-weight="600" text-anchor="middle">1</text>
+<text x="48" y="177" font-weight="600">持久化</text>
+<text x="136" y="176.5" font-size="12.5" fill="#434343">加载用户偏好</text>
+<rect x="10" y="202" width="330" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<circle cx="30" cy="224" r="9.5" fill="#FFFFFF" stroke="#8C8C8C"/>
+<text x="30" y="228.3" font-size="12" font-weight="600" text-anchor="middle">3</text>
+<text x="48" y="229" font-weight="600">压缩</text>
+<text x="136" y="228.5" font-size="12.5" fill="#434343">摘要对话历史</text>
+<rect x="10" y="254" width="330" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<circle cx="30" cy="276" r="9.5" fill="#FFFFFF" stroke="#8C8C8C"/>
+<text x="30" y="280.3" font-size="12" font-weight="600" text-anchor="middle">2</text>
+<text x="48" y="281" font-weight="600">筛选</text>
+<text x="136" y="280.5" font-size="12.5" fill="#434343">在用户的权限范围内检索</text>
+<rect x="10" y="306" width="330" height="44" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<circle cx="30" cy="328" r="9.5" fill="#FFFFFF" stroke="#8C8C8C"/>
+<text x="30" y="332.3" font-size="12" font-weight="600" text-anchor="middle">4</text>
+<text x="48" y="333" font-weight="600">隔离</text>
+<text x="136" y="332.5" font-size="12.5" fill="#434343">只保留与任务相关的工具</text>
+<rect x="412" y="46" width="284" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="554" y="64" font-size="13.5" font-weight="600" text-anchor="middle" font-family="SFMono-Regular, Menlo, Consolas, PingFang SC, monospace">trace_id、span_id</text>
+<text x="554" y="82" font-size="12.5" text-anchor="middle" fill="#434343">span_id 每次装配各不相同</text>
+<rect x="412" y="98" width="284" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="554" y="116" font-size="13.5" font-weight="600" text-anchor="middle" font-family="SFMono-Regular, Menlo, Consolas, PingFang SC, monospace">system</text>
+<text x="554" y="134" font-size="12.5" text-anchor="middle" fill="#434343">身份与规则提示词</text>
+<rect x="412" y="150" width="284" height="96" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="554" y="194" font-size="13.5" font-weight="600" text-anchor="middle" font-family="SFMono-Regular, Menlo, Consolas, PingFang SC, monospace">memory</text>
+<text x="554" y="212" font-size="12.5" text-anchor="middle" fill="#434343">用户偏好、压缩后的历史等</text>
+<rect x="412" y="254" width="284" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="554" y="272" font-size="13.5" font-weight="600" text-anchor="middle" font-family="SFMono-Regular, Menlo, Consolas, PingFang SC, monospace">evidence</text>
+<text x="554" y="290" font-size="12.5" text-anchor="middle" fill="#434343">事实片段，须含 source_id</text>
+<rect x="412" y="306" width="284" height="44" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="554" y="324" font-size="13.5" font-weight="600" text-anchor="middle" font-family="SFMono-Regular, Menlo, Consolas, PingFang SC, monospace">tools</text>
+<text x="554" y="342" font-size="12.5" text-anchor="middle" fill="#434343">当前可用工具的 Schema</text>
+<path d="M340 68L412 68" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-contextpack-a)"/>
+<path d="M340 120L412 120" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-contextpack-a)"/>
+<path d="M340 172L412 172" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-contextpack-a)"/>
+<path d="M340 224L412 224" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-contextpack-a)"/>
+<path d="M340 276L412 276" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-contextpack-a)"/>
+<path d="M340 328L412 328" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-contextpack-a)"/>
+</svg>

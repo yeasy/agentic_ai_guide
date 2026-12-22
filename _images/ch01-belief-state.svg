@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320" role="img" aria-labelledby="ch01-belief-state-t ch01-belief-state-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch01-belief-state-t">POMDP 中信念状态的更新循环</title>
+<desc id="ch01-belief-state-d">智能体只能得到真实世界的局部观测。感知把观测 o 交给信念状态，信念状态结合上一步的信念和上一步的行动更新，估计真实状态；策略根据信念选择行动 a，执行器执行后改变真实世界，产生新的观测。</desc>
+<defs><marker id="ch01-belief-state-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="320" fill="#FFFFFF"/>
+<rect x="10" y="10" width="700" height="166" rx="8" fill="#F5FBFF" stroke="#1890FF" stroke-width="1.2"/>
+<text x="26" y="36" font-weight="600">智能体</text>
+<rect x="26" y="98" width="140" height="60" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="96" y="124" font-weight="600" text-anchor="middle">感知</text>
+<text x="96" y="142" font-size="12.5" text-anchor="middle" fill="#434343">接收局部观测</text>
+<rect x="202" y="98" width="140" height="60" rx="6" fill="#FFFFFF" stroke="#434343" stroke-width="1.8"/>
+<text x="272" y="124" font-weight="600" text-anchor="middle">信念状态 b</text>
+<text x="272" y="142" font-size="12.5" text-anchor="middle" fill="#434343">估计真实状态</text>
+<rect x="378" y="98" width="140" height="60" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="448" y="124" font-weight="600" text-anchor="middle">策略 π</text>
+<text x="448" y="142" font-size="12.5" text-anchor="middle" fill="#434343">根据信念选择行动</text>
+<rect x="554" y="98" width="140" height="60" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="624" y="124" font-weight="600" text-anchor="middle">执行器</text>
+<text x="624" y="142" font-size="12.5" text-anchor="middle" fill="#434343">执行行动</text>
+<path d="M166 128L202 128" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-belief-state-a)"/>
+<path d="M342 128L378 128" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-belief-state-a)"/>
+<path d="M518 128L554 128" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-belief-state-a)"/>
+<path d="M252 98L252 72Q252 64 244 64L226 64Q218 64 218 72L218 98" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-belief-state-a)"/>
+<text x="210" y="68.5" font-size="12.5" text-anchor="end" fill="#434343">上一步的信念</text>
+<path d="M448 98L448 72Q448 64 440 64L308 64Q300 64 300 72L300 98" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-belief-state-a)"/>
+<rect x="331.5" y="54.5" width="85" height="19" fill="#F5FBFF"/>
+<text x="374" y="68.5" font-size="12.5" text-anchor="middle" fill="#434343">上一步的行动</text>
+<rect x="26" y="250" width="668" height="58" rx="6" fill="#F0F0F0" stroke="#D9D9D9" stroke-width="1.2"/>
+<text x="360" y="275" font-weight="600" text-anchor="middle">真实世界，状态 s</text>
+<text x="360" y="293" font-size="12.5" text-anchor="middle" fill="#434343">智能体只能看到其中一部分</text>
+<path d="M96 250L96 158" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-belief-state-a)"/>
+<rect x="73.079" y="202.5" width="45.842" height="19" fill="#FFFFFF"/>
+<text x="96" y="216.5" font-size="12.5" text-anchor="middle" fill="#434343">观测 o</text>
+<path d="M624 158L624 250" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-belief-state-a)"/>
+<rect x="601.079" y="202.5" width="45.842" height="19" fill="#FFFFFF"/>
+<text x="624" y="216.5" font-size="12.5" text-anchor="middle" fill="#434343">行动 a</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" width="720" height="250" role="img" aria-labelledby="ch03-vector-search-t ch03-vector-search-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch03-vector-search-t">向量数据库的写入与查询</title>
+<desc id="ch03-vector-search-d">写入时，文本经嵌入模型转为向量，存入向量数据库。查询时，查询文本经同一个嵌入模型转为向量，与库中的向量做相似度搜索，按余弦或欧氏距离比较，返回最相似的 Top-K 结果。</desc>
+<defs><marker id="ch03-vector-search-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="250" fill="#FFFFFF"/>
+<text x="10" y="24" font-size="13" font-weight="600">写入</text>
+<text x="10" y="160" font-size="13" font-weight="600">查询</text>
+<rect x="10" y="36" width="94" height="60" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="57" y="71" font-weight="600" text-anchor="middle">文本</text>
+<rect x="10" y="172" width="94" height="60" rx="6" fill="#FFF7E6" stroke="#FA8C16" stroke-width="1.2"/>
+<text x="57" y="207" font-weight="600" text-anchor="middle">查询文本</text>
+<rect x="140" y="26" width="120" height="216" rx="6" fill="#FFFFFF" stroke="#434343" stroke-width="1.8"/>
+<text x="200" y="121" font-weight="600" text-anchor="middle">嵌入模型</text>
+<text x="200" y="139" font-size="12.5" text-anchor="middle" fill="#434343">写入和查询</text>
+<text x="200" y="157" font-size="12.5" text-anchor="middle" fill="#434343">使用同一个模型</text>
+<rect x="296" y="36" width="140" height="60" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="366" y="62" font-weight="600" text-anchor="middle">向量</text>
+<text x="366" y="80" font-size="12.0" text-anchor="middle" fill="#434343" font-family="SFMono-Regular, Menlo, Consolas, PingFang SC, monospace">[0.23, -0.45, …]</text>
+<rect x="296" y="172" width="140" height="60" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="366" y="207" font-weight="600" text-anchor="middle">查询向量</text>
+<path d="M472 38A71 8 0 0 1 614 38V94A71 8 0 0 1 472 94Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M472 38A71 8 0 0 0 614 38" fill="none" stroke="#A8A8A8" stroke-width="1"/>
+<text x="543" y="75" font-weight="600" text-anchor="middle">向量数据库</text>
+<rect x="472" y="172" width="142" height="60" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="543" y="198" font-weight="600" text-anchor="middle">相似度搜索</text>
+<text x="543" y="216" font-size="12.5" text-anchor="middle" fill="#434343">余弦或欧氏距离</text>
+<rect x="642" y="172" width="68" height="60" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="676" y="198" font-weight="600" text-anchor="middle">Top-K</text>
+<text x="676" y="216" font-weight="600" text-anchor="middle">结果</text>
+<path d="M104 66L140 66" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-vector-search-a)"/>
+<path d="M260 66L296 66" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-vector-search-a)"/>
+<path d="M436 66L472 66" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-vector-search-a)"/>
+<path d="M104 202L140 202" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-vector-search-a)"/>
+<path d="M260 202L296 202" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-vector-search-a)"/>
+<path d="M436 202L472 202" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-vector-search-a)"/>
+<path d="M614 202L642 202" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-vector-search-a)"/>
+<path d="M543 102L543 172" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-vector-search-a)"/>
+<rect x="513" y="126.5" width="60" height="19" fill="#FFFFFF"/>
+<text x="543" y="140.5" font-size="12.5" text-anchor="middle" fill="#434343">读取向量</text>
+</svg>

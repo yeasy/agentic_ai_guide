@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 316" width="720" height="316" role="img" aria-labelledby="ch12-progressive-disclosure-t ch12-progressive-disclosure-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#000000">
+<title id="ch12-progressive-disclosure-t">Progressive disclosure in project instruction files</title>
+<desc id="ch12-progressive-disclosure-d">The agent reads AGENTS.md first. The file states common instructions directly: build commands, code style, and security boundaries. It also has an index that points to detailed documents in the agent_docs directory: architecture design in architecture.md, the testing guide in testing_guide.md, and the database schema in database_schema.md, to be read before changing data models. The agent opens a document only when the task calls for it.</desc>
+<defs><marker id="ch12-progressive-disclosure-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="316" fill="#FFFFFF"/>
+<rect x="10" y="136" width="80" height="48" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="50" y="165" font-weight="600" text-anchor="middle">Agent</text>
+<path d="M90 160L161 160" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch12-progressive-disclosure-a)"/>
+<text x="123" y="152" font-size="12.5" text-anchor="middle" fill="#262626">reads first</text>
+<rect x="162" y="10" width="314" height="296" rx="8" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1"/>
+<text x="319" y="34" font-family="Menlo, Consolas, monospace" font-size="13.5" font-weight="600" text-anchor="middle">AGENTS.md</text>
+<text x="178" y="62" font-size="13" font-weight="600">Common instructions</text>
+<rect x="178" y="72" width="102" height="36" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="229" y="95" font-size="12.5" text-anchor="middle">Build commands</text>
+<rect x="286" y="72" width="78" height="36" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="325" y="95" font-size="12.5" text-anchor="middle">Code style</text>
+<rect x="370" y="72" width="90" height="36" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="415" y="95" font-size="12.5" text-anchor="middle">Security limits</text>
+<text x="178" y="136" font-size="13" font-weight="600">Index</text>
+<rect x="546" y="114" width="164" height="192" rx="8" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1"/>
+<text x="628" y="137" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="600" text-anchor="middle">agent_docs/</text>
+<rect x="178" y="146" width="282" height="44" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="319" y="173" font-size="13" text-anchor="middle">Architecture design</text>
+<rect x="556" y="146" width="144" height="44" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="628" y="172.5" font-family="Menlo, Consolas, monospace" font-size="12.5" text-anchor="middle">architecture.md</text>
+<path d="M460 168L555 168" fill="none" stroke="#8C8C8C" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ch12-progressive-disclosure-a)"/>
+<rect x="178" y="198" width="282" height="44" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="319" y="225" font-size="13" text-anchor="middle">Testing guide</text>
+<rect x="556" y="198" width="144" height="44" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="628" y="224.5" font-family="Menlo, Consolas, monospace" font-size="12.5" text-anchor="middle">testing_guide.md</text>
+<path d="M460 220L555 220" fill="none" stroke="#8C8C8C" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ch12-progressive-disclosure-a)"/>
+<rect x="178" y="250" width="282" height="44" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="319" y="268.5" font-size="13" text-anchor="middle">Database schema</text>
+<text x="319" y="285.5" font-size="12" text-anchor="middle" fill="#434343">read before changing data models</text>
+<rect x="556" y="250" width="144" height="44" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="628" y="276.5" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="middle">database_schema.md</text>
+<path d="M460 272L555 272" fill="none" stroke="#8C8C8C" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ch12-progressive-disclosure-a)"/>
+<text x="628" y="98" font-size="12.5" text-anchor="middle" fill="#262626">opened when a task needs it</text>
+</svg>

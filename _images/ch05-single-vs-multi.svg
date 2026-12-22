@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 372" width="720" height="372" role="img" aria-labelledby="ch05-single-vs-multi-t ch05-single-vs-multi-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#000000">
+<title id="ch05-single-vs-multi-t">单体智能体与多智能体系统对比</title>
+<desc id="ch05-single-vs-multi-d">左侧一个智能体处理所有任务，各角色指令和中间结果都在同一个上下文里，自己检查自己，工具与提示词难以兼顾。右侧由协调者把任务分给研究、写作、审阅三个智能体，它们各有独立的上下文，把结果返回协调者，由审阅智能体复核，工具与提示词按角色配置。</desc>
+<defs><marker id="ch05-single-vs-multi-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.8L10 5L0 9.2z" fill="#8c8c8c"/></marker></defs>
+<rect width="720" height="372" fill="#ffffff"/>
+<rect x="10" y="10" width="236" height="352" rx="8" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/>
+<text x="128" y="34" font-weight="600" text-anchor="middle">单体智能体</text>
+<rect x="258" y="10" width="452" height="352" rx="8" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/>
+<text x="484" y="34" font-weight="600" text-anchor="middle">多智能体系统</text>
+<rect x="26" y="48" width="204" height="182" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="128" y="72" font-weight="600" text-anchor="middle">一个智能体，处理所有任务</text>
+<rect x="38" y="88" width="180" height="128" rx="4" fill="#ffffff" stroke="#a8a8a8" stroke-width="1"/>
+<text x="128" y="109" font-size="12.5" text-anchor="middle" fill="#434343">同一个上下文</text>
+<rect x="46" y="120" width="79" height="38" rx="4" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/>
+<text x="85.5" y="143.5" font-size="12" text-anchor="middle">研究指令</text>
+<rect x="131" y="120" width="79" height="38" rx="4" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/>
+<text x="170.5" y="143.5" font-size="12" text-anchor="middle">写作指令</text>
+<rect x="46" y="166" width="79" height="38" rx="4" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/>
+<text x="85.5" y="189.5" font-size="12" text-anchor="middle">审阅指令</text>
+<rect x="131" y="166" width="79" height="38" rx="4" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/>
+<text x="170.5" y="189.5" font-size="12" text-anchor="middle">全部中间结果</text>
+<rect x="284" y="48" width="400" height="40" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="484" y="73" font-weight="600" text-anchor="middle">协调者：拆分任务，汇总结果</text>
+<path d="M328 88L328 131" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch05-single-vs-multi-a)"/>
+<path d="M372 131L372 89" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch05-single-vs-multi-a)"/>
+<rect x="290" y="132" width="120" height="98" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="350" y="153" font-weight="600" text-anchor="middle">研究智能体</text>
+<rect x="300" y="164" width="100" height="56" rx="4" fill="#ffffff" stroke="#a8a8a8" stroke-width="1"/>
+<text x="350" y="182" font-size="12.5" text-anchor="middle" fill="#434343">独立上下文</text>
+<text x="350" y="206" font-size="12.5" text-anchor="middle">研究指令</text>
+<path d="M462 88L462 131" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch05-single-vs-multi-a)"/>
+<path d="M506 131L506 89" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch05-single-vs-multi-a)"/>
+<rect x="424" y="132" width="120" height="98" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="484" y="153" font-weight="600" text-anchor="middle">写作智能体</text>
+<rect x="434" y="164" width="100" height="56" rx="4" fill="#ffffff" stroke="#a8a8a8" stroke-width="1"/>
+<text x="484" y="182" font-size="12.5" text-anchor="middle" fill="#434343">独立上下文</text>
+<text x="484" y="206" font-size="12.5" text-anchor="middle">写作指令</text>
+<path d="M596 88L596 131" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch05-single-vs-multi-a)"/>
+<path d="M640 131L640 89" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch05-single-vs-multi-a)"/>
+<rect x="558" y="132" width="120" height="98" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="618" y="153" font-weight="600" text-anchor="middle">审阅智能体</text>
+<rect x="568" y="164" width="100" height="56" rx="4" fill="#ffffff" stroke="#a8a8a8" stroke-width="1"/>
+<text x="618" y="182" font-size="12.5" text-anchor="middle" fill="#434343">独立上下文</text>
+<text x="618" y="206" font-size="12.5" text-anchor="middle">审阅指令</text>
+<path d="M26 246L230 246" stroke="#e0e0e0" fill="none"/>
+<path d="M274 246L694 246" stroke="#e0e0e0" fill="none"/>
+<text x="26" y="269" font-size="12.5" fill="#434343">上下文</text>
+<text x="230" y="269" font-size="13" text-anchor="end">全部挤在一个窗口</text>
+<text x="274" y="269" font-size="12.5" fill="#434343">上下文</text>
+<text x="694" y="269" font-size="13" text-anchor="end">各自独立，互不干扰</text>
+<path d="M26 282L230 282" stroke="#e0e0e0" fill="none"/>
+<path d="M274 282L694 282" stroke="#e0e0e0" fill="none"/>
+<text x="26" y="305" font-size="12.5" fill="#434343">复核</text>
+<text x="230" y="305" font-size="13" text-anchor="end">自己检查自己</text>
+<text x="274" y="305" font-size="12.5" fill="#434343">复核</text>
+<text x="694" y="305" font-size="13" text-anchor="end">由审阅智能体检查</text>
+<path d="M26 318L230 318" stroke="#e0e0e0" fill="none"/>
+<path d="M274 318L694 318" stroke="#e0e0e0" fill="none"/>
+<text x="26" y="341" font-size="12.5" fill="#434343">工具与提示词</text>
+<text x="230" y="341" font-size="13" text-anchor="end">难以兼顾各类任务</text>
+<text x="274" y="341" font-size="12.5" fill="#434343">工具与提示词</text>
+<text x="694" y="341" font-size="13" text-anchor="end">按角色配置</text>
+</svg>

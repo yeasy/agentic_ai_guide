@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 288" width="720" height="288" role="img" aria-labelledby="ch10-spec-and-tests-t ch10-spec-and-tests-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#000000">
+<title id="ch10-spec-and-tests-t">规范与测试怎样配合</title>
+<desc id="ch10-spec-and-tests-d">以 10.4.3.3 节的速率限制器为例。先写规范，说明做什么；再写测试，说明怎样验证，每条规范对应一项测试。第一条：单个窗口内放行的请求不超过上限，用多个实例并发处理同一 client_id 来核对放行数。第二条：计数后端不可用时放行请求并记录告警，停掉计数后端，检查放行与告警。第三条：单个请求增加的 P99 延迟不超过 5 毫秒，用压测核对延迟报告。规范划定边界，测试固定预期，两者一起交给智能体实现，最后由人审查。</desc>
+<defs><marker id="ch10-spec-and-tests-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="288" fill="#FFFFFF"/>
+<rect x="10" y="44" width="236" height="234" rx="8" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1"/>
+<text x="128" y="69" font-weight="600" text-anchor="middle">1. 规范：做什么</text>
+<rect x="276" y="44" width="236" height="234" rx="8" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1"/>
+<text x="394" y="69" font-weight="600" text-anchor="middle">2. 测试：怎样验证</text>
+<rect x="22" y="84" width="212" height="52" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="128" y="106" font-size="13" text-anchor="middle">单个窗口内放行的请求</text>
+<text x="128" y="124" font-size="13" text-anchor="middle">不超过上限</text>
+<rect x="288" y="84" width="212" height="52" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="394" y="106" font-size="13" text-anchor="middle">多个实例并发处理同一</text>
+<text x="394" y="124" font-size="13" text-anchor="middle">client_id，核对放行数</text>
+<path d="M234 110L287 110" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-spec-and-tests-a)"/>
+<rect x="22" y="147" width="212" height="52" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="128" y="169" font-size="13" text-anchor="middle">计数后端不可用时</text>
+<text x="128" y="187" font-size="13" text-anchor="middle">放行请求，记录告警</text>
+<rect x="288" y="147" width="212" height="52" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="394" y="169" font-size="13" text-anchor="middle">停掉计数后端</text>
+<text x="394" y="187" font-size="13" text-anchor="middle">检查是否放行并告警</text>
+<path d="M234 173L287 173" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-spec-and-tests-a)"/>
+<rect x="22" y="210" width="212" height="52" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="128" y="232" font-size="13" text-anchor="middle">单个请求增加的</text>
+<text x="128" y="250" font-size="13" text-anchor="middle">P99 延迟不超过 5 ms</text>
+<rect x="288" y="210" width="212" height="52" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="394" y="232" font-size="13" text-anchor="middle">运行压测</text>
+<text x="394" y="250" font-size="13" text-anchor="middle">核对延迟报告</text>
+<path d="M234 236L287 236" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-spec-and-tests-a)"/>
+<rect x="584" y="84" width="126" height="56" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="647" y="117" font-weight="600" text-anchor="middle">3. 智能体实现</text>
+<rect x="584" y="210" width="126" height="56" rx="6" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="647" y="243" font-weight="600" text-anchor="middle">4. 审查</text>
+<path d="M128 44L128 28Q128 20 136 20L639 20Q647 20 647 28L647 83" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-spec-and-tests-a)"/>
+<rect x="355.5" y="9.5" width="64" height="21" fill="#FFFFFF"/>
+<text x="387.5" y="24.5" font-size="12.5" text-anchor="middle" fill="#262626">划定边界</text>
+<path d="M512 112L583 112" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-spec-and-tests-a)"/>
+<text x="544" y="103" font-size="12.5" text-anchor="middle" fill="#262626">固定预期</text>
+<path d="M647 140L647 209" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-spec-and-tests-a)"/>
+</svg>

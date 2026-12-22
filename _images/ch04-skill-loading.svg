@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 298" width="720" height="298" role="img" aria-labelledby="ch04-skill-loading-t ch04-skill-loading-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch04-skill-loading-t">技能的三阶段加载</title>
+<desc id="ch04-skill-loading-d">启动时加载全部技能的名称和描述，每个约 100 Token。任务匹配后，只读取匹配技能的完整 SKILL.md，建议少于 5000 Token。执行中按需打开这个技能引用的脚本、参考文档和资源，用量视文件而定。没有匹配的技能不再加载其他内容。</desc>
+<defs><marker id="ch04-skill-loading-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="298" fill="#FFFFFF"/>
+<circle cx="148" cy="24" r="9.5" fill="#FFFFFF" stroke="#8C8C8C"/>
+<text x="148" y="28.3" font-size="12" font-weight="600" text-anchor="middle">1</text>
+<text x="164" y="29" font-weight="600">发现</text>
+<text x="200" y="28.5" font-size="12.5" fill="#434343">启动时</text>
+<circle cx="348" cy="24" r="9.5" fill="#FFFFFF" stroke="#8C8C8C"/>
+<text x="348" y="28.3" font-size="12" font-weight="600" text-anchor="middle">2</text>
+<text x="364" y="29" font-weight="600">激活</text>
+<text x="400" y="28.5" font-size="12.5" fill="#434343">任务匹配时</text>
+<circle cx="548" cy="24" r="9.5" fill="#FFFFFF" stroke="#8C8C8C"/>
+<text x="548" y="28.3" font-size="12" font-weight="600" text-anchor="middle">3</text>
+<text x="564" y="29" font-weight="600">执行</text>
+<text x="600" y="28.5" font-size="12.5" fill="#434343">执行中按需</text>
+<rect x="4" y="60" width="712" height="66" rx="8" fill="#FAFAFA" stroke="#E3E3E3" stroke-width="1"/>
+<text x="16" y="90" font-size="13" font-weight="600">匹配的技能</text>
+<text x="16" y="108" font-size="12" fill="#434343" font-family="SFMono-Regular, Menlo, Consolas, PingFang SC, monospace">pdf-processing</text>
+<text x="16" y="162.5" font-size="13">其他技能</text>
+<text x="16" y="214.5" font-size="13">其他技能</text>
+<rect x="138" y="69" width="168" height="48" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="222" y="98" font-weight="600" text-anchor="middle">名称 + 描述</text>
+<rect x="338" y="69" width="168" height="48" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="422" y="98" font-weight="600" text-anchor="middle">完整的 SKILL.md</text>
+<rect x="538" y="69" width="168" height="48" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="622" y="89" font-size="13.5" font-weight="600" text-anchor="middle">用到的脚本、</text>
+<text x="622" y="107" font-size="13.5" font-weight="600" text-anchor="middle">参考文档和资源</text>
+<path d="M306 93L338 93" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-skill-loading-a)"/>
+<path d="M506 93L538 93" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-skill-loading-a)"/>
+<rect x="138" y="138" width="168" height="40" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="222" y="163" font-weight="600" text-anchor="middle">名称 + 描述</text>
+<path d="M306 158L352 158" fill="none" stroke="#8C8C8C" stroke-width="1.3" stroke-dasharray="4 3"/>
+<circle cx="360" cy="158" r="8" fill="#FFFFFF" stroke="#595959" stroke-width="1.2"/><path d="M356.8 154.8L363.2 161.2M363.2 154.8L356.8 161.2" stroke="#595959" stroke-width="1.5" stroke-linecap="round"/>
+<text x="376" y="162.5" font-size="12.5" fill="#434343">不匹配，不加载</text>
+<rect x="138" y="190" width="168" height="40" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="222" y="215" font-weight="600" text-anchor="middle">名称 + 描述</text>
+<path d="M306 210L352 210" fill="none" stroke="#8C8C8C" stroke-width="1.3" stroke-dasharray="4 3"/>
+<circle cx="360" cy="210" r="8" fill="#FFFFFF" stroke="#595959" stroke-width="1.2"/><path d="M356.8 206.8L363.2 213.2M363.2 206.8L356.8 213.2" stroke="#595959" stroke-width="1.5" stroke-linecap="round"/>
+<text x="376" y="214.5" font-size="12.5" fill="#434343">不匹配，不加载</text>
+<path d="M4 250H716" stroke="#D9D9D9"/>
+<text x="16" y="278" font-size="13" font-weight="600">占用上下文</text>
+<text x="222" y="278" font-size="13" text-anchor="middle">每个技能约 100 Token</text>
+<text x="422" y="278" font-size="13" text-anchor="middle">建议少于 5000 Token</text>
+<text x="622" y="278" font-size="13" text-anchor="middle">视文件而定</text>
+</svg>

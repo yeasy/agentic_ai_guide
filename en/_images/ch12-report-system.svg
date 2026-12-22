@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 628" width="720" height="628" role="img" aria-labelledby="ch12-report-system-t ch12-report-system-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#000000">
+<title id="ch12-report-system-t">Architecture of the automated research report generation system</title>
+<desc id="ch12-report-system-d">The user gives the topic, scope, and style. The Planner splits the work into subtasks. The Researcher and the Analyst work in parallel. The Researcher stores documents in a vector database, and the Analyst stores results in structured tables. The Writer draws on them through semantic search and SQL queries and produces a draft with citations for the Reviewer. A failed draft goes back to the Writer, up to 3 times. A draft that passes every gate becomes the final report. High-risk content, or a draft that still fails after 3 revisions, goes to human review, which approves it or returns it to the Writer.</desc>
+<defs><marker id="ch12-report-system-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="628" fill="#FFFFFF"/>
+<rect x="10" y="14" width="170" height="50" rx="25" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="95" y="34.5" text-anchor="middle">User requirements</text>
+<text x="95" y="53.5" font-size="12.5" text-anchor="middle" fill="#434343">topic, scope, style</text>
+<path d="M180 39L234 39" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch12-report-system-a)"/>
+<rect x="235" y="14" width="170" height="50" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="320" y="34.5" text-anchor="middle">Planner</text>
+<text x="320" y="53.5" font-size="12.5" text-anchor="middle" fill="#434343">Planning agent</text>
+<path d="M290 64L290 80Q290 88 282 88L178 88Q170 88 170 96L170 115" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch12-report-system-a)"/>
+<path d="M350 64L350 80Q350 88 358 88L462 88Q470 88 470 96L470 115" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch12-report-system-a)"/>
+<rect x="85" y="116" width="170" height="50" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="170" y="136.5" text-anchor="middle">Researcher</text>
+<text x="170" y="155.5" font-size="12.5" text-anchor="middle" fill="#434343">Information gathering agent</text>
+<rect x="385" y="116" width="170" height="50" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="470" y="136.5" text-anchor="middle">Analyst</text>
+<text x="470" y="155.5" font-size="12.5" text-anchor="middle" fill="#434343">Data analysis agent</text>
+<text x="320" y="145" font-size="12.5" text-anchor="middle" fill="#262626">in parallel</text>
+<text x="320" y="84" font-size="12.5" text-anchor="middle" fill="#262626">subtasks</text>
+<path d="M170 166L170 225" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch12-report-system-a)"/>
+<rect x="135.438" y="184.5" width="69.125" height="21" fill="#FFFFFF"/>
+<text x="170" y="199.5" font-size="12.5" text-anchor="middle" fill="#262626">documents</text>
+<path d="M85 235A85 9 0 0 1 255 235V277A85 9 0 0 1 85 277Z" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<path d="M85 235A85 9 0 0 0 255 235" fill="none" stroke="#BFBFBF" stroke-width="1"/>
+<text x="170" y="257.5" text-anchor="middle">Vector database</text>
+<text x="170" y="276.5" font-size="12.5" text-anchor="middle" fill="#434343">reports, news, and so on</text>
+<path d="M470 166L470 225" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch12-report-system-a)"/>
+<rect x="441.562" y="184.5" width="56.875" height="21" fill="#FFFFFF"/>
+<text x="470" y="199.5" font-size="12.5" text-anchor="middle" fill="#262626">results</text>
+<path d="M385 235A85 9 0 0 1 555 235V277A85 9 0 0 1 385 277Z" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<path d="M385 235A85 9 0 0 0 555 235" fill="none" stroke="#BFBFBF" stroke-width="1"/>
+<text x="470" y="257.5" text-anchor="middle">Structured tables</text>
+<text x="470" y="276.5" font-size="12.5" text-anchor="middle" fill="#434343">financial data, results</text>
+<path d="M170 286L170 314Q170 322 178 322L272 322Q280 322 280 330L280 353" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch12-report-system-a)"/>
+<path d="M470 286L470 314Q470 322 462 322L368 322Q360 322 360 330L360 353" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch12-report-system-a)"/>
+<text x="227" y="314" font-size="12.5" text-anchor="middle" fill="#262626">semantic search</text>
+<text x="413" y="314" font-size="12.5" text-anchor="middle" fill="#262626">SQL queries</text>
+<rect x="235" y="354" width="170" height="50" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="320" y="374.5" text-anchor="middle">Writer</text>
+<text x="320" y="393.5" font-size="12.5" text-anchor="middle" fill="#434343">Writing agent</text>
+<path d="M320 404L320 463" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch12-report-system-a)"/>
+<rect x="254.812" y="422.5" width="130.375" height="21" fill="#FFFFFF"/>
+<text x="320" y="437.5" font-size="12.5" text-anchor="middle" fill="#262626">draft and citations</text>
+<rect x="235" y="464" width="170" height="50" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="320" y="484.5" text-anchor="middle">Reviewer</text>
+<text x="320" y="503.5" font-size="12.5" text-anchor="middle" fill="#434343">Review agent</text>
+<path d="M235 489L178 489Q170 489 170 481L170 387Q170 379 178 379L234 379" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch12-report-system-a)"/>
+<rect x="126.25" y="415" width="87.5" height="38" fill="#FFFFFF"/>
+<text x="170" y="430" font-size="12.5" text-anchor="middle" fill="#262626">fails, up to</text>
+<text x="170" y="447" font-size="12.5" text-anchor="middle" fill="#262626">3 revisions</text>
+<rect x="545" y="464" width="150" height="50" rx="6" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="620" y="484.5" text-anchor="middle">Human review</text>
+<text x="620" y="503.5" font-size="12.5" text-anchor="middle" fill="#434343">HITL</text>
+<path d="M405 489L544 489" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch12-report-system-a)"/>
+<text x="471.5" y="481" font-size="12.5" text-anchor="middle" fill="#262626">high risk, or failing</text>
+<text x="471.5" y="506" font-size="12.5" text-anchor="middle" fill="#262626">after 3 revisions</text>
+<path d="M620 464L620 387Q620 379 612 379L406 379" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch12-report-system-a)"/>
+<rect x="491" y="368.5" width="63" height="21" fill="#FFFFFF"/>
+<text x="522.5" y="383.5" font-size="12.5" text-anchor="middle" fill="#262626">returned</text>
+<path d="M320 514L320 571" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch12-report-system-a)"/>
+<rect x="235" y="572" width="170" height="46" rx="23" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="320" y="590.5" text-anchor="middle">Final report</text>
+<text x="320" y="609.5" font-size="12.5" text-anchor="middle" fill="#434343">PDF, Markdown</text>
+<rect x="260.938" y="531.5" width="118.125" height="21" fill="#FFFFFF"/>
+<text x="320" y="546.5" font-size="12.5" text-anchor="middle" fill="#262626">passes every gate</text>
+<path d="M620 514L620 587Q620 595 612 595L406 595" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch12-report-system-a)"/>
+<rect x="491" y="584.5" width="63" height="21" fill="#FFFFFF"/>
+<text x="522.5" y="599.5" font-size="12.5" text-anchor="middle" fill="#262626">approved</text>
+</svg>

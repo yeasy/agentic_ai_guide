@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 432" width="720" height="432" role="img" aria-labelledby="ch04-tool-composition-t ch04-tool-composition-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch04-tool-composition-t">工具的三种组合模式</title>
+<desc id="ch04-tool-composition-d">链式：搜索新闻、提取关键信息、生成摘要、发送邮件依次调用，后一步依赖前一步的结果。分支：查询数据时按数据所在位置选择一个工具，本地文件用 read_local_file，远程 API 用 call_api，数据库用 query_database。并行：search_web、search_docs、search_code 同时调用，互不依赖，最后合并结果并注明失败的来源。</desc>
+<defs><marker id="ch04-tool-composition-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="432" fill="#FFFFFF"/>
+<rect x="10" y="10" width="700" height="92" rx="8" fill="#FAFAFA" stroke="#E3E3E3" stroke-width="1"/>
+<text x="26" y="42" font-weight="600">链式</text>
+<text x="26" y="62" font-size="12.5" fill="#434343">依次调用，</text>
+<text x="26" y="80" font-size="12.5" fill="#434343">后一步用到前一步的结果</text>
+<rect x="10" y="112" width="700" height="150" rx="8" fill="#FAFAFA" stroke="#E3E3E3" stroke-width="1"/>
+<text x="26" y="173" font-weight="600">分支</text>
+<text x="26" y="193" font-size="12.5" fill="#434343">根据条件，</text>
+<text x="26" y="211" font-size="12.5" fill="#434343">选择其中一个工具</text>
+<rect x="10" y="272" width="700" height="150" rx="8" fill="#FAFAFA" stroke="#E3E3E3" stroke-width="1"/>
+<text x="26" y="333" font-weight="600">并行</text>
+<text x="26" y="353" font-size="12.5" fill="#434343">同时调用</text>
+<text x="26" y="371" font-size="12.5" fill="#434343">互不依赖的只读工具</text>
+<rect x="196" y="29" width="104" height="54" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="248" y="61" font-weight="600" text-anchor="middle">搜索新闻</text>
+<path d="M300 56L324 56" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-tool-composition-a)"/>
+<rect x="324" y="29" width="104" height="54" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="376" y="52" font-weight="600" text-anchor="middle">提取</text>
+<text x="376" y="70" font-weight="600" text-anchor="middle">关键信息</text>
+<path d="M428 56L452 56" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-tool-composition-a)"/>
+<rect x="452" y="29" width="104" height="54" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="504" y="61" font-weight="600" text-anchor="middle">生成摘要</text>
+<path d="M556 56L580 56" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-tool-composition-a)"/>
+<rect x="580" y="29" width="104" height="54" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="632" y="61" font-weight="600" text-anchor="middle">发送邮件</text>
+<rect x="196" y="164" width="86" height="46" rx="6" fill="#E6F7FF" stroke="#1890FF" stroke-width="1.2"/>
+<text x="239" y="192" font-weight="600" text-anchor="middle">查询数据</text>
+<path d="M328 161H428L444 187L428 213H328L312 187Z" fill="#E6F7FF" stroke="#1890FF" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="378" y="192" font-size="13.5" font-weight="600" text-anchor="middle">数据在哪里？</text>
+<path d="M282 187L312 187" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-tool-composition-a)"/>
+<rect x="560" y="125" width="132" height="36" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="626" y="147.5" font-size="12.5" font-weight="600" text-anchor="middle" font-family="SFMono-Regular, Menlo, Consolas, PingFang SC, monospace">read_local_file</text>
+<path d="M444 187L454 187Q462 187 462 179L462 151Q462 143 470 143L560 143" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-tool-composition-a)"/>
+<rect x="478" y="133.5" width="60" height="19" fill="#FAFAFA"/>
+<text x="508" y="147.5" font-size="12.5" text-anchor="middle" fill="#434343">本地文件</text>
+<rect x="560" y="169" width="132" height="36" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="626" y="191.5" font-size="12.5" font-weight="600" text-anchor="middle" font-family="SFMono-Regular, Menlo, Consolas, PingFang SC, monospace">call_api</text>
+<path d="M444 187L560 187" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-tool-composition-a)"/>
+<rect x="478.215" y="177.5" width="59.57" height="19" fill="#FAFAFA"/>
+<text x="508" y="191.5" font-size="12.5" text-anchor="middle" fill="#434343">远程 API</text>
+<rect x="560" y="213" width="132" height="36" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="626" y="235.5" font-size="12.5" font-weight="600" text-anchor="middle" font-family="SFMono-Regular, Menlo, Consolas, PingFang SC, monospace">query_database</text>
+<path d="M444 187L454 187Q462 187 462 195L462 223Q462 231 470 231L560 231" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-tool-composition-a)"/>
+<rect x="484.25" y="221.5" width="47.5" height="19" fill="#FAFAFA"/>
+<text x="508" y="235.5" font-size="12.5" text-anchor="middle" fill="#434343">数据库</text>
+<rect x="196" y="324" width="86" height="46" rx="6" fill="#E6F7FF" stroke="#1890FF" stroke-width="1.2"/>
+<text x="239" y="352" font-weight="600" text-anchor="middle">查询</text>
+<rect x="560" y="318" width="132" height="58" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="626" y="343" font-weight="600" text-anchor="middle">合并结果</text>
+<text x="626" y="361" font-size="12.5" text-anchor="middle" fill="#434343">注明失败的来源</text>
+<rect x="340" y="285" width="140" height="36" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="410" y="307.5" font-size="12.5" font-weight="600" text-anchor="middle" font-family="SFMono-Regular, Menlo, Consolas, PingFang SC, monospace">search_web</text>
+<path d="M282 347L303 347Q311 347 311 339L311 311Q311 303 319 303L340 303" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-tool-composition-a)"/>
+<path d="M480 303L512 303Q520 303 520 311L520 339Q520 347 528 347L560 347" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-tool-composition-a)"/>
+<rect x="340" y="329" width="140" height="36" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="410" y="351.5" font-size="12.5" font-weight="600" text-anchor="middle" font-family="SFMono-Regular, Menlo, Consolas, PingFang SC, monospace">search_docs</text>
+<path d="M282 347L340 347" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-tool-composition-a)"/>
+<path d="M480 347L560 347" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-tool-composition-a)"/>
+<rect x="340" y="373" width="140" height="36" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="410" y="395.5" font-size="12.5" font-weight="600" text-anchor="middle" font-family="SFMono-Regular, Menlo, Consolas, PingFang SC, monospace">search_code</text>
+<path d="M282 347L303 347Q311 347 311 355L311 383Q311 391 319 391L340 391" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-tool-composition-a)"/>
+<path d="M480 391L512 391Q520 391 520 383L520 355Q520 347 528 347L560 347" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-tool-composition-a)"/>
+</svg>

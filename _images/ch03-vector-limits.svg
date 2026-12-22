@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 372" width="720" height="372" role="img" aria-labelledby="ch03-vector-limits-t ch03-vector-limits-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch03-vector-limits-t">向量检索的局限与图记忆的补充</title>
+<desc id="ch03-vector-limits-d">用户问：上周我提到的那个项目，进展如何？回答需要确定时间范围、指代的项目以及项目与进展的关系。向量检索无法理解上周的时间语义，无法追踪那个项目的指代关系，也无法关联项目与它的进展，只能返回语义相似但上下文无关的文档。图记忆为关系记录有效期，把实体存为节点，并可沿关系从项目找到进展。</desc>
+<defs><marker id="ch03-vector-limits-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="372" fill="#FFFFFF"/>
+<rect x="180" y="10" width="452" height="44" rx="22" fill="#FFF7E6" stroke="#FA8C16" stroke-width="1.2"/>
+<text x="406" y="37" font-weight="600" text-anchor="middle">上周我提到的那个项目，进展如何？</text>
+<path d="M406 54L406 64Q406 72 398 72L214 72Q206 72 206 80L206 94" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-vector-limits-a)"/>
+<text x="206" y="112" font-weight="600" text-anchor="middle">“上周”</text>
+<path d="M406 54L406 94" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-vector-limits-a)"/>
+<text x="406" y="112" font-weight="600" text-anchor="middle">“那个项目”</text>
+<path d="M406 54L406 64Q406 72 414 72L598 72Q606 72 606 80L606 94" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-vector-limits-a)"/>
+<text x="606" y="112" font-weight="600" text-anchor="middle">“进展如何”</text>
+<rect x="10" y="126" width="700" height="134" rx="8" fill="#FAFAFA" stroke="#E3E3E3" stroke-width="1"/>
+<text x="58" y="175" font-weight="600" text-anchor="middle">向量检索</text>
+<rect x="10" y="274" width="700" height="88" rx="8" fill="#FAFAFA" stroke="#E3E3E3" stroke-width="1"/>
+<text x="58" y="323" font-weight="600" text-anchor="middle">图记忆</text>
+<rect x="112" y="142" width="188" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="212" y="165" font-size="13" text-anchor="middle">无法理解</text>
+<text x="212" y="183" font-size="13" text-anchor="middle">时间语义</text>
+<circle cx="126" cy="156" r="8" fill="#FFFFFF" stroke="#595959" stroke-width="1.2"/><path d="M122.8 152.8L129.2 159.2M129.2 152.8L122.8 159.2" stroke="#595959" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="112" y="290" width="188" height="56" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="212" y="314" font-size="13" text-anchor="middle">关系带有效期</text>
+<text x="212" y="332" font-size="13" text-anchor="middle">可按时间筛选</text>
+<circle cx="126" cy="304" r="8" fill="#FFFFFF" stroke="#595959" stroke-width="1.2"/><path d="M122.4 304.2L125.2 307L129.8 301.2" fill="none" stroke="#595959" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="312" y="142" width="188" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="412" y="165" font-size="13" text-anchor="middle">无法追踪</text>
+<text x="412" y="183" font-size="13" text-anchor="middle">指代关系</text>
+<circle cx="326" cy="156" r="8" fill="#FFFFFF" stroke="#595959" stroke-width="1.2"/><path d="M322.8 152.8L329.2 159.2M329.2 152.8L322.8 159.2" stroke="#595959" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="312" y="290" width="188" height="56" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="412" y="314" font-size="13" text-anchor="middle">实体存为节点</text>
+<text x="412" y="332" font-size="13" text-anchor="middle">可确定所指项目</text>
+<circle cx="326" cy="304" r="8" fill="#FFFFFF" stroke="#595959" stroke-width="1.2"/><path d="M322.4 304.2L325.2 307L329.8 301.2" fill="none" stroke="#595959" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="512" y="142" width="188" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="612" y="165" font-size="13" text-anchor="middle">无法关联项目</text>
+<text x="612" y="183" font-size="13" text-anchor="middle">与它的进展</text>
+<circle cx="526" cy="156" r="8" fill="#FFFFFF" stroke="#595959" stroke-width="1.2"/><path d="M522.8 152.8L529.2 159.2M529.2 152.8L522.8 159.2" stroke="#595959" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="512" y="290" width="188" height="56" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="612" y="314" font-size="13" text-anchor="middle">沿关系遍历</text>
+<text x="612" y="332" font-size="13" text-anchor="middle">从项目找到进展</text>
+<circle cx="526" cy="304" r="8" fill="#FFFFFF" stroke="#595959" stroke-width="1.2"/><path d="M522.4 304.2L525.2 307L529.8 301.2" fill="none" stroke="#595959" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M406 196L406 218" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-vector-limits-a)"/>
+<path d="M206 196V207H606V196" fill="none" stroke="#8C8C8C" stroke-width="1.3"/>
+<text x="406" y="240" font-weight="600" text-anchor="middle">返回语义相似但上下文无关的文档</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 262" width="720" height="262" role="img" aria-labelledby="ch03-graph-memory-layers-t ch03-graph-memory-layers-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch03-graph-memory-layers-t">Layered reference architecture for graph memory</title>
+<desc id="ch03-graph-memory-layers-d">Write path: user conversations and events enter the episode processing layer, the knowledge extraction layer uses an LLM to extract entities and relationships, and the graph storage layer persists them. Read path: the agent sends a query to the retrieval layer, which combines graph traversal and vector similarity over the graph storage and returns relevant facts.</desc>
+<defs><marker id="ch03-graph-memory-layers-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="262" fill="#FFFFFF"/>
+<text x="10" y="24" font-size="13" font-weight="600">Write</text>
+<text x="10" y="166" font-size="13" font-weight="600">Read</text>
+<rect x="10" y="38" width="104" height="56" rx="28" fill="#FFF7E6" stroke="#FA8C16" stroke-width="1.2"/>
+<text x="62" y="62" font-weight="600" text-anchor="middle">User chats</text>
+<text x="62" y="80" font-weight="600" text-anchor="middle">and events</text>
+<rect x="150" y="34" width="154" height="64" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="227" y="53" font-weight="600" text-anchor="middle">Episode processing</text>
+<text x="227" y="71" font-size="12.5" text-anchor="middle" fill="#434343">Handles conversations</text>
+<text x="227" y="89" font-size="12.5" text-anchor="middle" fill="#434343">and events</text>
+<rect x="340" y="34" width="162" height="64" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="421" y="53" font-weight="600" text-anchor="middle">Knowledge extraction</text>
+<text x="421" y="71" font-size="12.5" text-anchor="middle" fill="#434343">LLM extracts entities</text>
+<text x="421" y="89" font-size="12.5" text-anchor="middle" fill="#434343">and relationships</text>
+<rect x="340" y="178" width="162" height="66" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="421" y="198" font-weight="600" text-anchor="middle">Retrieval</text>
+<text x="421" y="216" font-size="12.5" text-anchor="middle" fill="#434343">Graph traversal and</text>
+<text x="421" y="234" font-size="12.5" text-anchor="middle" fill="#434343">vector similarity</text>
+<rect x="10" y="186" width="104" height="50" rx="6" fill="#E6F7FF" stroke="#1890FF" stroke-width="1.2"/>
+<text x="62" y="216" font-weight="600" text-anchor="middle">Agent</text>
+<path d="M552 42A79 8 0 0 1 710 42V236A79 8 0 0 1 552 236Z" fill="#FFFFFF" stroke="#434343" stroke-width="1.8"/>
+<path d="M552 42A79 8 0 0 0 710 42" fill="none" stroke="#434343" stroke-width="1.8"/>
+<text x="631" y="130" font-weight="600" text-anchor="middle">Graph storage</text>
+<text x="631" y="148" font-size="12.5" text-anchor="middle" fill="#434343">Persists nodes</text>
+<text x="631" y="166" font-size="12.5" text-anchor="middle" fill="#434343">and edges</text>
+<path d="M114 66L150 66" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-graph-memory-layers-a)"/>
+<path d="M304 66L340 66" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-graph-memory-layers-a)"/>
+<path d="M502 66L552 66" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-graph-memory-layers-a)"/>
+<path d="M552 211L502 211" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-graph-memory-layers-a)"/>
+<path d="M114 200L340 200" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-graph-memory-layers-a)"/>
+<rect x="203.3" y="190.5" width="45.399" height="19" fill="#FFFFFF"/>
+<text x="226" y="204.5" font-size="12.5" text-anchor="middle" fill="#434343">Query</text>
+<path d="M340 224L114 224" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-graph-memory-layers-a)"/>
+<rect x="179.816" y="214.5" width="92.368" height="19" fill="#FFFFFF"/>
+<text x="226" y="228.5" font-size="12.5" text-anchor="middle" fill="#434343">Relevant facts</text>
+</svg>

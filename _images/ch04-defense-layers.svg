@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 302" width="720" height="302" role="img" aria-labelledby="ch04-defense-layers-t ch04-defense-layers-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch04-defense-layers-t">计算机操作的三层防御</title>
+<desc id="ch04-defense-layers-d">三层由外到内。第一层环境隔离：临时沙箱、无头浏览器、网络限制、文件系统只读。第二层人工确认：敏感操作需批准、用户接管、操作预览。第三层权限最小化：最小权限、时间限制、审计日志。最内是智能体的运行过程：网页内容可能夹带指令，智能体据此提出动作并执行。</desc>
+<defs><marker id="ch04-defense-layers-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="302" fill="#FFFFFF"/>
+<rect x="10" y="10" width="700" height="282" rx="8" fill="#F2F2F2" stroke="#8C8C8C" stroke-width="1.2"/>
+<text x="26" y="40" font-weight="600">第一层：环境隔离</text>
+<text x="168" y="39.5" font-size="12.5" fill="#434343">临时沙箱、无头浏览器、网络限制、文件系统只读</text>
+<rect x="32" y="58" width="656" height="214" rx="8" fill="#F9F9F9" stroke="#8C8C8C" stroke-width="1.2"/>
+<text x="48" y="88" font-weight="600">第二层：人工确认</text>
+<text x="190" y="87.5" font-size="12.5" fill="#434343">敏感操作需批准、用户接管、操作预览</text>
+<rect x="54" y="106" width="612" height="146" rx="8" fill="#FFFFFF" stroke="#8C8C8C" stroke-width="1.2"/>
+<text x="70" y="136" font-weight="600">第三层：权限最小化</text>
+<text x="212" y="135.5" font-size="12.5" fill="#434343">最小权限、时间限制、审计日志</text>
+<rect x="76" y="166" width="150" height="58" rx="6" fill="#F0F0F0" stroke="#D9D9D9" stroke-width="1.2"/>
+<text x="151" y="191" font-weight="600" text-anchor="middle">网页内容</text>
+<text x="151" y="209" font-size="12.5" text-anchor="middle" fill="#434343">可能夹带指令</text>
+<rect x="290" y="166" width="140" height="58" rx="6" fill="#E6F7FF" stroke="#1890FF" stroke-width="1.2"/>
+<text x="360" y="191" font-weight="600" text-anchor="middle">智能体</text>
+<text x="360" y="209" font-size="12.5" text-anchor="middle" fill="#434343">可能被误导</text>
+<rect x="494" y="166" width="150" height="58" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="569" y="191" font-weight="600" text-anchor="middle">执行动作</text>
+<text x="569" y="209" font-size="12.5" text-anchor="middle" fill="#434343">后果受三层限制</text>
+<path d="M226 195L290 195" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-defense-layers-a)"/>
+<text x="256" y="186.5" font-size="12.5" text-anchor="middle" fill="#434343">读取</text>
+<path d="M430 195L494 195" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-defense-layers-a)"/>
+<text x="460" y="186.5" font-size="12.5" text-anchor="middle" fill="#434343">提出</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 266" width="720" height="266" role="img" aria-labelledby="ch10-checkpoints-t ch10-checkpoints-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#000000">
+<title id="ch10-checkpoints-t">复杂任务的检查点机制</title>
+<desc id="ch10-checkpoints-d">智能体和开发者交替推进。智能体先调研，开发者确认理解是否正确，有误则退回调研；正确后智能体制定计划，开发者审核计划，需要修改则退回；批准后智能体执行，开发者验证结果，未通过则返工，通过后继续。</desc>
+<defs><marker id="ch10-checkpoints-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="266" fill="#FFFFFF"/>
+<rect x="10" y="10" width="700" height="80" rx="8" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1"/>
+<rect x="10" y="160" width="700" height="96" rx="8" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1"/>
+<text x="20" y="55" font-weight="600">智能体</text>
+<text x="20" y="213" font-weight="600">开发者</text>
+<rect x="108" y="27" width="120" height="46" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="168" y="55" text-anchor="middle">调研</text>
+<path d="M109 172H227L243 208L227 244H109L93 208Z" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="168" y="204" font-size="13.5" text-anchor="middle">确认理解</text>
+<text x="168" y="222" font-size="12.5" text-anchor="middle" fill="#434343">需求边界与约束</text>
+<path d="M142 73L142 171" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-checkpoints-a)"/>
+<path d="M182 172L182 74" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-checkpoints-a)"/>
+<rect x="162.5" y="114.5" width="39" height="21" fill="#FFFFFF"/>
+<text x="182" y="129.5" font-size="12.5" text-anchor="middle" fill="#262626">有误</text>
+<path d="M243 208L250 208Q257 208 257 200L257 58Q257 50 265 50L297 50" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-checkpoints-a)"/>
+<rect x="237.5" y="114.5" width="39" height="21" fill="#FFFFFF"/>
+<text x="257" y="129.5" font-size="12.5" text-anchor="middle" fill="#262626">正确</text>
+<rect x="298" y="27" width="120" height="46" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="358" y="55" text-anchor="middle">制定计划</text>
+<path d="M299 172H417L433 208L417 244H299L283 208Z" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="358" y="204" font-size="13.5" text-anchor="middle">审核计划</text>
+<text x="358" y="222" font-size="12.5" text-anchor="middle" fill="#434343">涉及的文件和步骤</text>
+<path d="M332 73L332 171" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-checkpoints-a)"/>
+<path d="M372 172L372 74" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-checkpoints-a)"/>
+<rect x="352.5" y="114.5" width="39" height="21" fill="#FFFFFF"/>
+<text x="372" y="129.5" font-size="12.5" text-anchor="middle" fill="#262626">修改</text>
+<path d="M433 208L440 208Q447 208 447 200L447 58Q447 50 455 50L487 50" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-checkpoints-a)"/>
+<rect x="427.5" y="114.5" width="39" height="21" fill="#FFFFFF"/>
+<text x="447" y="129.5" font-size="12.5" text-anchor="middle" fill="#262626">批准</text>
+<rect x="488" y="27" width="120" height="46" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="548" y="55" text-anchor="middle">执行</text>
+<path d="M489 172H607L623 208L607 244H489L473 208Z" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="548" y="204" font-size="13.5" text-anchor="middle">验证结果</text>
+<text x="548" y="222" font-size="12.5" text-anchor="middle" fill="#434343">对照验收标准</text>
+<path d="M522 73L522 171" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-checkpoints-a)"/>
+<path d="M562 172L562 74" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-checkpoints-a)"/>
+<rect x="542.5" y="114.5" width="39" height="21" fill="#FFFFFF"/>
+<text x="562" y="129.5" font-size="12.5" text-anchor="middle" fill="#262626">返工</text>
+<path d="M623 208L630 208Q637 208 637 200L637 58Q637 50 644 50L651 50" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-checkpoints-a)"/>
+<rect x="617.5" y="114.5" width="39" height="21" fill="#FFFFFF"/>
+<text x="637" y="129.5" font-size="12.5" text-anchor="middle" fill="#262626">通过</text>
+<rect x="652" y="30" width="50" height="40" rx="20" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="677" y="55" text-anchor="middle">继续</text>
+</svg>

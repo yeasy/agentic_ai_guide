@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 312" width="720" height="312" role="img" aria-labelledby="ch01-core-components-t ch01-core-components-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch01-core-components-t">智能体的四个核心组件与可信计算基</title>
+<desc id="ch01-core-components-d">用户指令和目标系统的状态反馈进入感知，感知交给大脑，大脑读写记忆并决定行动。行动须先经过模型之外的策略网关与沙箱，拦截非法调用并脱敏，验证后才到达目标系统。</desc>
+<defs><marker id="ch01-core-components-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="312" fill="#FFFFFF"/>
+<rect x="108" y="10" width="372" height="248" rx="8" fill="#F5FBFF" stroke="#1890FF" stroke-width="1.2"/>
+<text x="122" y="36" font-weight="600">智能体</text>
+<rect x="4" y="62" width="84" height="52" rx="26" fill="#FFF7E6" stroke="#FA8C16" stroke-width="1.2"/>
+<text x="46" y="93" font-size="13" font-weight="600" text-anchor="middle">用户指令</text>
+<rect x="120" y="52" width="100" height="72" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="170" y="75" font-weight="600" text-anchor="middle">感知</text>
+<text x="170" y="93" font-size="12.5" text-anchor="middle" fill="#434343">文本、多模态</text>
+<text x="170" y="111" font-size="12.5" text-anchor="middle" fill="#434343">环境状态</text>
+<rect x="244" y="52" width="100" height="72" rx="6" fill="#E6F7FF" stroke="#1890FF" stroke-width="1.2"/>
+<text x="294" y="75" font-weight="600" text-anchor="middle">大脑</text>
+<text x="294" y="93" font-size="12.5" text-anchor="middle" fill="#434343">拆解、规划</text>
+<text x="294" y="111" font-size="12.5" text-anchor="middle" fill="#434343">反思</text>
+<rect x="368" y="52" width="100" height="72" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="418" y="84" font-weight="600" text-anchor="middle">行动</text>
+<text x="418" y="102" font-size="12.5" text-anchor="middle" fill="#434343">工具与输出</text>
+<path d="M88 88L120 88" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-core-components-a)"/>
+<path d="M220 88L244 88" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-core-components-a)"/>
+<path d="M344 88L368 88" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-core-components-a)"/>
+<rect x="204" y="186" width="180" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="294" y="209" font-weight="600" text-anchor="middle">记忆</text>
+<text x="294" y="227" font-size="12.5" text-anchor="middle" fill="#434343">短期与长期</text>
+<path d="M294 124L294 186" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-core-components-a)" marker-start="url(#ch01-core-components-a)"/>
+<text x="304" y="159.5" font-size="12.5" fill="#434343">读写</text>
+<rect x="536" y="10" width="174" height="130" rx="8" fill="#FAFAFA" stroke="#E3E3E3" stroke-width="1"/>
+<text x="623" y="34" font-size="13" font-weight="600" text-anchor="middle">可信计算基 (TCB)</text>
+<rect x="546" y="48" width="154" height="80" rx="6" fill="#FFFFFF" stroke="#434343" stroke-width="1.8"/>
+<text x="623" y="75" font-weight="600" text-anchor="middle">策略网关与沙箱</text>
+<text x="623" y="93" font-size="12.5" text-anchor="middle" fill="#434343">拦截非法调用</text>
+<text x="623" y="111" font-size="12.5" text-anchor="middle" fill="#434343">脱敏</text>
+<path d="M468 88L546 88" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-core-components-a)"/>
+<text x="508" y="80.5" font-size="12.5" text-anchor="middle" fill="#434343">待执行</text>
+<rect x="556" y="200" width="134" height="44" rx="22" fill="#F0F0F0" stroke="#D9D9D9" stroke-width="1.2"/>
+<text x="623" y="227" font-weight="600" text-anchor="middle">目标系统</text>
+<path d="M623 128L623 200" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-core-components-a)"/>
+<rect x="599.25" y="160.5" width="47.5" height="19" fill="#FFFFFF"/>
+<text x="623" y="174.5" font-size="12.5" text-anchor="middle" fill="#434343">已验证</text>
+<path d="M623 244L623 278Q623 286 615 286L168 286Q160 286 160 278L160 124" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-core-components-a)"/>
+<rect x="390" y="276.5" width="60" height="19" fill="#FFFFFF"/>
+<text x="420" y="290.5" font-size="12.5" text-anchor="middle" fill="#434343">状态反馈</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 296" width="720" height="296" role="img" aria-labelledby="ch02-prompt-layers-t ch02-prompt-layers-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch02-prompt-layers-t">提示词的四层结构与组装顺序</title>
+<desc id="ch02-prompt-layers-d">四层按从前到后组装。基础层放身份定义和核心规范，角色层放特定任务的专业角色，上下文层放运行时状态，任务层放当前具体目标。稳定的放前面，易变的放后面。以上下文层改变为例，前面的基础层和角色层不变，缓存可以复用，从上下文层开始的缓存不能复用。</desc>
+<defs><marker id="ch02-prompt-layers-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="296" fill="#FFFFFF"/>
+<text x="42" y="48" font-weight="600" text-anchor="middle">前</text>
+<text x="42" y="66" font-size="12.5" text-anchor="middle" fill="#434343">稳定</text>
+<path d="M42 76L42 242" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch02-prompt-layers-a)"/>
+<text x="42" y="262" font-weight="600" text-anchor="middle">后</text>
+<text x="42" y="280" font-size="12.5" text-anchor="middle" fill="#434343">易变</text>
+<text x="500" y="21" font-size="12.5" fill="#434343">例如上下文层改变时</text>
+<rect x="90" y="32" width="384" height="56" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="108" y="65" font-weight="600">基础层</text>
+<text x="182" y="64.5" font-size="12.5" fill="#434343">身份定义、核心规范</text>
+<rect x="90" y="96" width="384" height="56" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="108" y="129" font-weight="600">角色层</text>
+<text x="182" y="128.5" font-size="12.5" fill="#434343">特定任务的专业角色</text>
+<rect x="90" y="160" width="384" height="56" rx="6" fill="#FFFFFF" stroke="#434343" stroke-width="1.8"/>
+<text x="108" y="193" font-weight="600">上下文层</text>
+<text x="182" y="192.5" font-size="12.5" fill="#434343">运行时状态，如当前项目、用户级别</text>
+<rect x="90" y="224" width="384" height="56" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="108" y="257" font-weight="600">任务层</text>
+<text x="182" y="256.5" font-size="12.5" fill="#434343">当前具体目标</text>
+<path d="M482 34H490V150H482" fill="none" stroke="#8C8C8C" stroke-width="1.3"/>
+<text x="500" y="88" font-size="13.5" font-weight="600">前面的内容不变</text>
+<text x="500" y="107" font-size="12.5" fill="#434343">缓存可以复用</text>
+<path d="M482 162H490V278H482" fill="none" stroke="#8C8C8C" stroke-width="1.3"/>
+<text x="500" y="216" font-size="13.5" font-weight="600">从这一层开始</text>
+<text x="500" y="235" font-size="12.5" fill="#434343">缓存不能复用</text>
+</svg>

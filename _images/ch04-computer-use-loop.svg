@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 316" width="720" height="316" role="img" aria-labelledby="ch04-computer-use-loop-t ch04-computer-use-loop-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch04-computer-use-loop-t">计算机操作循环</title>
+<desc id="ch04-computer-use-loop-d">先截取屏幕，由模型判断任务是否完成。已完成则返回结果。未完成时检查是否达到步数上限，达到则停止并返回原因；没有达到则由模型识别界面元素，给出下一步操作，经执行前检查后执行移动、点击、输入或滚动，然后重新截屏。</desc>
+<defs><marker id="ch04-computer-use-loop-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="316" fill="#FFFFFF"/>
+<rect x="10" y="98" width="118" height="56" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="69" y="131" font-weight="600" text-anchor="middle">截取屏幕</text>
+<path d="M212 94H326L342 126L326 158H212L196 126Z" fill="#E6F7FF" stroke="#1890FF" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="269" y="131" font-weight="600" text-anchor="middle">任务完成？</text>
+<path d="M436 94H550L566 126L550 158H436L420 126Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-linejoin="round"/>
+<text x="493" y="122" font-weight="600" text-anchor="middle">达到</text>
+<text x="493" y="140" font-weight="600" text-anchor="middle">步数上限？</text>
+<rect x="199" y="10" width="140" height="40" rx="20" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="269" y="35" font-weight="600" text-anchor="middle">返回结果</text>
+<rect x="413" y="10" width="160" height="40" rx="20" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="493" y="35" font-weight="600" text-anchor="middle">停止，返回原因</text>
+<path d="M128 126L196 126" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-computer-use-loop-a)"/>
+<path d="M342 126L420 126" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-computer-use-loop-a)"/>
+<rect x="367.75" y="116.5" width="22.5" height="19" fill="#FFFFFF"/>
+<text x="379" y="130.5" font-size="12.5" text-anchor="middle" fill="#434343">否</text>
+<path d="M269 94L269 50" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-computer-use-loop-a)"/>
+<rect x="257.75" y="64.5" width="22.5" height="19" fill="#FFFFFF"/>
+<text x="269" y="78.5" font-size="12.5" text-anchor="middle" fill="#434343">是</text>
+<path d="M493 94L493 50" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-computer-use-loop-a)"/>
+<rect x="481.75" y="64.5" width="22.5" height="19" fill="#FFFFFF"/>
+<text x="493" y="78.5" font-size="12.5" text-anchor="middle" fill="#434343">是</text>
+<rect x="546" y="210" width="164" height="64" rx="6" fill="#E6F7FF" stroke="#1890FF" stroke-width="1.2"/>
+<text x="628" y="238" font-weight="600" text-anchor="middle">识别界面元素</text>
+<text x="628" y="256" font-size="12.5" text-anchor="middle" fill="#434343">给出下一步操作</text>
+<path d="M566 126L620 126Q628 126 628 134L628 210" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-computer-use-loop-a)"/>
+<rect x="616.75" y="156.5" width="22.5" height="19" fill="#FFFFFF"/>
+<text x="628" y="170.5" font-size="12.5" text-anchor="middle" fill="#434343">否</text>
+<rect x="176" y="198" width="310" height="88" rx="8" fill="#FBFFF7" stroke="#52C41A" stroke-width="1"/>
+<text x="331" y="222" font-weight="600" text-anchor="middle">执行操作</text>
+<rect x="188" y="234" width="67" height="38" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="221.5" y="258" font-size="13" text-anchor="middle">移动</text>
+<rect x="261" y="234" width="67" height="38" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="294.5" y="258" font-size="13" text-anchor="middle">点击</text>
+<rect x="334" y="234" width="67" height="38" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="367.5" y="258" font-size="13" text-anchor="middle">输入</text>
+<rect x="407" y="234" width="67" height="38" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="440.5" y="258" font-size="13" text-anchor="middle">滚动</text>
+<path d="M546 242L486 242" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-computer-use-loop-a)"/>
+<path d="M520 231C524 234 527 234.5 529 234.5V241C529 247 525 251 520 253C515 251 511 247 511 241V234.5C513 234.5 516 234 520 231Z" fill="#FFFFFF" stroke="#434343" stroke-width="1.4" stroke-linejoin="round"/><path d="M516.2 242L519 245L524 239" fill="none" stroke="#434343" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M176 242L77 242Q69 242 69 234L69 154" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-computer-use-loop-a)"/>
+<rect x="39" y="188.5" width="60" height="19" fill="#FFFFFF"/>
+<text x="69" y="202.5" font-size="12.5" text-anchor="middle" fill="#434343">重新截屏</text>
+<path d="M521 291C525 294 528 294.5 530 294.5V301C530 307 526 311 521 313C516 311 512 307 512 301V294.5C514 294.5 517 294 521 291Z" fill="#FFFFFF" stroke="#434343" stroke-width="1.4" stroke-linejoin="round"/><path d="M517.2 302L520 305L525 299" fill="none" stroke="#434343" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="538" y="306.5" font-size="12" fill="#434343">执行前检查动作</text>
+</svg>

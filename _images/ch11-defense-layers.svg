@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 472" width="720" height="472" role="img" aria-labelledby="ch11-defense-layers-t ch11-defense-layers-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#000000">
+<title id="ch11-defense-layers-t">智能体安全的分层防御架构</title>
+<desc id="ch11-defense-layers-d">用户输入、外部文档和工具返回自上而下经过各层防线。L1 输入验证：规则、分类器、结构化解析。L2 模型鲁棒性：指令层级训练、对抗训练。L3 应用护栏：策略引擎、输出校验、审批触发，高风险操作由人工审批，记忆和知识库要分区并审查写入。L4 执行隔离，是核心防线：最小权限、沙箱、密钥代理，敏感凭证只能经代理访问。L4 之后是受控的工具执行，同时由 L5 审计闭环记录：trace_id、告警、红队回放。越靠上越偏重识别恶意输入，越靠下越偏重限制真实世界的损害。</desc>
+<defs><marker id="ch11-defense-layers-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="472" fill="#FFFFFF"/>
+<rect x="100" y="10" width="370" height="38" rx="19" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="285" y="34" font-size="13.5" text-anchor="middle">用户输入、外部文档、工具返回</text>
+<path d="M285 48L285 69" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch11-defense-layers-a)"/>
+<rect x="100" y="70" width="370" height="54" rx="6" fill="#f0f0f0" stroke="#d9d9d9" stroke-width="1.2"/>
+<text x="285" y="92.5" font-weight="600" text-anchor="middle">L1 输入验证</text>
+<text x="285" y="111.5" font-size="12.5" text-anchor="middle" fill="#434343">规则、分类器、结构化解析</text>
+<path d="M285 124L285 149" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch11-defense-layers-a)"/>
+<rect x="100" y="150" width="370" height="54" rx="6" fill="#f0f0f0" stroke="#d9d9d9" stroke-width="1.2"/>
+<text x="285" y="172.5" font-weight="600" text-anchor="middle">L2 模型鲁棒性</text>
+<text x="285" y="191.5" font-size="12.5" text-anchor="middle" fill="#434343">指令层级训练、对抗训练</text>
+<path d="M285 204L285 229" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch11-defense-layers-a)"/>
+<rect x="100" y="230" width="370" height="54" rx="6" fill="#f0f0f0" stroke="#d9d9d9" stroke-width="1.2"/>
+<text x="285" y="252.5" font-weight="600" text-anchor="middle">L3 应用护栏</text>
+<text x="285" y="271.5" font-size="12.5" text-anchor="middle" fill="#434343">策略引擎、输出校验、审批触发</text>
+<path d="M285 284L285 309" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch11-defense-layers-a)"/>
+<rect x="100" y="310" width="370" height="54" rx="6" fill="#f0f0f0" stroke="#434343" stroke-width="1.8"/>
+<text x="285" y="332.5" font-weight="600" text-anchor="middle">L4 执行隔离（核心防线）</text>
+<text x="285" y="351.5" font-size="12.5" text-anchor="middle" fill="#434343">最小权限、沙箱、密钥代理</text>
+<path d="M188.5 364L188.5 389" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch11-defense-layers-a)"/>
+<path d="M381.5 364L381.5 389" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch11-defense-layers-a)"/>
+<rect x="100" y="390" width="177" height="72" rx="6" fill="#f6ffed" stroke="#52c41a" stroke-width="1.2"/>
+<text x="188.5" y="421.5" font-weight="600" text-anchor="middle">工具执行</text>
+<text x="188.5" y="440.5" font-size="12.5" text-anchor="middle" fill="#434343">受控的动作</text>
+<rect x="293" y="390" width="177" height="72" rx="6" fill="#f0f0f0" stroke="#d9d9d9" stroke-width="1.2"/>
+<text x="381.5" y="413" font-weight="600" text-anchor="middle">L5 审计闭环</text>
+<text x="381.5" y="431" font-size="12.5" text-anchor="middle" fill="#434343">trace_id、告警</text>
+<text x="381.5" y="449" font-size="12.5" text-anchor="middle" fill="#434343">红队回放</text>
+<rect x="540" y="140" width="170" height="50" rx="6" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="625" y="160.5" text-anchor="middle">人工审批</text>
+<text x="625" y="179.5" font-size="12.5" text-anchor="middle" fill="#434343">批准高风险操作</text>
+<path d="M540 242A85 9 0 0 1 710 242V286A85 9 0 0 1 540 286Z" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<path d="M540 242A85 9 0 0 0 710 242" fill="none" stroke="#BFBFBF" stroke-width="1"/>
+<text x="625" y="265.5" text-anchor="middle">记忆、知识库</text>
+<text x="625" y="284.5" font-size="12.5" text-anchor="middle" fill="#434343">分区，审查写入</text>
+<path d="M540 315A85 9 0 0 1 710 315V359A85 9 0 0 1 540 359Z" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<path d="M540 315A85 9 0 0 0 710 315" fill="none" stroke="#BFBFBF" stroke-width="1"/>
+<text x="625" y="338.5" text-anchor="middle">敏感凭证</text>
+<text x="625" y="357.5" font-size="12.5" text-anchor="middle" fill="#434343">只能经代理访问</text>
+<path d="M540 165L516 165Q508 165 508 173L508 235Q508 243 500 243L471 243" fill="none" stroke="#8C8C8C" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ch11-defense-layers-a)"/>
+<path d="M540 267L471 267" fill="none" stroke="#8C8C8C" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ch11-defense-layers-a)"/>
+<path d="M540 337L471 337" fill="none" stroke="#8C8C8C" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ch11-defense-layers-a)"/>
+<text x="44" y="86" font-size="12.5" text-anchor="middle" fill="#262626">识别</text>
+<text x="44" y="103" font-size="12.5" text-anchor="middle" fill="#262626">恶意输入</text>
+<text x="44" y="424" font-size="12.5" text-anchor="middle" fill="#262626">限制真实</text>
+<text x="44" y="441" font-size="12.5" text-anchor="middle" fill="#262626">世界损害</text>
+<path d="M44 120L44 404" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch11-defense-layers-a)"/>
+</svg>

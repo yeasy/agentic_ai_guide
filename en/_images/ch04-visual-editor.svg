@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 322" width="720" height="322" role="img" aria-labelledby="ch04-visual-editor-t ch04-visual-editor-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch04-visual-editor-t">How a visual editor works</title>
+<desc id="ch04-visual-editor-d">The user selects a button in the visual preview and asks for a change. The agent receives the selected element and the request, finds the Button.tsx component in the source code, and edits it. The preview refreshes from the code, and the user checks the result in the preview.</desc>
+<defs><marker id="ch04-visual-editor-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="322" fill="#FFFFFF"/>
+<rect x="10" y="136" width="84" height="50" rx="25" fill="#FFF7E6" stroke="#FA8C16" stroke-width="1.2"/>
+<text x="52" y="166" font-weight="600" text-anchor="middle">User</text>
+<rect x="230" y="30" width="236" height="262" rx="8" fill="#FAFAFA" stroke="#E3E3E3" stroke-width="1"/>
+<text x="246" y="56" font-weight="600">Visual preview</text>
+<text x="246" y="75" font-size="12.5" fill="#434343">Rendered page</text>
+<rect x="246" y="90" width="204" height="186" rx="6" fill="#FFFFFF" stroke="#A8A8A8"/><path d="M246 108H450" stroke="#D9D9D9"/><circle cx="257" cy="99" r="2.6" fill="#BFBFBF"/><circle cx="267" cy="99" r="2.6" fill="#BFBFBF"/><circle cx="277" cy="99" r="2.6" fill="#BFBFBF"/>
+<rect x="260" y="120" width="176" height="7" rx="3" fill="#E8E8E8"/><rect x="260" y="133" width="109.12" height="7" rx="3" fill="#E8E8E8"/>
+<rect x="260" y="240" width="106" height="24" rx="4" fill="#FFFFFF" stroke="#C6C6C6"/><rect x="374" y="240" width="62" height="24" rx="4" fill="#E8E8E8" stroke="#8C8C8C"/>
+<text x="405" y="256.5" font-size="12" text-anchor="middle">Button</text>
+<rect x="369" y="235" width="72" height="34" rx="4" fill="none" stroke="#434343" stroke-width="1.6" stroke-dasharray="4 3"/><path d="M426 255l0 17l4.2 -3.8l3 6.4l3 -1.4l-3 -6.2l5.6 -.6z" fill="#FFFFFF" stroke="#161616" stroke-width="1.2" stroke-linejoin="round"/><rect x="260" y="146" width="176" height="78" rx="4" fill="#F5F5F5"/>
+<rect x="596" y="40" width="114" height="54" rx="6" fill="#E6F7FF" stroke="#1890FF" stroke-width="1.2"/>
+<text x="653" y="72" font-weight="600" text-anchor="middle">Agent</text>
+<rect x="560" y="186" width="150" height="106" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="574" y="208" font-size="13" font-weight="600">Source code</text>
+<text x="574" y="228" font-size="12.5" font-family="SFMono-Regular, Menlo, Consolas, PingFang SC, monospace">Button.tsx</text>
+<rect x="574" y="240" width="70" height="6" rx="3" fill="#E3E3E3"/>
+<rect x="586" y="251" width="92" height="6" rx="3" fill="#8C8C8C"/>
+<rect x="586" y="262" width="60" height="6" rx="3" fill="#E3E3E3"/>
+<rect x="574" y="273" width="40" height="6" rx="3" fill="#E3E3E3"/>
+<path d="M52 136L52 70Q52 62 60 62L230 62" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-visual-editor-a)"/>
+<circle cx="80" cy="62" r="9.5" fill="#FFFFFF" stroke="#8C8C8C"/>
+<text x="80" y="66.3" font-size="12" font-weight="600" text-anchor="middle">1</text>
+<text x="154" y="50.5" font-size="12.5" text-anchor="middle" fill="#434343">Select and ask</text>
+<path d="M466 67L596 67" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-visual-editor-a)"/>
+<circle cx="488" cy="67" r="9.5" fill="#FFFFFF" stroke="#8C8C8C"/>
+<text x="488" y="71.3" font-size="12" font-weight="600" text-anchor="middle">2</text>
+<text x="531" y="34" font-size="12.5" text-anchor="middle" fill="#434343">Element</text>
+<text x="531" y="51" font-size="12.5" text-anchor="middle" fill="#434343">and request</text>
+<path d="M653 94L653 186" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-visual-editor-a)"/>
+<circle cx="653" cy="118" r="9.5" fill="#FFFFFF" stroke="#8C8C8C"/>
+<text x="653" y="122.3" font-size="12" font-weight="600" text-anchor="middle">3</text>
+<text x="638" y="138" font-size="12.5" text-anchor="end" fill="#434343">Find component</text>
+<text x="638" y="155" font-size="12.5" text-anchor="end" fill="#434343">and edit code</text>
+<path d="M560 250L466 250" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-visual-editor-a)"/>
+<circle cx="538" cy="250" r="9.5" fill="#FFFFFF" stroke="#8C8C8C"/>
+<text x="538" y="254.3" font-size="12" font-weight="600" text-anchor="middle">4</text>
+<text x="513" y="230.5" font-size="12.5" text-anchor="middle" fill="#434343">Refresh</text>
+<path d="M230 260L60 260Q52 260 52 252L52 186" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch04-visual-editor-a)"/>
+<circle cx="80" cy="260" r="9.5" fill="#FFFFFF" stroke="#8C8C8C"/>
+<text x="80" y="264.3" font-size="12" font-weight="600" text-anchor="middle">5</text>
+<text x="154" y="248.5" font-size="12.5" text-anchor="middle" fill="#434343">Check the result</text>
+</svg>

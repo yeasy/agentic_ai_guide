@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270" width="720" height="270" role="img" aria-labelledby="ch11-liability-chain-t ch11-liability-chain-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#000000">
+<title id="ch11-liability-chain-t">Chain of responsibility in an agent system</title>
+<desc id="ch11-liability-chain-d">The model provider supplies the model to the developer, the developer delivers the system to the deployer, and the deployer offers the service to the user. Each of the four may bear liability for harm caused by the agent action. The possible sources are risks inherent in the model, design defects, inadequate safeguards, and misuse.</desc>
+<defs><marker id="ch11-liability-chain-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="270" fill="#FFFFFF"/>
+<rect x="10" y="14" width="124" height="46" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="72" y="42" font-weight="600" text-anchor="middle">Model provider</text>
+<path d="M134 37L201 37" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch11-liability-chain-a)"/>
+<text x="165" y="29" font-size="12.5" text-anchor="middle" fill="#262626">model</text>
+<path d="M72 60L72 139" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch11-liability-chain-a)"/>
+<rect x="3.75" y="88.5" width="136.5" height="21" fill="#FFFFFF"/>
+<text x="72" y="103.5" font-size="12.5" text-anchor="middle" fill="#262626">Inherent model risks</text>
+<rect x="202" y="14" width="124" height="46" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="264" y="42" font-weight="600" text-anchor="middle">Developer</text>
+<path d="M326 37L393 37" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch11-liability-chain-a)"/>
+<text x="357" y="29" font-size="12.5" text-anchor="middle" fill="#262626">system</text>
+<path d="M264 60L264 139" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch11-liability-chain-a)"/>
+<rect x="214.125" y="88.5" width="99.75" height="21" fill="#FFFFFF"/>
+<text x="264" y="103.5" font-size="12.5" text-anchor="middle" fill="#262626">Design defects</text>
+<rect x="394" y="14" width="124" height="46" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="456" y="42" font-weight="600" text-anchor="middle">Deployer</text>
+<path d="M518 37L585 37" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch11-liability-chain-a)"/>
+<text x="549" y="29" font-size="12.5" text-anchor="middle" fill="#262626">service</text>
+<path d="M456 60L456 139" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch11-liability-chain-a)"/>
+<rect x="384.688" y="88.5" width="142.625" height="21" fill="#FFFFFF"/>
+<text x="456" y="103.5" font-size="12.5" text-anchor="middle" fill="#262626">Inadequate safeguards</text>
+<rect x="586" y="14" width="124" height="46" rx="6" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="648" y="42" font-weight="600" text-anchor="middle">User</text>
+<path d="M648 60L648 139" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch11-liability-chain-a)"/>
+<rect x="622.625" y="88.5" width="50.75" height="21" fill="#FFFFFF"/>
+<text x="648" y="103.5" font-size="12.5" text-anchor="middle" fill="#262626">Misuse</text>
+<rect x="10" y="140" width="700" height="44" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="360" y="167" font-weight="600" text-anchor="middle">Agent action</text>
+<path d="M360 184L360 213" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch11-liability-chain-a)"/>
+<rect x="290" y="214" width="140" height="42" rx="21" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="360" y="240" font-weight="600" text-anchor="middle">Resulting harm</text>
+</svg>

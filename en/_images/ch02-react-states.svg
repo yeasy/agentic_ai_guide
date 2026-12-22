@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 276" width="720" height="276" role="img" aria-labelledby="ch02-react-states-t ch02-react-states-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch02-react-states-t">The ReAct runtime state machine</title>
+<desc id="ch02-react-states-d">The run starts at Thought. After selecting a tool it moves to Action, and after execution returns a result it moves to Observation. New evidence leads back to Thought. An error, noise, or repetition leads to Recover, which adjusts the strategy and returns to Thought. From Thought, the run finishes when the goal is achieved and stops when it is out of steps or budget.</desc>
+<defs><marker id="ch02-react-states-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="276" fill="#FFFFFF"/>
+<rect x="300" y="48" width="124" height="58" rx="6" fill="#E6F7FF" stroke="#1890FF" stroke-width="1.2"/>
+<text x="362" y="82" font-weight="600" text-anchor="middle">Thought</text>
+<rect x="576" y="48" width="124" height="58" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="638" y="82" font-weight="600" text-anchor="middle">Action</text>
+<rect x="576" y="206" width="124" height="58" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="638" y="240" font-weight="600" text-anchor="middle">Observation</text>
+<rect x="300" y="206" width="124" height="58" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="362" y="240" font-weight="600" text-anchor="middle">Recover</text>
+<circle cx="362" cy="13" r="6" fill="#434343"/>
+<path d="M362 19L362 48" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch02-react-states-a)"/>
+<path d="M424 77L576 77" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch02-react-states-a)"/>
+<rect x="457.231" y="67.5" width="81.539" height="19" fill="#FFFFFF"/>
+<text x="498" y="81.5" font-size="12.5" text-anchor="middle" fill="#434343">Select a tool</text>
+<path d="M660 106L660 206" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch02-react-states-a)"/>
+<rect x="606.952" y="144.5" width="106.096" height="19" fill="#FFFFFF"/>
+<text x="660" y="158.5" font-size="12.5" text-anchor="middle" fill="#434343">Return the result</text>
+<path d="M604 206L604 164Q604 156 596 156L400 156Q392 156 392 148L392 106" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch02-react-states-a)"/>
+<rect x="452.18" y="146.5" width="91.64" height="19" fill="#FFFFFF"/>
+<text x="498" y="160.5" font-size="12.5" text-anchor="middle" fill="#434343">New evidence</text>
+<path d="M576 235L424 235" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch02-react-states-a)"/>
+<rect x="461.601" y="217" width="80.798" height="36" fill="#FFFFFF"/>
+<text x="502" y="231" font-size="12.5" text-anchor="middle" fill="#434343">Error, noise,</text>
+<text x="502" y="248" font-size="12.5" text-anchor="middle" fill="#434343">or repetition</text>
+<path d="M332 206L332 106" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch02-react-states-a)"/>
+<rect x="284.009" y="146.5" width="95.982" height="19" fill="#FFFFFF"/>
+<text x="332" y="160.5" font-size="12.5" text-anchor="middle" fill="#434343">Adjust strategy</text>
+<rect x="10" y="16" width="106" height="42" rx="21" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="63" y="42" font-weight="600" text-anchor="middle">Finish</text>
+<rect x="10" y="98" width="106" height="42" rx="21" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="63" y="124" font-weight="600" text-anchor="middle">Stopped</text>
+<path d="M300 64L284 64Q276 64 276 56L276 45Q276 37 268 37L116 37" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch02-react-states-a)"/>
+<rect x="151.452" y="27.5" width="93.096" height="19" fill="#FFFFFF"/>
+<text x="198" y="41.5" font-size="12.5" text-anchor="middle" fill="#434343">Goal achieved</text>
+<path d="M300 90L284 90Q276 90 276 98L276 111Q276 119 268 119L116 119" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch02-react-states-a)"/>
+<rect x="128.683" y="109.5" width="138.635" height="19" fill="#FFFFFF"/>
+<text x="198" y="123.5" font-size="12.5" text-anchor="middle" fill="#434343">Out of steps or budget</text>
+</svg>

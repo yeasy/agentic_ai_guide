@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 226" width="720" height="226" role="img" aria-labelledby="ch03-hybrid-retrieval-t ch03-hybrid-retrieval-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch03-hybrid-retrieval-t">Hybrid retrieval combining graph memory and RAG</title>
+<desc id="ch03-hybrid-retrieval-d">The user query goes to three retrieval paths at once. Graph memory applies relational and temporal constraints and supports multihop reasoning, vector RAG retrieves by meaning, and full-text search matches keywords. The results are merged and reranked to form the final context.</desc>
+<defs><marker id="ch03-hybrid-retrieval-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="226" fill="#FFFFFF"/>
+<rect x="10" y="89" width="108" height="48" rx="24" fill="#FFF7E6" stroke="#FA8C16" stroke-width="1.2"/>
+<text x="64" y="118" font-weight="600" text-anchor="middle">User query</text>
+<rect x="458" y="85" width="122" height="56" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="519" y="109" font-weight="600" text-anchor="middle">Merge results</text>
+<text x="519" y="127" font-size="12.5" text-anchor="middle" fill="#434343">Rerank</text>
+<rect x="616" y="85" width="94" height="56" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="663" y="109" font-weight="600" text-anchor="middle">Final</text>
+<text x="663" y="127" font-weight="600" text-anchor="middle">context</text>
+<rect x="180" y="12" width="214" height="58" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="287" y="37" font-weight="600" text-anchor="middle">Graph memory</text>
+<text x="287" y="55" font-size="12.5" text-anchor="middle" fill="#434343">Relationships, time, multihop</text>
+<path d="M118 113L141 113Q149 113 149 105L149 49Q149 41 157 41L180 41" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-hybrid-retrieval-a)"/>
+<path d="M394 41L418 41Q426 41 426 49L426 105Q426 113 434 113L458 113" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-hybrid-retrieval-a)"/>
+<rect x="180" y="84" width="214" height="58" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="287" y="109" font-weight="600" text-anchor="middle">Vector RAG</text>
+<text x="287" y="127" font-size="12.5" text-anchor="middle" fill="#434343">Semantic retrieval</text>
+<path d="M118 113L180 113" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-hybrid-retrieval-a)"/>
+<path d="M394 113L458 113" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-hybrid-retrieval-a)"/>
+<rect x="180" y="156" width="214" height="58" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="287" y="181" font-weight="600" text-anchor="middle">Full-text search</text>
+<text x="287" y="199" font-size="12.5" text-anchor="middle" fill="#434343">Keyword matching</text>
+<path d="M118 113L141 113Q149 113 149 121L149 177Q149 185 157 185L180 185" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-hybrid-retrieval-a)"/>
+<path d="M394 185L418 185Q426 185 426 177L426 121Q426 113 434 113L458 113" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-hybrid-retrieval-a)"/>
+<path d="M580 113L616 113" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch03-hybrid-retrieval-a)"/>
+</svg>

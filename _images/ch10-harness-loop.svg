@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 268" width="720" height="268" role="img" aria-labelledby="ch10-harness-loop-t ch10-harness-loop-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#000000">
+<title id="ch10-harness-loop-t">Harness 中的反馈闭环</title>
+<desc id="ch10-harness-loop-d">开发者搭建 Harness。Harness 内，智能体编写和修改代码，代码交给验证器运行测试、Lint 和策略检查。未通过时，验证器返回文件、行号、预期值和实际值，智能体据此修改。通过后提交审查。智能体和验证器都建立在稳定的测试环境之上，包括测试用例、Mock 和测试容器。</desc>
+<defs><marker id="ch10-harness-loop-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="268" fill="#FFFFFF"/>
+<rect x="138" y="10" width="460" height="248" rx="8" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1"/>
+<text x="368" y="34" font-weight="600" text-anchor="middle">Harness（智能体运行壳）</text>
+<rect x="10" y="72" width="100" height="56" rx="6" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="60" y="95.5" text-anchor="middle">开发者</text>
+<text x="60" y="114.5" font-size="12.5" text-anchor="middle" fill="#434343">搭建 Harness</text>
+<path d="M110 100L137 100" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-harness-loop-a)"/>
+<rect x="154" y="72" width="164" height="56" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="236" y="95.5" text-anchor="middle">智能体</text>
+<text x="236" y="114.5" font-size="12.5" text-anchor="middle" fill="#434343">编写、修改代码</text>
+<rect x="418" y="72" width="164" height="56" rx="6" fill="#f0f0f0" stroke="#d9d9d9" stroke-width="1.2"/>
+<text x="500" y="95.5" text-anchor="middle">1. 可运行的测试</text>
+<text x="500" y="114.5" font-size="12.5" text-anchor="middle" fill="#434343">连同 Lint 和策略检查</text>
+<path d="M318 100L417 100" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-harness-loop-a)"/>
+<text x="366" y="92" font-size="12.5" text-anchor="middle" fill="#262626">代码</text>
+<path d="M500 128L500 160Q500 168 492 168L244 168Q236 168 236 160L236 129" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-harness-loop-a)"/>
+<rect x="270" y="144" width="196" height="48" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="368" y="164" font-size="13.5" text-anchor="middle">2. 清楚的错误反馈</text>
+<text x="368" y="182" font-size="12.5" text-anchor="middle" fill="#434343">文件、行号、预期值、实际值</text>
+<rect x="154" y="208" width="428" height="36" rx="6" fill="#f0f0f0" stroke="#d9d9d9" stroke-width="1.2"/>
+<text x="368" y="231" font-size="13" text-anchor="middle">3. 稳定的依赖：用 Mock 或测试容器替代外部服务</text>
+<path d="M582 100L629 100" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-harness-loop-a)"/>
+<text x="612" y="92" font-size="12.5" text-anchor="middle" fill="#262626">通过</text>
+<rect x="630" y="72" width="80" height="56" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="670" y="105" font-size="13.5" text-anchor="middle">提交审查</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 214" width="720" height="214" role="img" aria-labelledby="ch09-pattern-router-t ch09-pattern-router-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#000000">
+<title id="ch09-pattern-router-t">路由分发模式</title>
+<desc id="ch09-pattern-router-d">路由器先对输入分类，再从客服流程、销售流程、高级智能体中选择一条处理，得到输出。每次只走一条。</desc>
+<defs><marker id="ch09-pattern-router-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.8L10 5L0 9.2z" fill="#8c8c8c"/></marker></defs>
+<rect width="720" height="214" fill="#ffffff"/>
+<rect x="10" y="73" width="76" height="38" rx="19" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="48" y="97" text-anchor="middle">输入</text>
+<rect x="634" y="73" width="76" height="38" rx="19" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="672" y="97" text-anchor="middle">输出</text>
+<path d="M10 182L710 182" stroke="#e0e0e0" fill="none"/>
+<text x="10" y="204" font-size="13">代码固定：有哪些流程可选</text>
+<text x="710" y="204" font-size="13" text-anchor="end">模型决定：走哪一条</text>
+<path d="M138 60H236L252 92L236 124H138L122 92Z" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="187" y="87.5" text-anchor="middle">路由器</text>
+<text x="187" y="106.5" text-anchor="middle">属于哪一类？</text>
+<path d="M86 92L121 92" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch09-pattern-router-a)"/>
+<rect x="372" y="12" width="190" height="40" rx="6" fill="#ffffff" stroke="#a8a8a8" stroke-width="1"/>
+<text x="467" y="37" text-anchor="middle">客服流程</text>
+<path d="M252 92L268 92Q276 92 276 84L276 40Q276 32 284 32L371 32" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch09-pattern-router-a)"/>
+<rect x="297" y="22.5" width="50" height="19" fill="#ffffff"/>
+<text x="322" y="36.5" font-size="12.5" text-anchor="middle">类型 A</text>
+<path d="M562 32L590 32Q598 32 598 40L598 84Q598 92 606 92L633 92" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch09-pattern-router-a)"/>
+<rect x="372" y="72" width="190" height="40" rx="6" fill="#ffffff" stroke="#a8a8a8" stroke-width="1"/>
+<text x="467" y="97" text-anchor="middle">销售流程</text>
+<path d="M252 92L371 92" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch09-pattern-router-a)"/>
+<rect x="297" y="82.5" width="50" height="19" fill="#ffffff"/>
+<text x="322" y="96.5" font-size="12.5" text-anchor="middle">类型 B</text>
+<path d="M562 92L633 92" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch09-pattern-router-a)"/>
+<rect x="372" y="132" width="190" height="40" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="467" y="157" text-anchor="middle">高级智能体</text>
+<path d="M252 92L268 92Q276 92 276 100L276 144Q276 152 284 152L371 152" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch09-pattern-router-a)"/>
+<rect x="291" y="142.5" width="62" height="19" fill="#ffffff"/>
+<text x="322" y="156.5" font-size="12.5" text-anchor="middle">复杂问题</text>
+<path d="M562 152L590 152Q598 152 598 144L598 100Q598 92 606 92L633 92" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch09-pattern-router-a)"/>
+</svg>

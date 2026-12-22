@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 328" width="720" height="328" role="img" aria-labelledby="ch01-llm-vs-agent-t ch01-llm-vs-agent-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch01-llm-vs-agent-t">How a traditional LLM and an agent run</title>
+<desc id="ch01-llm-vs-agent-d">Left: a traditional LLM makes a single prediction. The user prompt goes to the model, which returns a text response, and the run ends. Right: an agent runs in a loop toward the user goal. It perceives and plans, calls a tool that acts on the external environment, and plans again from the observations until the task is complete and it returns the final result.</desc>
+<defs><marker id="ch01-llm-vs-agent-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="328" fill="#FFFFFF"/>
+<rect x="10" y="10" width="236" height="308" rx="8" fill="#FAFAFA" stroke="#E3E3E3" stroke-width="1"/>
+<rect x="262" y="10" width="448" height="308" rx="8" fill="#FAFAFA" stroke="#E3E3E3" stroke-width="1"/>
+<text x="26" y="36" font-weight="600">Traditional LLM: one pass</text>
+<text x="278" y="36" font-weight="600">Agent: a loop</text>
+<rect x="60" y="60" width="136" height="44" rx="22" fill="#FFF7E6" stroke="#FA8C16" stroke-width="1.2"/>
+<text x="128" y="87" font-weight="600" text-anchor="middle">User prompt</text>
+<rect x="60" y="152" width="136" height="56" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="128" y="185" font-weight="600" text-anchor="middle">Language model</text>
+<rect x="60" y="256" width="136" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="128" y="283" font-weight="600" text-anchor="middle">Text response</text>
+<path d="M128 104L128 152" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-llm-vs-agent-a)"/>
+<path d="M128 208L128 256" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-llm-vs-agent-a)"/>
+<rect x="280" y="60" width="136" height="44" rx="22" fill="#FFF7E6" stroke="#FA8C16" stroke-width="1.2"/>
+<text x="348" y="87" font-weight="600" text-anchor="middle">User goal</text>
+<rect x="280" y="152" width="136" height="56" rx="6" fill="#E6F7FF" stroke="#1890FF" stroke-width="1.2"/>
+<text x="348" y="185" font-weight="600" text-anchor="middle">Perceive and plan</text>
+<rect x="280" y="256" width="136" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="348" y="283" font-weight="600" text-anchor="middle">Final result</text>
+<path d="M348 104L348 152" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-llm-vs-agent-a)"/>
+<path d="M348 208L348 256" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-llm-vs-agent-a)"/>
+<rect x="300.737" y="221.5" width="94.526" height="19" fill="#FAFAFA"/>
+<text x="348" y="235.5" font-size="12.5" text-anchor="middle" fill="#434343">Task complete</text>
+<rect x="556" y="82" width="138" height="56" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="625" y="106" font-weight="600" text-anchor="middle">Action</text>
+<text x="625" y="124" font-size="12.5" text-anchor="middle" fill="#434343">Call a tool</text>
+<rect x="556" y="222" width="138" height="56" rx="6" fill="#F0F0F0" stroke="#D9D9D9" stroke-width="1.2"/>
+<text x="625" y="255" font-weight="600" text-anchor="middle">Environment</text>
+<path d="M416 168L478 168Q486 168 486 160L486 118Q486 110 494 110L556 110" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-llm-vs-agent-a)"/>
+<path d="M625 138L625 222" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-llm-vs-agent-a)"/>
+<rect x="608.079" y="170.5" width="33.842" height="19" fill="#FAFAFA"/>
+<text x="625" y="184.5" font-size="12.5" text-anchor="middle" fill="#434343">Run</text>
+<path d="M556 250L494 250Q486 250 486 242L486 200Q486 192 478 192L416 192" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-llm-vs-agent-a)"/>
+<rect x="442.709" y="212.5" width="86.583" height="19" fill="#FAFAFA"/>
+<text x="486" y="226.5" font-size="12.5" text-anchor="middle" fill="#434343">Observations</text>
+</svg>

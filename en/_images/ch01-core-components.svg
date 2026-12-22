@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 312" width="720" height="312" role="img" aria-labelledby="ch01-core-components-t ch01-core-components-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch01-core-components-t">Four core components of an agent and the trusted computing base</title>
+<desc id="ch01-core-components-d">User instructions and state feedback from the target system enter perception, which passes them to the brain. The brain reads and writes memory and decides on an action. The action must first pass the policy gateway and sandbox outside the model, which block unauthorized calls and mask sensitive data. Only validated actions reach the target system.</desc>
+<defs><marker id="ch01-core-components-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="312" fill="#FFFFFF"/>
+<rect x="108" y="10" width="372" height="248" rx="8" fill="#F5FBFF" stroke="#1890FF" stroke-width="1.2"/>
+<text x="122" y="36" font-weight="600">Agent</text>
+<rect x="4" y="62" width="84" height="52" rx="26" fill="#FFF7E6" stroke="#FA8C16" stroke-width="1.2"/>
+<text x="46" y="84" font-size="13" font-weight="600" text-anchor="middle">User</text>
+<text x="46" y="102" font-size="13" font-weight="600" text-anchor="middle">instructions</text>
+<rect x="120" y="52" width="100" height="72" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="170" y="75" font-weight="600" text-anchor="middle">Perception</text>
+<text x="170" y="93" font-size="12.5" text-anchor="middle" fill="#434343">Text, images,</text>
+<text x="170" y="111" font-size="12.5" text-anchor="middle" fill="#434343">environment</text>
+<rect x="244" y="52" width="100" height="72" rx="6" fill="#E6F7FF" stroke="#1890FF" stroke-width="1.2"/>
+<text x="294" y="75" font-weight="600" text-anchor="middle">Brain</text>
+<text x="294" y="93" font-size="12.5" text-anchor="middle" fill="#434343">Decompose,</text>
+<text x="294" y="111" font-size="12.5" text-anchor="middle" fill="#434343">plan, reflect</text>
+<rect x="368" y="52" width="100" height="72" rx="6" fill="#F6FFED" stroke="#52C41A" stroke-width="1.2"/>
+<text x="418" y="75" font-weight="600" text-anchor="middle">Action</text>
+<text x="418" y="93" font-size="12.5" text-anchor="middle" fill="#434343">Tools and</text>
+<text x="418" y="111" font-size="12.5" text-anchor="middle" fill="#434343">outputs</text>
+<path d="M88 88L120 88" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-core-components-a)"/>
+<path d="M220 88L244 88" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-core-components-a)"/>
+<path d="M344 88L368 88" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-core-components-a)"/>
+<rect x="204" y="186" width="180" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="294" y="209" font-weight="600" text-anchor="middle">Memory</text>
+<text x="294" y="227" font-size="12.5" text-anchor="middle" fill="#434343">Short-term and long-term</text>
+<path d="M294 124L294 186" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-core-components-a)" marker-start="url(#ch01-core-components-a)"/>
+<text x="304" y="159.5" font-size="12.5" fill="#434343">Read, write</text>
+<rect x="536" y="10" width="174" height="130" rx="8" fill="#FAFAFA" stroke="#E3E3E3" stroke-width="1"/>
+<text x="623" y="34" font-size="13" font-weight="600" text-anchor="middle">Trusted computing base</text>
+<rect x="546" y="48" width="154" height="80" rx="6" fill="#FFFFFF" stroke="#434343" stroke-width="1.8"/>
+<text x="623" y="75" font-weight="600" text-anchor="middle">Policy and sandbox</text>
+<text x="623" y="93" font-size="12.5" text-anchor="middle" fill="#434343">Block unauthorized calls</text>
+<text x="623" y="111" font-size="12.5" text-anchor="middle" fill="#434343">Mask sensitive data</text>
+<path d="M468 88L546 88" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-core-components-a)"/>
+<text x="508" y="80.5" font-size="12.5" text-anchor="middle" fill="#434343">Pending</text>
+<rect x="556" y="200" width="134" height="44" rx="22" fill="#F0F0F0" stroke="#D9D9D9" stroke-width="1.2"/>
+<text x="623" y="227" font-weight="600" text-anchor="middle">Target system</text>
+<path d="M623 128L623 200" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-core-components-a)"/>
+<rect x="590.901" y="160.5" width="64.197" height="19" fill="#FFFFFF"/>
+<text x="623" y="174.5" font-size="12.5" text-anchor="middle" fill="#434343">Validated</text>
+<path d="M623 244L623 278Q623 286 615 286L168 286Q160 286 160 278L160 124" fill="none" stroke="#8C8C8C" stroke-width="1.3" marker-end="url(#ch01-core-components-a)"/>
+<rect x="371.639" y="276.5" width="96.723" height="19" fill="#FFFFFF"/>
+<text x="420" y="290.5" font-size="12.5" text-anchor="middle" fill="#434343">State feedback</text>
+</svg>

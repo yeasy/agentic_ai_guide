@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430" role="img" aria-labelledby="ch09-pii-gateway-t ch09-pii-gateway-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#000000">
+<title id="ch09-pii-gateway-t">PII 网关脱敏流程</title>
+<desc id="ch09-pii-gateway-d">用户请求“给张三（ID:12345）发邮件”。网关识别个人信息，替换为 [PERSON_1] 和 [ID_1]，再发给外部 LLM。LLM 发起工具调用 send_email(to="[ID_1]")，网关还原参数为 12345 后交给内部工具。工具返回“已发送给张三”，网关再次替换后交给 LLM。真实数据始终留在内部。</desc>
+<defs><marker id="ch09-pii-gateway-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.8L10 5L0 9.2z" fill="#8c8c8c"/></marker></defs>
+<rect width="720" height="430" fill="#ffffff"/>
+<rect x="10" y="10" width="340" height="410" rx="8" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/>
+<text x="26" y="34" font-weight="600">内部：可以出现真实信息</text>
+<rect x="356" y="10" width="354" height="410" rx="8" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/>
+<text x="694" y="34" font-weight="600" text-anchor="end">外部：只有占位符</text>
+<rect x="26" y="76" width="112" height="72" rx="6" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="82" y="117" font-weight="600" text-anchor="middle">用户</text>
+<rect x="26" y="190" width="112" height="190" rx="6" fill="#f6ffed" stroke="#52c41a" stroke-width="1.2"/>
+<text x="82" y="290" font-weight="600" text-anchor="middle">内部工具</text>
+<rect x="584" y="76" width="110" height="304" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="639" y="233" font-weight="600" text-anchor="middle">外部 LLM</text>
+<rect x="272" y="48" width="162" height="358" rx="6" fill="#f0f0f0" stroke="#8c8c8c" stroke-width="2.2"/>
+<text x="353" y="71" font-weight="600" text-anchor="middle">PII 网关</text>
+<rect x="298" y="84" width="110" height="56" rx="6" fill="#ffffff" stroke="#a8a8a8" stroke-width="1"/>
+<text x="353" y="107.5" text-anchor="middle">识别并替换</text>
+<text x="353" y="126.5" font-size="12" text-anchor="middle" fill="#434343">写成占位符</text>
+<rect x="298" y="204" width="110" height="56" rx="6" fill="#ffffff" stroke="#a8a8a8" stroke-width="1"/>
+<text x="353" y="227.5" text-anchor="middle">还原参数</text>
+<text x="353" y="246.5" font-size="12" text-anchor="middle" fill="#434343">换回真实值</text>
+<rect x="298" y="322" width="110" height="56" rx="6" fill="#ffffff" stroke="#a8a8a8" stroke-width="1"/>
+<text x="353" y="345.5" text-anchor="middle">再次替换</text>
+<text x="353" y="364.5" font-size="12" text-anchor="middle" fill="#434343">结果也可能含 PII</text>
+<path d="M138 116L297 116" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch09-pii-gateway-a)"/>
+<text x="205" y="92" font-size="12" text-anchor="middle">1 “给张三(ID:12345)</text>
+<text x="205" y="108" font-size="12" text-anchor="middle">发邮件”</text>
+<path d="M408 112L583 112" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch09-pii-gateway-a)"/>
+<text x="509" y="88" font-size="12" text-anchor="middle">2 “给 [PERSON_1]</text>
+<text x="509" y="104" font-size="12" text-anchor="middle">([ID_1]) 发邮件”</text>
+<path d="M584 232L409 232" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch09-pii-gateway-a)"/>
+<text x="509" y="208" font-size="12" text-anchor="middle">3 send_email(</text>
+<text x="509" y="224" font-size="12" text-anchor="middle">to="[ID_1]")</text>
+<path d="M298 232L139 232" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch09-pii-gateway-a)"/>
+<text x="205" y="224" font-size="12" text-anchor="middle">4 send_email(12345)</text>
+<path d="M138 350L297 350" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch09-pii-gateway-a)"/>
+<text x="205" y="342" font-size="12" text-anchor="middle">5 “已发送给张三”</text>
+<path d="M408 350L583 350" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch09-pii-gateway-a)"/>
+<text x="509" y="326" font-size="12" text-anchor="middle">6 “已发送给</text>
+<text x="509" y="342" font-size="12" text-anchor="middle">[PERSON_1]”</text>
+</svg>

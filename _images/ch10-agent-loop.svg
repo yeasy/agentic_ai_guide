@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440" role="img" aria-labelledby="ch10-agent-loop-t ch10-agent-loop-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#000000">
+<title id="ch10-agent-loop-t">智能体循环的四轮调用</title>
+<desc id="ch10-agent-loop-d">用户要求把一个 Web API 迁移到新框架，任务成为最初的上下文。第 1 轮模型请求 list_files()，环境返回 app.py、requirements.txt 等。第 2 轮请求 read_file(app.py)，返回 from flask import 开头的内容。第 3 轮请求 write_file(app.py)，返回已写入。第 4 轮请求 run_command(pytest)，返回 12 passed。每一轮的请求和结果都写回上下文，上下文随之变长，供下一轮使用。最后模型不再请求工具，向用户答复迁移完成，测试全部通过。</desc>
+<defs><marker id="ch10-agent-loop-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="440" fill="#FFFFFF"/>
+<text x="161" y="22" font-size="13" font-weight="600" text-anchor="middle">模型决定下一步</text>
+<text x="369" y="22" font-size="13" font-weight="600" text-anchor="middle">环境执行并返回</text>
+<text x="599" y="22" font-size="13" font-weight="600" text-anchor="middle">上下文不断变长</text>
+<rect x="72" y="40" width="386" height="38" rx="19" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="265" y="64" font-size="13.5" text-anchor="middle">用户：把一个 Web API 迁移到新框架</text>
+<path d="M458 59L497 59" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-agent-loop-a)"/>
+<rect x="498" y="44" width="42" height="30" rx="4" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="519" y="64" font-size="12.5" text-anchor="middle">任务</text>
+<path d="M519 75L519 82Q519 89 511 89L169 89Q161 89 161 95L161 101" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-agent-loop-a)"/>
+<text x="10" y="126" font-size="12.5" fill="#434343">第 1 轮</text>
+<rect x="72" y="102" width="178" height="38" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="161" y="126" font-family="Menlo, Consolas, monospace" font-size="12.5" text-anchor="middle">list_files()</text>
+<rect x="280" y="102" width="178" height="38" rx="6" fill="#f6ffed" stroke="#52c41a" stroke-width="1.2"/>
+<text x="369" y="126" font-size="12" text-anchor="middle">app.py、requirements.txt…</text>
+<path d="M250 121L279 121" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-agent-loop-a)"/>
+<path d="M458 121L497 121" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-agent-loop-a)"/>
+<rect x="498" y="106" width="42" height="30" rx="4" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="519" y="126" font-size="12.5" text-anchor="middle">任务</text>
+<rect x="544" y="106" width="14" height="30" rx="3" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<rect x="559" y="106" width="24" height="30" rx="3" fill="#f6ffed" stroke="#52c41a" stroke-width="1.2"/>
+<text x="571" y="126" font-size="12.5" text-anchor="middle">1</text>
+<path d="M519 137L519 144Q519 151 511 151L169 151Q161 151 161 157L161 163" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-agent-loop-a)"/>
+<text x="10" y="188" font-size="12.5" fill="#434343">第 2 轮</text>
+<rect x="72" y="164" width="178" height="38" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="161" y="188" font-family="Menlo, Consolas, monospace" font-size="12.5" text-anchor="middle">read_file(app.py)</text>
+<rect x="280" y="164" width="178" height="38" rx="6" fill="#f6ffed" stroke="#52c41a" stroke-width="1.2"/>
+<text x="369" y="188" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="middle">from flask import…</text>
+<path d="M250 183L279 183" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-agent-loop-a)"/>
+<path d="M458 183L497 183" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-agent-loop-a)"/>
+<rect x="498" y="168" width="42" height="30" rx="4" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="519" y="188" font-size="12.5" text-anchor="middle">任务</text>
+<rect x="544" y="168" width="14" height="30" rx="3" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<rect x="559" y="168" width="24" height="30" rx="3" fill="#f6ffed" stroke="#52c41a" stroke-width="1.2"/>
+<text x="571" y="188" font-size="12.5" text-anchor="middle">1</text>
+<rect x="586" y="168" width="14" height="30" rx="3" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<rect x="601" y="168" width="24" height="30" rx="3" fill="#f6ffed" stroke="#52c41a" stroke-width="1.2"/>
+<text x="613" y="188" font-size="12.5" text-anchor="middle">2</text>
+<path d="M519 199L519 206Q519 213 511 213L169 213Q161 213 161 219L161 225" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-agent-loop-a)"/>
+<text x="10" y="250" font-size="12.5" fill="#434343">第 3 轮</text>
+<rect x="72" y="226" width="178" height="38" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="161" y="250" font-family="Menlo, Consolas, monospace" font-size="12.5" text-anchor="middle">write_file(app.py)</text>
+<rect x="280" y="226" width="178" height="38" rx="6" fill="#f6ffed" stroke="#52c41a" stroke-width="1.2"/>
+<text x="369" y="250" font-size="12.5" text-anchor="middle">已写入</text>
+<path d="M250 245L279 245" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-agent-loop-a)"/>
+<path d="M458 245L497 245" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-agent-loop-a)"/>
+<rect x="498" y="230" width="42" height="30" rx="4" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="519" y="250" font-size="12.5" text-anchor="middle">任务</text>
+<rect x="544" y="230" width="14" height="30" rx="3" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<rect x="559" y="230" width="24" height="30" rx="3" fill="#f6ffed" stroke="#52c41a" stroke-width="1.2"/>
+<text x="571" y="250" font-size="12.5" text-anchor="middle">1</text>
+<rect x="586" y="230" width="14" height="30" rx="3" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<rect x="601" y="230" width="24" height="30" rx="3" fill="#f6ffed" stroke="#52c41a" stroke-width="1.2"/>
+<text x="613" y="250" font-size="12.5" text-anchor="middle">2</text>
+<rect x="628" y="230" width="14" height="30" rx="3" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<rect x="643" y="230" width="24" height="30" rx="3" fill="#f6ffed" stroke="#52c41a" stroke-width="1.2"/>
+<text x="655" y="250" font-size="12.5" text-anchor="middle">3</text>
+<path d="M519 261L519 268Q519 275 511 275L169 275Q161 275 161 281L161 287" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-agent-loop-a)"/>
+<text x="10" y="312" font-size="12.5" fill="#434343">第 4 轮</text>
+<rect x="72" y="288" width="178" height="38" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="161" y="312" font-family="Menlo, Consolas, monospace" font-size="12.5" text-anchor="middle">run_command(pytest)</text>
+<rect x="280" y="288" width="178" height="38" rx="6" fill="#f6ffed" stroke="#52c41a" stroke-width="1.2"/>
+<text x="369" y="312" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="middle">12 passed</text>
+<path d="M250 307L279 307" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-agent-loop-a)"/>
+<path d="M458 307L497 307" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-agent-loop-a)"/>
+<rect x="498" y="292" width="42" height="30" rx="4" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="519" y="312" font-size="12.5" text-anchor="middle">任务</text>
+<rect x="544" y="292" width="14" height="30" rx="3" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<rect x="559" y="292" width="24" height="30" rx="3" fill="#f6ffed" stroke="#52c41a" stroke-width="1.2"/>
+<text x="571" y="312" font-size="12.5" text-anchor="middle">1</text>
+<rect x="586" y="292" width="14" height="30" rx="3" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<rect x="601" y="292" width="24" height="30" rx="3" fill="#f6ffed" stroke="#52c41a" stroke-width="1.2"/>
+<text x="613" y="312" font-size="12.5" text-anchor="middle">2</text>
+<rect x="628" y="292" width="14" height="30" rx="3" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<rect x="643" y="292" width="24" height="30" rx="3" fill="#f6ffed" stroke="#52c41a" stroke-width="1.2"/>
+<text x="655" y="312" font-size="12.5" text-anchor="middle">3</text>
+<rect x="670" y="292" width="14" height="30" rx="3" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<rect x="685" y="292" width="24" height="30" rx="3" fill="#f6ffed" stroke="#52c41a" stroke-width="1.2"/>
+<text x="697" y="312" font-size="12.5" text-anchor="middle">4</text>
+<path d="M519 323L519 330Q519 337 511 337L169 337Q161 337 161 343L161 349" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-agent-loop-a)"/>
+<rect x="72" y="350" width="386" height="38" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="265" y="374" font-size="13.5" text-anchor="middle">不再请求工具，答复“迁移完成，测试全部通过”</text>
+<path d="M458 369L497 369" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-agent-loop-a)"/>
+<rect x="498" y="350" width="80" height="38" rx="19" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="538" y="374" text-anchor="middle">用户</text>
+<rect x="498" y="416" width="22" height="13" rx="3" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="527" y="427" font-size="12.5" fill="#434343">请求</text>
+<rect x="575" y="416" width="22" height="13" rx="3" fill="#f6ffed" stroke="#52c41a" stroke-width="1.2"/>
+<text x="604" y="427" font-size="12.5" fill="#434343">返回结果</text>
+</svg>

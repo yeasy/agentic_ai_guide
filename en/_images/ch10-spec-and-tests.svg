@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 288" width="720" height="288" role="img" aria-labelledby="ch10-spec-and-tests-t ch10-spec-and-tests-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#000000">
+<title id="ch10-spec-and-tests-t">How the spec and the tests work together</title>
+<desc id="ch10-spec-and-tests-d">The example is the rate limiter in Section 10.4.3.3. First write the spec, which says what to build. Then write the tests, which say how to verify it, one test for each requirement. Requirement 1: requests allowed in one window stay within the limit, checked by having several instances handle the same client_id at once and counting the allowed requests. Requirement 2: allow requests and log a warning when the counter backend is down, checked by stopping the backend. Requirement 3: at most 5 ms of added P99 latency per request, checked with a load test report. The spec sets the scope, the tests pin down expected behavior, and both go to the agent, which implements the feature before a person reviews it.</desc>
+<defs><marker id="ch10-spec-and-tests-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="288" fill="#FFFFFF"/>
+<rect x="10" y="44" width="236" height="234" rx="8" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1"/>
+<text x="128" y="69" font-weight="600" text-anchor="middle">1. Spec: what to build</text>
+<rect x="276" y="44" width="236" height="234" rx="8" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1"/>
+<text x="394" y="69" font-weight="600" text-anchor="middle">2. Tests: how to verify it</text>
+<rect x="22" y="84" width="212" height="52" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="128" y="106" font-size="12.5" text-anchor="middle">Requests allowed in one</text>
+<text x="128" y="124" font-size="12.5" text-anchor="middle">window stay within the limit</text>
+<rect x="288" y="84" width="212" height="52" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="394" y="106" font-size="12.5" text-anchor="middle">Several instances handle one</text>
+<text x="394" y="124" font-size="12.5" text-anchor="middle">client_id; count the allowed</text>
+<path d="M234 110L287 110" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-spec-and-tests-a)"/>
+<rect x="22" y="147" width="212" height="52" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="128" y="169" font-size="12.5" text-anchor="middle">Counter backend down: allow</text>
+<text x="128" y="187" font-size="12.5" text-anchor="middle">requests, log a warning</text>
+<rect x="288" y="147" width="212" height="52" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="394" y="169" font-size="12.5" text-anchor="middle">Stop the backend; check that</text>
+<text x="394" y="187" font-size="12.5" text-anchor="middle">requests pass and a warning logs</text>
+<path d="M234 173L287 173" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-spec-and-tests-a)"/>
+<rect x="22" y="210" width="212" height="52" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="128" y="232" font-size="12.5" text-anchor="middle">Added P99 latency per</text>
+<text x="128" y="250" font-size="12.5" text-anchor="middle">request is at most 5 ms</text>
+<rect x="288" y="210" width="212" height="52" rx="6" fill="#FFFFFF" stroke="#BFBFBF" stroke-width="1"/>
+<text x="394" y="232" font-size="12.5" text-anchor="middle">Run a load test and</text>
+<text x="394" y="250" font-size="12.5" text-anchor="middle">check the latency report</text>
+<path d="M234 236L287 236" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-spec-and-tests-a)"/>
+<rect x="584" y="84" width="126" height="56" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="647" y="107.5" font-weight="600" text-anchor="middle">3. Implement</text>
+<text x="647" y="126.5" font-size="12.5" text-anchor="middle" fill="#434343">by the agent</text>
+<rect x="584" y="210" width="126" height="56" rx="6" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="647" y="243" font-weight="600" text-anchor="middle">4. Review</text>
+<path d="M128 44L128 28Q128 20 136 20L639 20Q647 20 647 28L647 83" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-spec-and-tests-a)"/>
+<rect x="337.625" y="9.5" width="99.75" height="21" fill="#FFFFFF"/>
+<text x="387.5" y="24.5" font-size="12.5" text-anchor="middle" fill="#262626">sets the scope</text>
+<path d="M512 112L583 112" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-spec-and-tests-a)"/>
+<text x="544" y="103" font-size="12.5" text-anchor="middle" fill="#262626">behavior</text>
+<text x="544" y="87" font-size="12.5" text-anchor="middle" fill="#262626">pin down</text>
+<path d="M647 140L647 209" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-spec-and-tests-a)"/>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 356" width="720" height="356" role="img" aria-labelledby="ch10-dev-workflows-t ch10-dev-workflows-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#000000">
+<title id="ch10-dev-workflows-t">Who does what in traditional development and agentic coding</title>
+<desc id="ch10-dev-workflows-d">In traditional development, the developer writes code, runs tests, goes back to the code when a problem is found, and reviews and merges once tests pass. The developer does everything. In agentic coding, the developer states the goal and acceptance criteria. The agent plans, implements, and verifies, returning to implementation when a problem is found. Once the checks pass, the developer reviews and merges.</desc>
+<defs><marker id="ch10-dev-workflows-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
+<rect width="720" height="356" fill="#FFFFFF"/>
+<rect x="10" y="10" width="700" height="162" rx="8" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1"/>
+<text x="24" y="35" font-weight="600">Traditional development</text>
+<path d="M24 68L24 64.5Q24 61 32 61L688 61Q696 61 696 64.5L696 68" fill="none" stroke="#8C8C8C" stroke-width="1.2"/>
+<rect x="325.438" y="50.5" width="69.125" height="21" fill="#FAFAFA"/>
+<text x="360" y="65.5" font-size="12.5" text-anchor="middle" fill="#262626">Developer</text>
+<rect x="24" y="74" width="388" height="54" rx="6" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="218" y="96.5" text-anchor="middle">Write code</text>
+<text x="218" y="115.5" font-size="12.5" text-anchor="middle" fill="#434343">refining the design along the way</text>
+<rect x="450" y="74" width="104" height="54" rx="6" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="502" y="106" text-anchor="middle">Run tests</text>
+<rect x="592" y="74" width="104" height="54" rx="6" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="644" y="96.5" text-anchor="middle">Review</text>
+<text x="644" y="115.5" text-anchor="middle">and merge</text>
+<path d="M412 101L449 101" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-dev-workflows-a)"/>
+<path d="M554 101L591 101" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-dev-workflows-a)"/>
+<text x="572" y="92" font-size="12.5" text-anchor="middle" fill="#262626">Pass</text>
+<path d="M502 128L502 146Q502 154 494 154L368 154Q360 154 360 146L360 129" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-dev-workflows-a)"/>
+<rect x="384.188" y="143.5" width="93.625" height="21" fill="#FAFAFA"/>
+<text x="431" y="158.5" font-size="12.5" text-anchor="middle" fill="#262626">Problem found</text>
+<rect x="10" y="184" width="700" height="162" rx="8" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1"/>
+<text x="24" y="209" font-weight="600">Agentic coding</text>
+<path d="M24 242L24 238.5Q24 235 32 235L120 235Q128 235 128 238.5L128 242" fill="none" stroke="#8C8C8C" stroke-width="1.2"/>
+<rect x="41.4375" y="224.5" width="69.125" height="21" fill="#FAFAFA"/>
+<text x="76" y="239.5" font-size="12.5" text-anchor="middle" fill="#262626">Developer</text>
+<path d="M166 242L166 238.5Q166 235 174 235L546 235Q554 235 554 238.5L554 242" fill="none" stroke="#8C8C8C" stroke-width="1.2"/>
+<rect x="337.688" y="224.5" width="44.625" height="21" fill="#FAFAFA"/>
+<text x="360" y="239.5" font-size="12.5" text-anchor="middle" fill="#262626">Agent</text>
+<path d="M592 242L592 238.5Q592 235 600 235L688 235Q696 235 696 238.5L696 242" fill="none" stroke="#8C8C8C" stroke-width="1.2"/>
+<rect x="609.438" y="224.5" width="69.125" height="21" fill="#FAFAFA"/>
+<text x="644" y="239.5" font-size="12.5" text-anchor="middle" fill="#262626">Developer</text>
+<rect x="24" y="248" width="104" height="54" rx="6" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="76" y="270.5" text-anchor="middle">State goal</text>
+<text x="76" y="289.5" text-anchor="middle">and criteria</text>
+<rect x="166" y="248" width="104" height="54" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="218" y="280" text-anchor="middle">Plan</text>
+<rect x="308" y="248" width="104" height="54" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="360" y="280" text-anchor="middle">Implement</text>
+<rect x="450" y="248" width="104" height="54" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="502" y="280" text-anchor="middle">Verify</text>
+<rect x="592" y="248" width="104" height="54" rx="6" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="644" y="270.5" text-anchor="middle">Review</text>
+<text x="644" y="289.5" text-anchor="middle">and merge</text>
+<path d="M128 275L165 275" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-dev-workflows-a)"/>
+<path d="M270 275L307 275" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-dev-workflows-a)"/>
+<path d="M412 275L449 275" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-dev-workflows-a)"/>
+<path d="M554 275L591 275" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-dev-workflows-a)"/>
+<text x="572" y="266" font-size="12.5" text-anchor="middle" fill="#262626">Pass</text>
+<path d="M502 302L502 320Q502 328 494 328L368 328Q360 328 360 320L360 303" fill="none" stroke="#8C8C8C" stroke-width="1.2" marker-end="url(#ch10-dev-workflows-a)"/>
+<rect x="384.188" y="317.5" width="93.625" height="21" fill="#FAFAFA"/>
+<text x="431" y="332.5" font-size="12.5" text-anchor="middle" fill="#262626">Problem found</text>
+</svg>

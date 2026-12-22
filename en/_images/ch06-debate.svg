@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 312" width="720" height="312" role="img" aria-labelledby="ch06-debate-t ch06-debate-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#000000">
+<title id="ch06-debate-t">Verification through multi-agent debate</title>
+<desc id="ch06-debate-d">The proponent first makes a claim with evidence. In each round the opponent rebuts and the proponent responds. The judge reads the full transcript and decides whether a verdict is possible. If so, it gives the final verdict. If not, another round begins. If the round limit is reached without a verdict, a person checks the question.</desc>
+<defs><marker id="ch06-debate-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.8L10 5L0 9.2z" fill="#8c8c8c"/></marker></defs>
+<rect width="720" height="312" fill="#ffffff"/>
+<rect x="10" y="54" width="110" height="44" rx="22" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="65" y="73" text-anchor="middle">Question</text>
+<text x="65" y="89" text-anchor="middle">to verify</text>
+<rect x="158" y="10" width="404" height="112" rx="8" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/>
+<text x="360" y="34" font-weight="600" text-anchor="middle">Each round</text>
+<rect x="174" y="48" width="130" height="58" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="239" y="72.5" font-weight="600" text-anchor="middle">Proponent</text>
+<text x="239" y="91.5" font-size="12.5" text-anchor="middle" fill="#434343">Claim and evidence</text>
+<rect x="416" y="48" width="130" height="58" rx="6" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="481" y="72.5" font-weight="600" text-anchor="middle">Opponent</text>
+<text x="481" y="91.5" font-size="12.5" text-anchor="middle" fill="#434343">Doubts and evidence</text>
+<path d="M120 76L173 76" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch06-debate-a)"/>
+<path d="M415 66L305 66" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch06-debate-a)"/>
+<rect x="328" y="56.5" width="64" height="19" fill="#fafafa"/>
+<text x="360" y="70.5" font-size="12.5" text-anchor="middle">rebuttal</text>
+<path d="M304 92L415 92" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch06-debate-a)"/>
+<rect x="328" y="82.5" width="64" height="19" fill="#fafafa"/>
+<text x="360" y="96.5" font-size="12.5" text-anchor="middle">response</text>
+<path d="M360 122L360 179" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch06-debate-a)"/>
+<rect x="305.25" y="139.5" width="109.5" height="19" fill="#ffffff"/>
+<text x="360" y="153.5" font-size="12.5" text-anchor="middle">full transcript</text>
+<path d="M286 180H434L450 210L434 240H286L270 210Z" fill="#e6f7ff" stroke="#1890ff" stroke-width="1.2"/>
+<text x="360" y="205.5" text-anchor="middle">Judge agent:</text>
+<text x="360" y="224.5" text-anchor="middle">verdict possible?</text>
+<path d="M450 210L585 210" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch06-debate-a)"/>
+<rect x="499.25" y="200.5" width="31.5" height="19" fill="#ffffff"/>
+<text x="515" y="214.5" font-size="12.5" text-anchor="middle">yes</text>
+<rect x="586" y="188" width="124" height="44" rx="22" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="648" y="215" text-anchor="middle">Final verdict</text>
+<path d="M270 210L222 210Q214 210 214 202L214 123" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch06-debate-a)"/>
+<rect x="182" y="149.5" width="64" height="35" fill="#ffffff"/>
+<text x="214" y="163.5" font-size="12.5" text-anchor="middle">no: next</text>
+<text x="214" y="179.5" font-size="12.5" text-anchor="middle">round</text>
+<path d="M360 240L360 271Q360 279 368 279L585 279" fill="none" stroke="#8c8c8c" stroke-width="1.3" marker-end="url(#ch06-debate-a)"/>
+<rect x="398.25" y="269.5" width="135.5" height="19" fill="#ffffff"/>
+<text x="466" y="283.5" font-size="12.5" text-anchor="middle">round limit reached</text>
+<rect x="586" y="257" width="124" height="44" rx="22" fill="#fff7e6" stroke="#fa8c16" stroke-width="1.2"/>
+<text x="648" y="284" text-anchor="middle">Human check</text>
+</svg>
