@@ -1,20 +1,12 @@
 ## Chapter Summary
 
-Giving agents more authority increases the consequences of mistakes. Security and alignment therefore matter at every stage of deployment.
+**Models make mistakes and can be manipulated, so agent security depends on permissions, isolation, approvals, and audits outside the model. People and organizations remain responsible.**
 
-### Key Takeaways
-
-- **Security boundaries**: A zero-trust architecture treats user input, external data, and model output alike as untrusted. Effective defenses combine input filtering, model robustness, application-level guardrails, and architectural isolation.
-- **Value alignment**: Alignment aims to prevent goal misgeneralization, reward hacking, and factual hallucinations. Getting a system to say the right things is only part of the task. Constitutional principles, automated red teaming, and runtime governance must work together.
-- **Ethics and governance**: People and organizations remain ultimately accountable. Deployers, developers, and model providers all share responsibility for privacy, auditing, data minimization, and control over high-risk actions.
-- **Toward AGI**: On-device agents, embodied intelligence, and open standards are advancing in parallel. As capabilities grow, systems must also become more reliable, easier to audit, and better able to collaborate across system boundaries.
-
-### Closing Thoughts
-
-Agentic AI is changing how developers build software. Natural language increasingly complements languages such as Python and Java. Systems that once managed hardware resources now also coordinate models and tools. Applications can take on parts of a task that once required constant user direction.
-
-The book has covered the theory, engineering frameworks, collaboration patterns, and safeguards behind these changes. Building an agent yourself is a practical way to test how those ideas hold up.
+- **Security boundaries (11.1)**: User input, external data, and model output are all untrusted. Input filtering only reduces attacks. Least privilege, sandboxes, credential isolation, and human approval bound to specific arguments limit the damage.
+- **Value alignment (11.2)**: Constitutional AI, deliberative alignment, and red teaming make harmful behavior less likely. Long-horizon tasks also need trajectory-level monitoring, because steps that each look compliant can still add up to a violation.
+- **Law and ethics (11.3)**: A disclaimer does not replace safeguards. Obligations take effect in stages and are still changing in each jurisdiction. Check each item before launch and keep traceable logs.
+- **Toward AGI (11.4)**: Capability levels help place a system but say nothing about its reliability. On-device, embodied, and compound systems widen the range of applications and bring new permission and security problems.
 
 ---
 
-**Next Chapter**: [Appendix](../12_appendix/README.md)
+**Next chapter**: [Appendix](../12_appendix/README.md)
