@@ -1,19 +1,12 @@
 ## Chapter Summary
 
-Natural language allows flexible interaction. Structured messages make collaboration easier to trace and control. Social simulations show how complex behavior emerges over time, while game theory helps designers resolve conflicts. Protocols such as A2A extend collaboration across frameworks. Explicit message semantics, task state machines, and rules for cooperation help keep collective behavior predictable.
+**Predictable collaboration comes from explicit messages, states, and incentive rules, not from hoping that good behavior will emerge.**
 
-### Key Concepts
-
-* **Natural language communication**: Versatile but prone to ambiguity
-* **Structured communication** uses formats such as JSON and XML to make messages precise and machine-readable.
-* **A2A protocol**: A standardized specification for agent-to-agent interaction
-* **Social simulation**: Emergent behavior among generative agents in Stanford's simulated town
-* **Emergence**: Complex collective intelligence arises from simple rules governing individual behavior
-* **Game theory**: Negotiation, auction, and debate mechanisms resolve conflicts
-
-### Next Steps
-
-Agents need to learn whether they work alone or in teams. The next chapter examines reinforcement learning from human feedback (RLHF) and automated evaluation.
+- **Communication protocols (6.1)**: Use structured messages for anything a program must process. Message IDs, sequence numbers, and timeouts handle duplicates, reordering, and deadlocks. Versioned writes keep agents from overwriting one another’s changes to shared state.
+- **Social simulation (6.2)**: Memory retrieval, reflection, and planning can support believable social behavior, but the results are uneven. Of the 12 agents invited to the party, only 5 came.
+- **Games and mechanisms (6.3)**: An equilibrium is stable but may not be best for the group. To get honest behavior, design the rules first and check the assumptions behind them.
+- **Emergence (6.4)**: Group behavior depends on positive feedback, negative feedback, random fluctuations, and repeated interaction. It is hard to reproduce and trace, so business systems should constrain it with state machines, assertions, and tracing.
+- **Interoperability (6.5)**: Use MCP to connect tools and A2A to delegate to autonomous agents. Verify an Agent Card before sending credentials, and reuse the same message ID when resending a message.
 
 ---
 
