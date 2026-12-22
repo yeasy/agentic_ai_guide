@@ -1,31 +1,15 @@
 # Chapter 12 Appendix
 
-The appendix includes a glossary, a reading list, guidance on project instructions, case study templates, and a checklist for verifying facts that change frequently.
+The appendix is for reference and direct use. Terms, papers, file conventions, and templates change slowly. Models, protocols, and prices change quickly, so Section 12.5 lists them separately. Check the sources there before relying on them.
 
-## Chapter Overview
+## Chapter Map
 
-- **[12.1 Glossary](12.1_glossary.md)**
-  - Collects the book’s key terms and definitions to promote a shared understanding and consistent terminology.
-
-- **[12.2 Recommended Papers and Reading List](12.2_reading_list.md)**
-  - Presents selected papers and methods for screening engineering resources. Section 12.5 lists sources for ongoing vendor updates.
-
-- **[12.3 AGENTS.md Guidelines](12.3_agents_md.md)**
-  - Describes how to structure and write `AGENTS.md` files for AI coding agents.
-
-- **[12.4 Case Study Templates and Checklists](12.4_case_templates.md)**
-  - Provides reusable case study templates, engineering acceptance checklists, regression testing procedures for upgrades, and a reference for AgentOps metrics.
-
-- **[12.5 Verification Checklist for Rapidly Changing Facts](12.5_volatile_facts.md)**
-  - Documents criteria for verifying frequently changing information about models, protocols, pricing, regulations, and platform capabilities.
-
-## How to Use This Appendix
-
-- **Beginners**: Start with the glossary, then use the reading list to build a foundation.
-- **Researchers**: Focus on papers and technical resources to track how methods evolve and follow emerging trends.
-- **Developers**: Start with the project instruction file guidelines and case study checklists to guide implementation.
-- **Team leads**: Use the guidelines and checklists together to establish standards for collaboration and delivery.
+- [12.1 Glossary](12.1_glossary.md): Definitions of the book’s terms
+- [12.2 Recommended Papers and Reading List](12.2_reading_list.md): Papers organized by topic and a method for screening engineering resources
+- [12.3 Guide to the AGENTS.md Specification](12.3_agents_md.md): Format conventions, how each tool loads the file, a complete example, and a check script
+- [12.4 Case Study Templates and Checklists](12.4_case_templates.md): Case study templates, acceptance checklists, regression testing for upgrades, AgentOps metrics, and a blueprint for a research report agent
+- [12.5 Verification Checklist for Rapidly Changing Facts](12.5_volatile_facts.md): Sources and verification dates for models, protocols, prices, and platform capabilities
 
 ---
 
-**Next Section**: [Glossary](12.1_glossary.md)
+**Next section**: [12.1 Glossary](12.1_glossary.md)
