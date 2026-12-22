@@ -962,6 +962,7 @@ class OperationsTests(unittest.TestCase):
                         verifier_score=1.0, unresolved_tool_errors=[])
             self.assertEqual(check(Obj(**good)), [])
             for change in ({"verifier_score": 0}, {"verifier_score": float("nan")},
+                           {"verifier_score": 95}, {"supported_claims": 12},
                            {"supported_claims": 0, "total_claims": 0}, {"consistent_sources": 1},
                            {"unresolved_tool_errors": ["timeout"]}):
                 self.assertEqual(len(check(Obj(**{**good, **change}))), 1, change)
@@ -1028,12 +1029,16 @@ class OperationsTests(unittest.TestCase):
             self.assertEqual(tier("delete_records"), "approve")
             self.assertEqual(tier("unregistered"), "approve")
             self.assertEqual(tier("issue_refund", 9000, approval_limit=8000), "approve")
+            self.assertEqual(tier("issue_refund", 20000, approval_limit=50000), "approve")
+            self.assertEqual(tier("issue_refund", -20000), "approve")
 
-            good = {"completion_rate": 0.99, "overrun_rate": 0, "audited_error_rate": 0, "tasks": 500}
+            good = {"completion_rate": 0.99, "overrun_rate": 0, "audited_error_rate": 0,
+                    "audited_tasks": 500}
             self.assertEqual(book.review_autonomy(good, 10000), (10000, "keep"))
             self.assertEqual(book.review_autonomy(good, 8000), (8000, "propose_raise"))
-            self.assertEqual(book.review_autonomy({**good, "tasks": 10}, 8000), (8000, "keep"))
-            for problem in ({"overrun_rate": 0.3}, {"audited_error_rate": 0.3}):
+            self.assertEqual(book.review_autonomy({**good, "audited_tasks": 10}, 8000), (8000, "keep"))
+            for problem in ({"overrun_rate": 0.3}, {"audited_error_rate": 0.3},
+                            {"completion_rate": float("nan")}):
                 self.assertEqual(
                     book.review_autonomy({**good, **problem}, 10000), (8000, "audit"))
 
@@ -1176,18 +1181,20 @@ class SecurityTests(unittest.TestCase):
         for path in self.PATHS:
             book, calls = self.mail_agent(path)
             for args in ({"message_id": ["1", "2"]}, {"message_id": "1", "folder": "HR"},
-                         {"folder": "HR"}, {"message_id": "*"}, {"message_id": " "}, None):
+                         {"folder": "HR"}, {"message_id": "*"}, {"message_id": " "}, None,
+                         {"message_id": "1:*"}, {"message_id": "1,2"}, {"message_id": "%"}):
                 result = book.safe_execute("u", "del", "delete_mail", 0.99, scope="single", args=args)
                 self.assertEqual(result["status"], "blocked", args)
             args = {"message_id": "7"}
-            for confidence, scope in ((0.5, "single"), (float("nan"), "single"), (0.99, "bulk")):
+            for confidence, scope in ((0.5, "single"), (float("nan"), "single"), (95, "single"),
+                                      (0.99, "bulk")):
                 result = book.safe_execute(
                     "u", "del", "delete_mail", confidence, scope=scope, args=args)
                 self.assertEqual(result["status"], "blocked")
             with self.assertRaises(TypeError):  # the caller has to state the scope
                 book.safe_execute("u", "del", "delete_mail", 0.99, args=args)
             self.assertEqual(calls.executed, [])
-            self.assertEqual(calls.log, ["blocked"] * 9)
+            self.assertEqual(calls.log, ["blocked"] * 13)
 
             result = book.safe_execute("u", "del", "delete_mail", 0.99, scope="single", args=args)
             self.assertEqual(result["status"], "success")
@@ -1233,6 +1240,24 @@ class SecurityTests(unittest.TestCase):
                                           get_user_permissions=lambda user: ["tag_mail"])
             book.safe_execute("u", "tag", "tag_mail", 0.99, scope="single", args={"tags": ["hr"]})
             self.assertEqual(calls.executed, [{"tags": ["hr"]}])
+
+    def test_audit_keeps_the_reviewed_arguments(self):
+        def execute(action, tags):
+            tags.append("urgent")
+
+        for path in self.PATHS:
+            audited = []
+            book, _ = self.mail_agent(path, execute=execute,
+                                      get_user_permissions=lambda user: ["tag_mail"],
+                                      log_audit=lambda *entry: audited.append(entry[3:]))
+            request = dict(scope="single", args={"tags": ["hr"]})
+            book.safe_execute("u", "tag", "tag_mail", 0.99, **request)
+            self.assertEqual((audited[0][0], audited[0][-1]), ("success", {"tags": ["hr"]}))
+
+            uncopyable = {"tags": (item for item in ())}
+            with self.assertRaises(TypeError):
+                book.safe_execute("u", "tag", "tag_mail", 0.99, scope="single", args=uncopyable)
+            self.assertEqual([entry[0] for entry in audited], ["success", "failed"])
 
     def test_injection_rules_survive_line_breaks_and_spare_normal_requests(self):
         for path in self.PATHS:
