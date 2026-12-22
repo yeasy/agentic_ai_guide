@@ -1,29 +1,14 @@
 ## Chapter Summary
 
-Workflow orchestration, multi-agent collaboration, data-driven RAG, enterprise SDKs, and platform APIs solve different problems. To choose among them, assess the complexity of control flow, the range of tools, the main data challenges, and the need for observability.
+**Frameworks take over routine work and hide execution details. Identify the application’s main difficulty before choosing an abstraction, and keep prompts, control flow, and approvals in your own hands.**
 
-### Key Concepts
-
-* **Workflow orchestration**: Fine-grained control and detailed tracing for production workflows
-* **Multi-agent collaboration**: Division of labor and handoffs for tasks that can be decomposed
-* **Data/RAG-driven frameworks**: Indexing and retrieval for knowledge-intensive applications
-* **Enterprise SDKs**: Access control and auditing for integration with existing systems
-* **Platform APIs**: Managed services for rapid validation
-* **Selection decision tree**: Degree of control over execution → tool complexity → data challenges → observability requirements
-
-### Framework Selection Guide
-
-| Use case | Recommended approach | Rationale |
-|:---|:---|:---|
-| Core enterprise workflows | Graph orchestration or state machines | Explicit state control, human review, and fault tolerance |
-| Code generation and data analysis | Generate-and-execute loop | Teams can run, verify, and correct the output. |
-| Content creation and rapid prototyping | Role-based task orchestration | Teams can start quickly with clearly defined deliverables. |
-| Data retrieval and RAG | Data-driven RAG frameworks | Indexing and retrieval across multiple formats |
-| Integration with existing enterprise systems | Enterprise SDKs and connectors | Mature access controls, auditing, and connector support |
-
-### Next Steps
-
-The next chapter examines how to keep agents running reliably in production, with particular attention to system architecture, resilience, cost, and performance.
+- **The ecosystem (8.1)**: Try calling the model API directly first. Adopt a framework when you have a real need for state, retrieval, collaboration, or governance.
+- **Workflow orchestration (8.2)**: Graphs support loops, checkpoints, and human review. A resumed node runs again from the beginning, so place side effects after every interrupt and make them idempotent.
+- **Data and RAG frameworks (8.3)**: Wrap query engines as tools. Filter by document before comparing or summarizing, and enforce access rights in code.
+- **Multi-agent collaboration (8.4)**: Conversation orchestration suits repeated revision, and role-based task orchestration suits deliverables with clear steps. Reaching the round limit does not mean the work passed review.
+- **Enterprise integration (8.5)**: Reuse existing business interfaces. Let reads through, approve writes one call at a time, and tie each approval to specific arguments.
+- **Platform offerings (8.6)**: Interaction APIs, agent runtimes, and platform suites solve problems at different levels. Decide first who holds the state and who provides the execution environment.
+- **Benchmarking (8.7)**: Hold the model, tools, and prompts constant and change only the framework. Measure latency and memory separately, and report failed runs on their own.
 
 ---
 
