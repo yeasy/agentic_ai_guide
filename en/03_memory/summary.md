@@ -1,20 +1,14 @@
 ## Chapter Summary
 
-An agent must decide **what to remember, how to store it, and when to retrieve it**. Working memory holds what the model needs now. Long-term memory retains facts and experiences across sessions. Retrieval methods and graphs help the agent find the right records and avoid misleading matches. Context engineering brings those records together with instructions, tools, and safety constraints.
+**A memory system decides what to remember, when to recall it, and when an old fact expires. Storage is only one part of that work.**
 
-### Key Concepts
-
-* **Cognitive models**: Parametric and nonparametric memory, and a layered framework for sensory, working, and long-term memory
-* **Working memory management**: A longer context window is not always better. What matters is how the agent budgets space, orders and compresses information, and decides what to keep
-* **Long-term memory infrastructure**: Vector databases are important, but they handle only part of storage and retrieval. A complete memory system requires more
-* **Retrieval and graph structures**: RAG retrieves information. Knowledge graphs represent relationships, temporal order, and structure
-* **Context engineering**: Organizing memory, tools, prompts, and safety constraints into a unified execution environment
-* **Case studies**: OpenAI Dreaming and Claude Code’s autoDream, which has yet to appear in the official documentation, along with illustrative implementations based on publicly described mechanisms. These examples show how background memory consolidation helps keep information current, maintain continuity, and improve relevance
-
-### Next Steps
-
-Chapter 4 examines how agents use tools to act on what they know and interact with their environment.
+- **Cognitive models (3.1)**: Model weights are hard to update promptly, so an agent relies on external memory for new knowledge and manages information in sensory, working, and long-term layers.
+- **Short-term memory (3.2)**: The context window is allocated by budget. Trimming and summarization operate on whole turns, and system messages are kept separately.
+- **Vector databases (3.3)**: The database handles similarity search. The application handles chronology, fact replacement, and noise.
+- **RAG design (3.4)**: Answers must be traceable to evidence, the system abstains or asks for clarification when evidence is insufficient, and the decision to retrieve is itself evaluated.
+- **Graph memory (3.5)**: Relationships carry validity periods. A new fact that conflicts with an old one closes the old relationship and leaves the history in place.
+- **Context engineering (3.6)**: Persistence, selection, compression, and isolation assemble the context. Every memory written needs a source, a retention period, and, for permissions, a scope.
 
 ---
 
-**Next Chapter**: [Chapter 4: Tool Use and Interaction with the Environment](../04_tools/README.md)
+**Next chapter**: [Chapter 4: Tool Use and Interaction with the Environment](../04_tools/README.md)
