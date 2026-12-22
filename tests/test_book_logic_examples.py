@@ -315,13 +315,13 @@ class BookLogicTests(unittest.TestCase):
         async def test(code):
             return Obj(passed=code == "fixed", issues=[])
 
-        agents = types.ModuleType("agents")
+        agents = types.ModuleType("dev_team")
         agents.ProductManagerAgent = agent(analyze=None)
         agents.ArchitectAgent = agent(design=None)
         agents.DeveloperAgent = agent(implement=None, fix=fix)
         agents.QAAgent = agent(test=test)
         for path in editions("05_collaboration/5.2_roles_sop.md"):
-            with mock.patch.dict(sys.modules, {"agents": agents}):
+            with mock.patch.dict(sys.modules, {"dev_team": agents}):
                 sop = load(path, "class SoftwareDevelopmentSOP").SoftwareDevelopmentSOP()
             code, report = asyncio.run(sop.execute("draft"))
             self.assertEqual((code, report.passed), ("fixed", True))
@@ -373,18 +373,22 @@ class BookLogicTests(unittest.TestCase):
             calls = Obj(log=[], executed=[], source="user_command", approve=True)
             text = (ROOT / path).read_text(encoding="utf-8")
             permission = re.search(
-                r"^def check_permission_secure.*?(?=^ # )", text, re.MULTILINE | re.DOTALL
+                r"^def check_permission_secure.*?(?=^# )", text, re.MULTILINE | re.DOTALL
             ).group(0)
             names = dict(
                 get_user_permissions=lambda user: ["read_mail", "delete_mail"],
                 classify_intent=lambda request: calls.source,
-                get_risk_level=lambda action: "LOW",
-                request_human_confirmation=lambda action: calls.approve,
-                execute=lambda action: calls.executed.append(action),
+                get_risk_level=lambda action, **args: "LOW",
+                request_human_confirmation=lambda action, **args: calls.approve,
+                execute=lambda action, **args: calls.executed.append(action),
                 log_audit=lambda *args: calls.log.append(args[3]),
             )
             exec(permission, names)
-            run = load(path, "SUSPICIOUS_PATTERNS", **names).safe_execute
+            execute = load(path, "SUSPICIOUS_PATTERNS", **names).safe_execute
+
+            def run(user, request, action, confidence, scope="single"):
+                args = {"message_id": "7"} if action == "delete_mail" else {}
+                return execute(user, request, action, confidence, scope=scope, args=args)
 
             self.assertEqual(run("u", "read", "read_mail", 0.9)["status"], "success")
             self.assertEqual(run("u", "send", "send_mail", 0.99)["status"], "blocked")
