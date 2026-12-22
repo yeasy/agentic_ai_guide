@@ -1,24 +1,14 @@
 ## Chapter Summary
 
-Agents can improve by learning from human and AI feedback, evaluating performance across several dimensions, and using production experience to correct mistakes. Experience replay, self-correction, and data collected during operation support this cycle. Reasoning models add another choice for each task, from a quick response to extended deliberation.
+**An agent can improve only as far as its feedback is reliable. Make sure the evaluation can be trusted, then decide whether to change the prompt, change the workflow, or train the model.**
 
-### Key Concepts
+- **Learning from feedback (7.1)**: RLHF and RLAIF differ in where the feedback comes from. Process supervision shows which step went wrong. The results of an agent’s actions can often be checked by a program, so tests and API responses are also important training signals.
+- **Evaluation (7.2)**: If a program can check the final state, don’t use a model judge. Calibrate model judges against human experts before relying on them. Public benchmarks contain errors and degrade over time, so base release decisions on your own evaluation set and audit it regularly.
+- **Trajectory analysis (7.3)**: To locate a failed step, record every decision, tool call, and result. An agent’s explanation of its own decision is only a clue. Verify it with replays and counterfactual experiments.
+- **Continual learning (7.4)**: Reuse experience first, then adjust prompts and workflows. Update weights only for problems that are frequent and stable. Keep the original trajectories when you consolidate memory.
+- **Reasoning (7.5)**: The benefit of extra reasoning varies by task, and too much can cause timeouts. Concentrate the budget on steps where mistakes are costly and results can be verified.
 
-* **RLHF**: Reinforcement learning from human feedback aligns behavior with human intent.
-* **RLAIF**: Reinforcement learning from AI feedback reduces manual labeling costs.
-* **Process supervision**: Rewards individual reasoning steps as well as the final outcome.
-* **Evaluation framework**: Measures multiple dimensions, including success rate, trajectory accuracy, execution efficiency, and hallucination rate.
-* **Benchmarks**: Standardized evaluation frameworks such as AgentBench, GAIA, and SWE-bench.
-* **LLM-as-a-Judge**: Automates the review of execution trajectories.
-* **Lifelong learning**: Enables agents to improve continually through interaction.
-* **Data flywheel**: Monitor production → turn failures into tests → use the results to drive improvements.
-* **Extended / Adaptive Thinking**: Improves task accuracy by allowing more time for reasoning (test-time compute).
-* **Tiered reasoning strategies**: Dynamically adjust reasoning depth to task complexity, balancing cost and quality.
-* **Deliberative Alignment**: The model actively consults safety guidelines as it reasons.
-
-### Next Steps
-
-The next chapter puts these techniques into practice with development frameworks for individual agents and multi-agent systems.
+Together, these practices form a loop. Failures in production enter the evaluation set, and the evaluation set tests every change. The next chapter compares development frameworks for putting them into practice.
 
 ---
 

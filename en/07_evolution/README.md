@@ -1,25 +1,16 @@
 # Chapter 7 Learning, Evaluation, and Evolution
 
-An agent should learn from its mistakes throughout its working life. Pretraining gives a large language model (LLM) its initial capabilities. Feedback, evaluation, and reflection help an agent improve as it acts. This chapter examines reinforcement learning from human and AI feedback (RLHF and RLAIF), evaluation across multiple dimensions, and continual learning through experience replay, self-correction, and training data collected during operation.
+Before an agent can improve, someone has to know what it got wrong. Feedback may come from annotators, model judges, test scripts, or production logs, and its quality varies. When the feedback is wrong, the agent improves in the wrong direction. In July 2026, OpenAI withdrew its recommendation of SWE-Bench Pro, a coding benchmark. Pass rates on the public tasks had climbed from 23.3% to 80.3% in eight months, yet an audit found that about 30% of the tasks were themselves flawed (see 7.2.6).
 
-## Learning Objectives
-
-After completing this chapter, you will be able to:
-
-1. **Apply** RLHF/RLAIF to fine-tune agent behavior
-2. **Build** multidimensional evaluation systems and benchmarks
-3. **Implement** trajectory analysis and continuous learning mechanisms
-4. **Improve** reasoning, alignment, and safety
+This chapter starts with training models from feedback. It then covers how to evaluate agents and find the causes of failures, how to keep improving them after deployment, and where to spend a reasoning budget.
 
 ## Chapter Roadmap
 
-The chapter follows the learning process from initial feedback and evaluation to analyzing behavior, retaining knowledge, and improving reasoning.
-
-- `7.1` explains how RLHF / RLAIF turn feedback signals into changes in behavior.
-- `7.2` covers evaluation systems and benchmarks, including how benchmarks themselves can give misleading results.
-- `7.3` explores trajectory analysis and behavioral interpretability to identify the causes of failures.
-- `7.4` covers continuous learning and knowledge updates, showing how individual experiences can build lasting capabilities.
-- `7.5` examines reasoning and test-time compute, from quick responses to deeper reasoning.
+- [7.1 Learning from Feedback: RLHF and RLAIF](7.1_rl.md): Compares feedback from people, AI, and the environment, and explains how RLHF, process supervision, DPO, and GRPO turn it into training signals.
+- [7.2 Evaluation Frameworks: AgentBench and Benchmarking](7.2_evaluation.md): Covers graders, major benchmarks, and their flaws, then implements an evaluation suite, version comparison, and a review process that combines people and automation.
+- [7.3 Trajectory Analysis and Behavioral Interpretability](7.3_tracing.md): Records execution trajectories, locates failed steps through replay and counterfactual analysis, and exports the data to OpenTelemetry.
+- [7.4 Continual Learning and Knowledge Updates](7.4_continuous_learning.md): Compares runtime adaptation, configuration changes, and weight updates, from least to most expensive.
+- [7.5 Improving Reasoning: From Quick Responses to Deliberation](7.5_reasoning.md): Explains the parameters, benefits, and limits of reasoning models, and allocates reasoning budgets by task.
 
 ---
 
