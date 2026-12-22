@@ -1,26 +1,17 @@
 # Chapter 2 Reasoning, Planning, and Prompt Engineering
 
-An agent must decide what to do, act within its constraints, and learn from the outcome. This chapter covers five techniques for doing so. Chain of thought (CoT) breaks an argument into steps. Tree of Thoughts (ToT) and Graph of Thoughts (GoT) explore alternatives. ReAct links reasoning to action, and Reflexion uses feedback to improve subsequent attempts. Prompt engineering specifies how these techniques work together. The right combination depends on the task and the resources available.
+Given a goal, an agent must decide how to break it down, what to do next, and what to change after a failure. The methods in this chapter all answer these three questions. They differ in how many reasoning paths they follow, whether they use external feedback, and whether lessons carry over to the next attempt. They can be combined. A problem that one line of reasoning can solve needs no search, missing information calls for action, and reflection pays off only when failure can be verified.
 
-## Learning Objectives
-
-By the end of this chapter, you should be able to
-
-1. **Distinguish** the kinds of problems each reasoning and planning technique can address
-2. **Combine** CoT, ToT/GoT, ReAct, and Reflexion to build a complete task execution loop
-3. **Write** structured agent prompts that specify roles, constraints, tools, and context
-4. **Evaluate** the trade-offs among accuracy, control, and cost for each capability
+Reasoning models now handle part of this work internally. Prompts and orchestration still decide how tools are connected, when to stop, and what to keep after a failure.
 
 ## Chapter Map
 
-Each section addresses a different part of the same task.
-
-- [2.1 Chain of Thought and Linear Reasoning](2.1_cot.md): Work through individual steps and local reasoning within a single response
-- [2.2 Task Decomposition and Planning Algorithms](2.2_decomposition.md): Break complex goals into subproblems that can be searched, ordered, and processed in parallel
-- [2.3 ReAct: Integrating Reasoning and Action](2.3_react.md) links reasoning with tool calls and observations.
-- [2.4 Reflection and Self-Correction](2.4_reflexion.md): Accumulate reusable lessons from failures, evaluations, and feedback
-- [2.5 Prompt Engineering for Agents](2.5_prompt_engineering.md): Organize these capabilities through roles, constraints, tools, examples, and caching strategies
+- [2.1 Chain of Thought and Linear Reasoning](2.1_cot.md): Work through intermediate steps along one path, and adapt prompts to reasoning models
+- [2.2 Task Decomposition and Planning Algorithms](2.2_decomposition.md): Split a problem into subproblems, then search, prune, and merge multiple paths
+- [2.3 ReAct: Integrating Reasoning and Action](2.3_react.md): Connect reasoning and tool calls in a loop, with guardrails that make it stop
+- [2.4 Reflection and Self-Correction](2.4_reflexion.md): Extract lessons from failures and carry them into the next attempt
+- [2.5 Prompt Engineering for Agents](2.5_prompt_engineering.md): Specify identity, constraints, and tools, with caching and prompt injection in mind
 
 ---
 
-**Next Section**: [2.1 Chain of Thought and Linear Reasoning](2.1_cot.md)
+**Next section**: [2.1 Chain of Thought and Linear Reasoning](2.1_cot.md)

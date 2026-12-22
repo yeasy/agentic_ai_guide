@@ -1,19 +1,13 @@
 ## Chapter Summary
 
-The choice of a reasoning method depends on the task. A single line of reasoning may suffice for a calculation. Planning can require a search over several alternatives. An agent that acts on external systems also needs to interpret tool results, recover from errors, and apply what it learns to later attempts.
+**Match the reasoning method to the task. If one line of reasoning is enough, do not search. If information is missing, act to get it. Reflect only when failure can be verified reliably.**
 
-### Key Concepts
-
-* **Chain of Thought (CoT)**: Breaks complex problems into sequential steps to develop individual lines of reasoning.
-* **Task Decomposition (ToT/GoT)**: Uses tree or graph search structures to organize candidate paths and subtasks.
-* **ReAct**: Connects reasoning and tool calls in an executable feedback loop.
-* **Reflexion**: Uses failures, evaluations, and feedback to revise strategies for subsequent attempts.
-* **Prompt Engineering**: Coordinates the full set of capabilities through roles, constraints, tools, examples, and context.
-
-### Next Steps
-
-Chapter 3 examines how agents retain information across tasks, manage limited context windows, and retrieve knowledge from long-term memory.
+- **Chain of thought (2.1)**: The model works through intermediate steps before answering. Reasoning models already do this internally, so their prompts need only state the goal, constraints, and acceptance criteria.
+- **Task decomposition (2.2)**: Least-to-Most and Plan-and-Solve follow one path. ToT and GoT spend more calls to compare, backtrack, and merge. SoT shortens generation time through parallelism.
+- **ReAct (2.3)**: Reasoning alternates with tool calls, and each observation shapes the next step. Code must limit steps, repeated actions, and budget.
+- **Reflection (2.4)**: Reflexion carries lessons from failures into the next trial, Self-Refine revises from the model's own feedback, and CRITIC relies on external tools for verification.
+- **Prompt engineering (2.5)**: Put stable content first and changing content last, and treat external content as data. Enforce hard limits with permissions, sandboxes, and approvals.
 
 ---
 
-**Next Chapter**: [Chapter 3: Memory Systems and Context Engineering](../03_memory/README.md)
+**Next chapter**: [Chapter 3: Memory Systems and Context Engineering](../03_memory/README.md)
