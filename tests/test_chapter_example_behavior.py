@@ -424,6 +424,17 @@ class CollaborationTests(unittest.TestCase):
                 asyncio.run(book.execute_high_risk_action("pay", args))
             self.assertEqual(len(called), 1)
 
+    def test_unknown_confidence_or_cost_goes_to_review(self):
+        for path in editions(self.HITL):
+            needs = load(path, "def needs_approval").needs_approval
+            nan = float("nan")
+            for tool, confidence, cost, expected in (
+                ("read_document", 0.9, 0.1, False), ("read_document", 0.8, 5.0, False),
+                ("read_document", nan, 0.1, True), ("read_document", 0.9, nan, True),
+                ("unregistered", 1.0, 0.0, True),
+            ):
+                self.assertEqual(needs(tool, {}, confidence, 0, cost), expected)
+
     def test_async_approval_can_be_claimed_once(self):
         class Database(dict):
             async def insert(self, key, row):
