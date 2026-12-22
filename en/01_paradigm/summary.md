@@ -1,19 +1,13 @@
 ## Chapter Summary
 
-An agent works toward a goal by observing its environment, deciding what to do, and acting on the result. Perception, reasoning, action, and memory sustain that cycle. The five levels from L1 (assistive) to L5 (collective) illustrate different designs and need not occur in a fixed sequence.
+**An agent perceives, decides, and acts in a loop directed at a goal. The model proposes actions, and code decides whether to execute them.**
 
-### Key Concepts
-
-* **System 1 and System 2.** Direct generation resembles a fast response. Planning and checking a sequence of actions require more deliberate processing.
-* **Model and code.** The model proposes actions. Code checks permissions and arguments, verifies outcomes, and enforces stopping rules.
-* **PEAS model**: A framework for rational agents based on Performance, Environment, Actuators, and Sensors
-* **Four core components**: Brain (planning), Perception (sensing), Tools (action), and Memory (retention)
-* **Cognitive levels L1–L5**: A progression from assistive to collective agents
-
-### Next Steps
-
-Chapter 2 examines how agents reason through complex tasks and plan a sequence of actions.
+- **From language models to agents (1.1)**: Agents add goals, state, and a loop. Both their capability and their risk come from uncertain model judgments, so code must handle permissions, validation, and stopping conditions.
+- **Theoretical foundations (1.2)**: An agent observes only part of its environment. It uses context and memory to maintain an estimate of the world, then chooses the action with the best expected result.
+- **Core components (1.3)**: The brain, perception, action, and memory work together. A policy gateway and sandbox outside the model block unauthorized actions.
+- **Cognitive levels (1.4)**: L1 through L5 are a teaching aid. Choose a level that is sufficient for the task.
+- **Agentic workflows (1.5)**: Plan-and-execute, ReAct, reflect-and-refine, and hierarchical collaboration suit different tasks. All of them need explicit state, stopping conditions, and points of human intervention.
 
 ---
 
-**Next Chapter**: [Chapter 2: Reasoning, Planning, and Prompt Engineering](../02_reasoning/README.md)
+**Next chapter**: [Chapter 2: Reasoning, Planning, and Prompt Engineering](../02_reasoning/README.md)
