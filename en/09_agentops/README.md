@@ -1,31 +1,21 @@
 # Chapter 9 AgentOps and Production Deployment
 
-A well-written prompt is only the first step. Production agents must handle concurrent requests, meet latency targets, control costs, and recover from failures. This chapter explains how to design systems that meet those demands and give operators a clear view of what each agent does.
+In February 2026, a single `terraform destroy` command deleted the production database of the DataTalks.Club course platform along with its automated snapshots. A coding agent proposed and ran the command. Its reasoning sounded logical, and nobody stopped it (see 9.6.5). A failed demo can be repeated. In production, permissions, approvals, and backups have to contain the damage, and a well-written prompt cannot take their place.
 
-## Learning Objectives
-
-After completing this chapter, you will be able to:
-
-1. **Choose** an appropriate architectural pattern (ReAct, orchestration and execution, or reflection)
-2. **Trace** agent runs end to end to monitor behavior and diagnose errors
-3. **Control** costs and reduce latency
-4. **Deploy** enterprise security and compliance controls
-5. **Diagnose** failures and design resilient systems
+This chapter explains how to keep agents running in production. It starts with choosing an architecture and constraining execution with a harness, then covers tracing runs, accounting for costs, and recovering from failures. It ends with an earlier question: does the task need an agent at all?
 
 ## Chapter Roadmap
 
-The chapter moves from architecture to operations, then returns to the decision that precedes both. Does the task call for an agent?
-
-- `9.1` surveys the spectrum of design patterns from workflows to agents.
-- `9.2` introduces harness architecture, the execution and governance layer outside the model. It traces the evolution from prompt engineering through context engineering to harness engineering and describes the four core subsystems of a production-grade harness.
-- `9.3` covers observability and debugging, showing how to trace execution through an otherwise opaque system.
-- `9.4` covers performance optimization and cost control.
-- `9.5` examines enterprise platform architecture, security, and governance.
-- `9.6` covers common failure modes and resilient design.
-- `9.7` examines architectural pitfalls and antipatterns.
-- `9.8` provides a decision roadmap and checklist for moving from experimentation to production.
-- `9.9` uses empirical data to explain how to measure and monitor autonomy.
-- `9.10` closes with a question to ask at the outset: Should you use an agent for this task at all?
+- [9.1 Design Patterns: From Workflows to Agents](9.1_design_patterns.md): Compares code-driven and model-driven orchestration, along with practices for tasks that span several sessions
+- [9.2 Harness Architecture: The Execution and Governance Layer for Agents](9.2_harness.md): Describes the software outside the model that handles tool execution, state, permissions, and lifecycle
+- [9.3 Observability and Debugging](9.3_observability.md): Records execution with traces and spans, connects evaluation to the release process, and classifies failures
+- [9.4 Performance Optimization and Cost Control](9.4_optimization.md): Analyzes where tokens go and covers caching, model routing, faster inference, and estimates of total cost of ownership
+- [9.5 Enterprise Agent Platforms: Architecture, Security, and Governance](9.5_enterprise.md): Addresses tenant isolation, sandboxes and credential proxies, auditing, compliance, and protection of personal data
+- [9.6 Failure Modes and Resilient Design](9.6_failures.md): Uses four cases to explain how to detect, contain, recover from, and review failures
+- [9.7 Architectural Pitfalls and Antipatterns](9.7_pitfalls_antipatterns.md): Analyzes seven design decisions that make failures recur, with alternatives
+- [9.8 From Experimentation to Production: A Decision Roadmap and Checklist](9.8_experiment_to_production.md): Sets out requirements for experimentation, prototyping, and production, the conditions for moving between them, and a deployment checklist
+- [9.9 Empirical Analysis and Monitoring of Agent Autonomy](9.9_autonomy_metrics.md): Uses real usage data to discuss how to grant authority by impact, monitor it, and adjust it
+- [9.10 Agent or Automation? Choosing the Simplest Approach That Meets Your Needs](9.10_agent_or_automation.md): Helps decide whether a task calls for a script, a workflow, or an agent
 
 ---
 
