@@ -951,6 +951,8 @@ class OperationsTests(unittest.TestCase):
             self.assertEqual((reason, len(executed)), ("max_steps_exceeded", 4))
             reason, executed = run(book, swap, always, max_cost_usd=0.25)
             self.assertEqual((reason, len(executed)), ("budget_exceeded", 2))
+            unknown_cost = [Step(tool="a", args={}, cost_usd=float("nan"))]
+            self.assertEqual(run(book, unknown_cost, always), ("budget_exceeded", []))
             self.assertEqual(run(book, swap, max_seconds=0), ("deadline_exceeded", []))
             answer = Step(is_final=True, answer="ok")
             self.assertEqual(run(book, swap[:2] + [answer], always), ("ok", ["a", "b"]))
@@ -1031,6 +1033,10 @@ class OperationsTests(unittest.TestCase):
             self.assertEqual(tier("issue_refund", 9000, approval_limit=8000), "approve")
             self.assertEqual(tier("issue_refund", 20000, approval_limit=50000), "approve")
             self.assertEqual(tier("issue_refund", -20000), "approve")
+            write = next(tool for tool, risk in book.TOOL_RISK.items() if risk == "write")
+            self.assertEqual(
+                [tier(write, affected_users=users) for users in (9, 10, -1, float("nan"))],
+                ["auto", "notify", "notify", "notify"])
 
             good = {"completion_rate": 0.99, "overrun_rate": 0, "audited_error_rate": 0,
                     "audited_tasks": 500}
