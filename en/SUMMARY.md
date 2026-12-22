@@ -92,18 +92,18 @@
 
 ## Part IV: Looking Ahead
 
-* [Chapter 11 Safety, Ethics, and the Future](11_future/README.md)
+* [Chapter 11 Security, Ethics, and the Future](11_future/README.md)
   * [11.1 Security Boundaries: Prompt Injection and Defense Strategies](11_future/11.1_security.md)
-  * [11.2 Value Alignment and Risk Management](11_future/11.2_alignment.md)
+  * [11.2 Value Alignment and Risk Control](11_future/11.2_alignment.md)
   * [11.3 Legal and Ethical Boundaries for Agents](11_future/11.3_ethics.md)
   * [11.4 Toward Artificial General Intelligence](11_future/11.4_agi_path.md)
   * [Chapter Summary](11_future/summary.md)
 
 ## Part V: Appendices
 
-* [Chapter 12 Appendices](12_appendix/README.md)
+* [Chapter 12 Appendix](12_appendix/README.md)
   * [12.1 Glossary](12_appendix/12.1_glossary.md)
   * [12.2 Recommended Papers and Reading List](12_appendix/12.2_reading_list.md)
   * [12.3 Guide to the AGENTS.md Specification](12_appendix/12.3_agents_md.md)
   * [12.4 Case Study Templates and Checklists](12_appendix/12.4_case_templates.md)
-  * [12.5 Checklist for Verifying Rapidly Changing Facts](12_appendix/12.5_volatile_facts.md)
+  * [12.5 Verification Checklist for Rapidly Changing Facts](12_appendix/12.5_volatile_facts.md)

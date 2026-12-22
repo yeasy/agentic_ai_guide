@@ -10,9 +10,9 @@ Learn to develop, evaluate, and govern agents, from single-agent design to multi
 
 ## About This Book
 
-Early interest in conversational language models centered on abilities that emerged as models grew. Agents change what people can ask these systems to do. A user can assign a task to an agent that plans the work, acts on the plan, and adjusts its approach as results arrive. That shift makes sustained collaboration possible.
+A conversational model answers questions. An agent takes on a task: it plans the steps, calls tools, and adjusts as results arrive. That raises new engineering questions: how to break work down, how to manage memory and permissions, how to tell whether a result can be trusted, and how to recover from failure.
 
-This book explains how agents work, how to design their architecture, and how to build and operate them with widely used frameworks.
+This book covers how agents work, how several agents collaborate, the main frameworks, and how to evaluate, operate, and govern agents in production.
 
 ## Where to Start
 
