@@ -592,6 +592,17 @@ class CommunicationTests(unittest.TestCase):
             with self.assertLogs(level="ERROR"):
                 self.assertTrue(board.write("k", "second", "a", 1))
 
+    def test_each_subscriber_receives_its_own_copy(self):
+        for path in editions("06_communication/6.1_protocols.md"):
+            board = load(path, "class SharedBlackboard").SharedBlackboard()
+            seen = []
+            board.subscribe("k", lambda key, value, version: value["list"].append("b"))
+            board.subscribe("k", lambda key, value, version: seen.append((value, version)))
+            source = {"list": ["a"]}
+            self.assertTrue(board.write("k", source, "a", 0))
+            self.assertEqual(seen, [board.read("k")])
+            self.assertEqual(source, {"list": ["a"]})
+
     def test_social_simulation_parses_model_replies(self):
         for path in editions("06_communication/6.2_social_simulation.md"):
             reply = Obj(text="No. They already talked yesterday.")
@@ -639,6 +650,25 @@ class CommunicationTests(unittest.TestCase):
             self.assertIsNone(book.AntColonyAgent("a").explore(blocked, {}))
             random.seed(0)
             self.assertEqual(book.ant_colony(world), ["s", "a", "g"])
+
+    def test_local_plurality_can_reverse_the_global_majority(self):
+        for path in editions("06_communication/6.4_emergence.md"):
+            neighbors = [[4, 5], [4, 5], [5, 6], [4, 6], [0, 1, 3, 5, 6],
+                         [0, 1, 2, 4, 6], [2, 3, 4, 5]]
+            agents = [{"id": i, "preference": p, "neighbors": neighbors[i]}
+                      for i, p in enumerate("AAAABBB")]
+            swarm = load(path, "class SwarmDecisionMaker").SwarmDecisionMaker(agents, ["A", "B"])
+            self.assertEqual(asyncio.run(swarm.deliberate(max_rounds=1)), "B")
+            self.assertEqual([a["preference"] for a in agents], ["B"] * 7)
+
+    def test_a_tie_keeps_even_a_nonleading_preference(self):
+        for path in editions("06_communication/6.4_emergence.md"):
+            for votes in ("ABBCC", "ACCBB", "ACBCB"):
+                with self.subTest(path=path, votes=votes):
+                    agents = [{"id": i, "preference": p, "neighbors": [1, 2, 3, 4] if not i else [0]}
+                              for i, p in enumerate(votes)]
+                    swarm = load(path, "class SwarmDecisionMaker").SwarmDecisionMaker(agents, list("ABC"))
+                    self.assertEqual(swarm._next_preference(agents[0]), "A")
 
     def test_split_votes_reach_no_consensus(self):
         for path in editions("06_communication/6.4_emergence.md"):
@@ -875,6 +905,32 @@ class EvolutionTests(unittest.TestCase):
             self.assertEqual(decide(80, lambda i: 0.4 if i % 8 == 0 else 1.0, lambda i: True),
                              "RECALIBRATE")
 
+    def test_trace_captures_values_at_log_time(self):
+        for path in editions("07_evolution/7.3_tracing.md"):
+            book = load(path, "class TrajectoryStep", "class TrajectoryCollector")
+            with tempfile.TemporaryDirectory() as folder:
+                collector = book.TrajectoryCollector(book.TrajectoryStorage(folder))
+                collector.start_task("same", "q")
+                data = {"cities": ["Beijing"]}
+                collector.log_step("o", "t", "tool", action_input=data, action_output=data, context=data)
+                data["cities"][0] = "Shanghai"
+                saved = collector.end_task("ok", True)
+                step = json.loads(saved.read_text(encoding="utf-8"))["steps"][0]
+                for key in ("action_input", "action_output", "context"):
+                    self.assertEqual(step[key]["cities"], ["Beijing"])
+
+    def test_two_collectors_cannot_replace_a_saved_trace(self):
+        for path in editions("07_evolution/7.3_tracing.md"):
+            book = load(path, "class TrajectoryStep", "class TrajectoryCollector")
+            with tempfile.TemporaryDirectory() as folder:
+                a, b = [book.TrajectoryCollector(book.TrajectoryStorage(folder)) for _ in range(2)]
+                a.start_task("same", "q1")
+                b.start_task("same", "q2")
+                saved = a.end_task("first", True)
+                with self.assertRaises(FileExistsError):
+                    b.end_task("second", False)
+                self.assertEqual(json.loads(saved.read_text(encoding="utf-8"))["final_result"], "first")
+
     def test_trajectory_collector_rejects_calls_out_of_order(self):
         for path in editions("07_evolution/7.3_tracing.md"):
             book = load(path, "class TrajectoryStep", "class TrajectoryCollector")
@@ -968,12 +1024,39 @@ class OperationsTests(unittest.TestCase):
             answer = Step(is_final=True, answer="ok")
             self.assertEqual(run(book, swap[:2] + [answer], always), ("ok", ["a", "b"]))
 
+    def test_success_clears_only_the_matching_failure_count(self):
+        for path in editions("09_agentops/9.6_failures.md"):
+            book = load(path, "class RunGuard")
+            guard = book.RunGuard(max_failures=3)
+            for i in (1, 2, 1, 2):
+                guard.record_tool("search", {"id": i}, False)
+            guard.record_tool("search", {"id": 1}, True)
+            guard.record_tool("search", {"id": 1}, False)
+            with self.assertRaises(book.RunStopped):
+                guard.record_tool("search", {"id": 2}, False)
+
     def test_release_check_has_no_compensation(self):
         for path in editions("09_agentops/9.6_failures.md"):
             check = load(path, "def failed_checks").failed_checks
             good = dict(supported_claims=9, total_claims=9, consistent_sources=3, total_sources=3,
                         verifier_score=1.0, unresolved_tool_errors=[])
             self.assertEqual(check(Obj(**good)), [])
+            missing = {"supported_claims": "evidence_coverage", "total_claims": "evidence_coverage",
+                       "consistent_sources": "source_agreement", "total_sources": "source_agreement",
+                       "verifier_score": "verifier_score", "unresolved_tool_errors": "unresolved_tool_errors"}
+            for field, issue in missing.items():
+                with self.subTest(path=path, missing=field):
+                    incomplete = Obj(**good)
+                    delattr(incomplete, field)
+                    self.assertEqual(check(incomplete), [issue])
+            for score in (True, False, "0.9", None, float("inf"), -0.1, 1.01):
+                with self.subTest(path=path, score=score):
+                    self.assertEqual(check(Obj(**{**good, "verifier_score": score})), ["verifier_score"])
+            for count, total in [(1, 0), (0, 0), (-1, -1), (1, -1), (3, 2), (True, 1), (1.5, 1.5)]:
+                with self.subTest(path=path, count=count, total=total):
+                    data = Obj(**{**good, "supported_claims": count, "total_claims": total,
+                                  "consistent_sources": count, "total_sources": total})
+                    self.assertEqual(check(data), ["evidence_coverage", "source_agreement"])
             for change in ({"verifier_score": 0}, {"verifier_score": float("nan")},
                            {"verifier_score": 95}, {"supported_claims": 12},
                            {"supported_claims": 0, "total_claims": 0}, {"consistent_sources": 1},
