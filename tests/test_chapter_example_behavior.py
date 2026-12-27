@@ -1114,6 +1114,18 @@ class OperationsTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     check(before, after)
 
+    def test_refund_requires_an_explicit_valid_amount(self):
+        for path in editions("09_agentops/9.9_autonomy_metrics.md"):
+            tier = load(path, "def autonomy_tier").autonomy_tier
+            with self.subTest(path=path, amount="omitted"):
+                self.assertEqual(tier("search_orders"), "auto")
+                self.assertEqual(tier("search_orders", 0), "auto")
+                self.assertEqual(tier("issue_refund"), "approve")
+            for amount in (None, False, True, "1", 0, -1, float("inf"), float("nan")):
+                with self.subTest(path=path, amount=amount):
+                    self.assertEqual(tier("issue_refund", amount), "approve")
+            self.assertEqual(tier("issue_refund", 0.01), "auto")
+
     def test_autonomy_only_tightens_automatically(self):
         for path in editions("09_agentops/9.9_autonomy_metrics.md"):
             book = load(path, "def autonomy_tier", "def review_autonomy")
@@ -1129,7 +1141,7 @@ class OperationsTests(unittest.TestCase):
             self.assertEqual(tier("issue_refund", -20000), "approve")
             write = next(tool for tool, risk in book.TOOL_RISK.items() if risk == "write")
             self.assertEqual(
-                [tier(write, affected_users=users) for users in (9, 10, -1, float("nan"))],
+                [tier(write, 100, affected_users=users) for users in (9, 10, -1, float("nan"))],
                 ["auto", "notify", "notify", "notify"])
 
             good = {"completion_rate": 0.99, "overrun_rate": 0, "audited_error_rate": 0,
