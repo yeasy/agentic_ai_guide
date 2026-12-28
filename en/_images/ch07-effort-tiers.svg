@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 322" width="720" height="322" role="img" aria-labelledby="ch07-effort-tiers-t ch07-effort-tiers-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#000000">
-<title id="ch07-effort-tiers-t">Hybrid reasoning model architecture</title>
+<title id="ch07-effort-tiers-t">Routing by task complexity, with escalation when verification fails</title>
 <desc id="ch07-effort-tiers-d">A classifier sends simple, moderate, and complex tasks to a fast model at low effort, a balanced model at medium effort, and the most capable model at high effort. A result that passes verification is returned. One that fails moves up a tier, and a failure at the top tier goes to a person. Unrecognized classifications use the top tier.</desc>
 <defs><marker id="ch07-effort-tiers-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.8L10 5L0 9.2z" fill="#8c8c8c"/></marker></defs>
 <rect width="720" height="322" fill="#ffffff"/>

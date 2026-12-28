@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 326" width="720" height="326" role="img" aria-labelledby="ch11-isolation-stages-t ch11-isolation-stages-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#000000">
 <title id="ch11-isolation-stages-t">架构隔离的五个阶段</title>
-<desc id="ch11-isolation-stages-d">五个阶段隔离逐步增强。第 1 阶段零边界：智能体、生成代码和密钥共享访问，密钥容易泄露。第 2 阶段密钥注入代理：智能体拿不到密钥，但仍可借代理越权操作。第 3 阶段共享沙箱：智能体和生成代码在同一沙箱，与宿主系统隔离，但沙箱内共享权限。第 4 阶段分离计算：智能体和生成代码在两个独立环境，各有权限策略。第 5 阶段沙箱加注入：生成代码接触不到凭证，需要认证的操作都经沙箱外的代理。原型可用第 2 到第 3 阶段，生产系统建议采用第 5 阶段。</desc>
+<desc id="ch11-isolation-stages-d">五个阶段从两方面加强隔离：保护密钥和隔离执行环境。第 1 阶段零边界：智能体、生成代码和密钥共享访问，密钥容易泄露。第 2 阶段密钥注入代理：智能体拿不到密钥，但仍可借代理越权操作。第 3 阶段共享沙箱：智能体和生成代码在同一沙箱，与宿主系统隔离，但沙箱内共享权限。第 4 阶段分离计算：智能体和生成代码在两个独立环境，各有权限策略。第 5 阶段沙箱加注入：生成代码接触不到凭证，需要认证的操作都经沙箱外的代理。原型可用第 2 到第 3 阶段，生产系统建议采用第 5 阶段。</desc>
 <defs><marker id="ch11-isolation-stages-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8C8C8C"/></marker></defs>
 <rect width="720" height="326" fill="#FFFFFF"/>
 <rect x="10" y="108" width="134" height="178" rx="6" fill="#FAFAFA" stroke="#E5E5E5" stroke-width="1"/>

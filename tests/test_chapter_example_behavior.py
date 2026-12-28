@@ -357,6 +357,9 @@ class ToolTests(unittest.TestCase):
                 {"type": "navigate", "target": "https://shop.example@evil.test/"},
                 {"type": "navigate", "target": "https://evil.test\\@shop.example/"},
                 {"type": "type", "field_type": "password", "text": "x"},
+                {"type": "click", "target": "Pay now", "effect": "payment"},
+                {"type": "click", "target": "Delete account", "effect": "delete"},
+                {"type": "type", "target": "amount", "text": "5\n", "effect": "payment"},
                 {"type": "run_shell", "target": "search"},
             ):
                 self.assertTrue(guard.execute(action)["blocked"], action)

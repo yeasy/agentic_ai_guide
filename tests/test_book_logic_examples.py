@@ -303,6 +303,16 @@ class BookLogicTests(unittest.TestCase):
             self.assertEqual(guard.execute({"type": "click", "target": "Next"}), "done")
             self.assertEqual([e["status"] for e in log], ["blocked", "blocked", "allowed"])
 
+            # 支付和删除由用户接管：即使用户点了确认，智能体也不执行
+            done = []
+            guard = type(guard)(done.append, lambda action: True, log.append)
+            for effect in ("payment", "delete"):
+                guard.execute({"type": "click", "target": "Next", "effect": effect})
+            self.assertEqual(done, [])
+            self.assertEqual([e["status"] for e in log[3:]], ["blocked", "blocked"])
+            guard.execute({"type": "click", "target": "Pay"})  # 宿主没有识别出支付，仍走确认
+            self.assertEqual(len(done), 1)
+
     def test_sop_retests_the_fixed_code(self):
         def agent(**methods):
             async def call(value, *args):

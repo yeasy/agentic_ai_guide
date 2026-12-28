@@ -28,7 +28,7 @@
 <summary>高管决策路线</summary>
 
 1. [定义可接受的自主度与升级边界](09_agentops/9.9_autonomy_metrics.md)，确定授权层级、人工接管点和成功指标。
-2. [建立成本、性能与 ROI 基线](09_agentops/9.4_optimization.md)，用真实采样评估单位经济性。
+2. [建立成本、性能与 ROI 基线](09_agentops/9.4_optimization.md)，用真实采样数据核算每个任务的成本与收益。
 3. [落实企业治理与运行责任](09_agentops/9.5_enterprise.md)，为权限、审计、合规和事故响应指定负责人。
 4. [设计可理解、可撤销的人机体验](04_tools/4.7_agentic_ux.md)，验证用户能否理解系统行为、撤销操作并安全接管。
 5. [审查对齐与长期外部性](11_future/11.2_alignment.md)，在扩大自治范围前复核目标偏移、滥用与系统性风险。

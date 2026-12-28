@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 322" width="720" height="322" role="img" aria-labelledby="ch07-effort-tiers-t ch07-effort-tiers-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#000000">
-<title id="ch07-effort-tiers-t">混合推理模型架构</title>
+<title id="ch07-effort-tiers-t">按任务复杂度路由，未通过验证则升档</title>
 <desc id="ch07-effort-tiers-d">任务分类器把简单、中等、复杂的任务分别交给快速模型低 effort、均衡模型中 effort、强模型高 effort。结果通过验证就返回；未通过就升高一档；最高档仍未通过则转人工。分类结果无法识别时使用最高档。</desc>
 <defs><marker id="ch07-effort-tiers-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.8L10 5L0 9.2z" fill="#8c8c8c"/></marker></defs>
 <rect width="720" height="322" fill="#ffffff"/>
