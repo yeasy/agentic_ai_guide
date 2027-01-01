@@ -9,7 +9,7 @@ This chapter starts with training models from feedback. It then covers how to ev
 - [7.1 Learning from Feedback: RLHF and RLAIF](7.1_rl.md): Compares feedback from people, AI, and the environment, and explains how RLHF, process supervision, DPO, and GRPO turn it into training signals.
 - [7.2 Evaluation Frameworks: AgentBench and Benchmarking](7.2_evaluation.md): Covers graders, major benchmarks, and their flaws, then implements an evaluation suite, version comparison, and a review process that combines people and automation.
 - [7.3 Trajectory Analysis and Behavioral Interpretability](7.3_tracing.md): Records execution trajectories, locates failed steps through replay and counterfactual analysis, and exports the data to OpenTelemetry.
-- [7.4 Continual Learning and Knowledge Updates](7.4_continuous_learning.md) compares four ways to improve an agent and shows how to use feedback to revise a program.
+- [7.4 Continual Learning and Knowledge Updates](7.4_continuous_learning.md): Compares four ways to improve an agent and shows how to use feedback to revise a program.
 - [7.5 Improving Reasoning: From Quick Responses to Deliberation](7.5_reasoning.md): Explains the parameters, benefits, and limits of reasoning models, and allocates reasoning budgets by task.
 
 ---
