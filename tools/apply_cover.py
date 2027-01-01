@@ -5,7 +5,7 @@ import sys
 
 from pikepdf import Dictionary, Name, Pdf
 
-COVER = Path(__file__).resolve().parents[1] / "_images/cover.jpg"
+COVER = Path(__file__).resolve().parents[1] / "cover.jpg"
 URL = "https://baohua.ai/"
 
 
